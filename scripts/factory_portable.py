@@ -26,6 +26,24 @@ wifi_panel.py kirin-wifi@l420.local/extension.js kirin-wifi@l420.local/metadata.
 NAME='L420-Ubuntu-22.04'
 PROGRAM='L420-Setup'
 README='使用说明.txt'
+HELP_FILES=('TROUBLESHOOTING.md','AI-HELP.md','AI-REPORT.txt')
+
+
+def help_files(folder):
+    base=pkg.ROOT/'docs/distribution'
+    if not base.is_dir():
+        base=pkg.ROOT  # The public repository keeps the guides next to README.
+    paths=[]
+    for name in HELP_FILES:
+        source=base/name
+        check(source.resolve()==source and source.is_file(),'missing guide '+name)
+        body=source.read_text(encoding='utf8').rstrip()
+        check(body,'empty guide '+name)
+        path=folder/name
+        with path.open('x',encoding='utf8',newline='\n') as f:
+            f.write(body+'\n')
+        paths.append(path)
+    return paths
 
 
 def templates(work):
@@ -68,7 +86,7 @@ def release(folder,source,image):
     with (folder/README).open('x',encoding='utf-8-sig') as doc:
         doc.write(notes)
     # Never zip the whole working directory. A previous run could contain private files.
-    paths=[exe,folder/README]+[folder/'media'/name for name in media.inventory()]
+    paths=[exe,folder/README]+help_files(folder)+[folder/'media'/name for name in media.inventory()]
     archive=folder.parent/(folder.name+'.zip')
     with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_STORED) as out:
         for path in paths:
