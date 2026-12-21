@@ -86,7 +86,10 @@ def release(folder,source,image):
     with (folder/README).open('x',encoding='utf-8-sig') as doc:
         doc.write(notes)
     # Never zip the whole working directory. A previous run could contain private files.
-    paths=[exe,folder/README]+help_files(folder)+[folder/'media'/name for name in media.inventory()]
+    license_file=folder/'LICENSE'
+    with license_file.open('xb') as out:
+        out.write((pkg.ROOT/'LICENSE').read_bytes())
+    paths=[exe,folder/README,license_file]+help_files(folder)+[folder/'media'/name for name in media.inventory()]
     archive=folder.parent/(folder.name+'.zip')
     with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_STORED) as out:
         for path in paths:

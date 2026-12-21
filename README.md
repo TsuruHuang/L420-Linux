@@ -49,3 +49,7 @@ py -3.12 -I scripts/make_portable.py --source "D:\L420\media" --output reference
 ```
 
 脚本按锁定版本及哈希安装 Windows 构建依赖，自动解压自检，输出目录必须全新。可用 --wheels 指定已准备的依赖目录。请勿把本地介质或备份提交到 Git。
+
+## 许可
+
+项目自有代码和文档按 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 提供。Ubuntu 镜像、内存启动工具、离线依赖包及其他第三方组件按各自的许可分发。

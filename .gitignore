@@ -14,6 +14,7 @@
 !*.conf
 !*.json
 !kdual
+!/LICENSE
 !.gitignore
 !.gitattributes
 /references/
