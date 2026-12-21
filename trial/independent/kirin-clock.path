@@ -1,0 +1,7 @@
+[Unit]
+Description=Check time when the configured WLAN is ready
+ConditionKernelCommandLine=kirin_partition
+[Path]
+PathChanged=/run/kirin-online-owned
+[Install]
+WantedBy=multi-user.target

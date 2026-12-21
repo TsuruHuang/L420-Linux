@@ -1,0 +1,7 @@
+{
+  "uuid": "kirin-wifi@l420.local",
+  "name": "Kirin Wi-Fi",
+  "description": "在 Ubuntu 22.04 系统菜单中显示 Kirin Wi-Fi 连接与管理入口",
+  "shell-version": ["42"],
+  "version": 1
+}

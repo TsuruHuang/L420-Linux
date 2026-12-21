@@ -1,0 +1,13 @@
+[Keep internal disks and disk administration unavailable via UDisks]
+Identity=unix-user:*
+Action=org.freedesktop.udisks2.*
+ResultAny=no
+ResultInactive=no
+ResultActive=no
+
+[Allow the active Ubuntu desktop to use removable media]
+Identity=unix-user:ubuntu
+Action=org.freedesktop.udisks2.filesystem-mount;org.freedesktop.udisks2.eject-media;org.freedesktop.udisks2.power-off-drive
+ResultAny=no
+ResultInactive=no
+ResultActive=yes

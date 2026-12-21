@@ -1,0 +1,18 @@
+[Unit]
+Description=Apply the selected Wi-Fi network's Internet settings
+ConditionKernelCommandLine=kirin_partition
+After=systemd-resolved.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -ISB /usr/local/lib/kirin/online.py
+UMask=0077
+Restart=no
+TimeoutStartSec=25s
+TimeoutStopSec=5s
+CapabilityBoundingSet=CAP_NET_ADMIN
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/run
+RestrictAddressFamilies=AF_UNIX AF_NETLINK AF_INET
+LimitCORE=0

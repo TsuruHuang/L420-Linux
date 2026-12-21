@@ -1,0 +1,11 @@
+[Unit]
+Description=Defer L420 Bluetooth until the desktop has started
+ConditionKernelCommandLine=kirin_partition
+
+[Timer]
+OnBootSec=50s
+AccuracySec=2s
+RemainAfterElapse=yes
+
+[Install]
+WantedBy=timers.target

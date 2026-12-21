@@ -1,0 +1,17 @@
+[Unit]
+Description=Attach the L420 Bluetooth controller once
+ConditionKernelCommandLine=kirin_partition
+ConditionPathExists=/dev/hwbt
+ConditionPathExists=!/sys/class/bluetooth/hci0
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/kirin/hciattach-hisi -n /dev/hwbt hisi
+Restart=no
+TimeoutStartSec=15s
+TimeoutStopSec=5s
+NoNewPrivileges=yes
+LimitCORE=0
+StandardOutput=null
+StandardError=null

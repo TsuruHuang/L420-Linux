@@ -1,0 +1,30 @@
+{
+  "jammy.squashfs": [
+    1375035392,
+    "2d01d53f1bbdab392e58fd3874a35029b728898e4f6722485785eded7d726621"
+  ],
+  "kirin-ubuntu-ram.gz": [
+    122359323,
+    "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1"
+  ],
+  "libnl-3-200_3.7.0-0.3build1.1_arm64.deb": [
+    57476,
+    "be2e96607e4c6e745b9ef1ec11d8192f5603721a7a5a9989524ea3d7a7f6db16"
+  ],
+  "libnl-genl-3-200_3.7.0-0.3build1.1_arm64.deb": [
+    12226,
+    "2670fb9316dbe34c688c06d5ebc737394ae65e5210a677ec08e58fd70a2c6d27"
+  ],
+  "libnl-route-3-200_3.7.0-0.3build1.1_arm64.deb": [
+    181950,
+    "cce89a1737de041f03f47f71a7b177c3c22b4bc8085a39d84158ce56a8d07032"
+  ],
+  "libpcsclite1_2.0.3-1build1_arm64.deb": [
+    21806,
+    "5b107b3dc85fa6f3b051c63b4cbbd064d13543e9881dd777653f0e48c3d85d51"
+  ],
+  "wireless-regdb_2026.05.30-0ubuntu1~24.04.1_all.deb": [
+    7714,
+    "e4ee541d99f009f1225100fead946907afe3ad9b614fd5707f7363d7a9c03d39"
+  ]
+}

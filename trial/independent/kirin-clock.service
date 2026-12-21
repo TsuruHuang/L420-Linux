@@ -1,0 +1,17 @@
+[Unit]
+Description=Check Independent system time against two HTTPS clocks
+ConditionKernelCommandLine=kirin_partition
+ConditionPathExists=/run/kirin-online-owned
+[Service]
+Type=oneshot
+ExecStartPre=/usr/bin/sleep 2
+ExecStart=/usr/bin/python3 -ISB /usr/local/lib/kirin/clock_sync.py --apply
+Restart=no
+TimeoutStartSec=24s
+TimeoutStopSec=5s
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateDevices=yes
+CapabilityBoundingSet=CAP_SYS_TIME CAP_SETUID CAP_SETGID
+LimitCORE=0

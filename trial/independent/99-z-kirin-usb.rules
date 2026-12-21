@@ -1,0 +1,23 @@
+# After 99-kirin-storage.rules. Keep its default deny for every other device.
+SUBSYSTEM!="block", GOTO="kirin_usb_end"
+ACTION!="add|change", GOTO="kirin_usb_end"
+ENV{UDISKS_SYSTEM}="1", ENV{UDISKS_AUTO}="0"
+ENV{ID_BUS}!="usb", GOTO="kirin_usb_end"
+SUBSYSTEMS=="usb", DRIVERS=="usb-storage|uas", GOTO="kirin_usb_transport"
+GOTO="kirin_usb_end"
+LABEL="kirin_usb_transport"
+ENV{DEVTYPE}=="disk", ATTR{removable}=="1", GOTO="kirin_usb_disk"
+ENV{DEVTYPE}=="partition", ATTRS{removable}=="1", GOTO="kirin_usb_partition"
+GOTO="kirin_usb_end"
+
+LABEL="kirin_usb_disk"
+ENV{ID_PART_TABLE_TYPE}=="dos|gpt", ENV{UDISKS_SYSTEM}="0", ENV{SYSTEMD_READY}="1", GOTO="kirin_usb_end"
+ENV{ID_PART_TABLE_TYPE}=="?*", GOTO="kirin_usb_end"
+GOTO="kirin_usb_fs"
+
+LABEL="kirin_usb_partition"
+# DOS data partitions or GPT Microsoft basic data. Do not mount EFI or recovery.
+ENV{ID_PART_ENTRY_TYPE}!="0x1|0x4|0x6|0x7|0xb|0xc|0xe|ebd0a0a2-b9e5-4433-87c0-68b6b72699c7", GOTO="kirin_usb_end"
+LABEL="kirin_usb_fs"
+ENV{ID_FS_USAGE}=="filesystem", ENV{ID_FS_TYPE}=="vfat|exfat|ntfs", ENV{UDISKS_IGNORE}="0", ENV{UDISKS_SYSTEM}="0", ENV{UDISKS_AUTO}="1", ENV{SYSTEMD_READY}="1"
+LABEL="kirin_usb_end"

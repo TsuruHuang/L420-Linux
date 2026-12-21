@@ -1,0 +1,7 @@
+[Unit]
+Description=Wait for the Independent user's audio socket
+ConditionKernelCommandLine=kirin_partition
+[Path]
+PathExists=/run/user/1000/pulse/native
+[Install]
+WantedBy=multi-user.target

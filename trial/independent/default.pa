@@ -1,0 +1,7 @@
+.include /etc/pulse/default.pa
+.nofail
+load-module module-alsa-card device_id=0 profile_set=/usr/local/lib/kirin/sound-v1/pulse-huawei-6-channels.conf profile=output:analog-stereo rate=48000 fragments=2 fragment_size=3840 tsched=0 mmap=0 use_ucm=0
+set-sink-volume alsa_output.0.analog-stereo 16384
+load-module module-bluetooth-policy auto_switch=0
+load-module module-bluetooth-discover
+.fail

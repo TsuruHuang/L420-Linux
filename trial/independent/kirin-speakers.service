@@ -1,0 +1,15 @@
+[Unit]
+Description=Prepare the L420 amplifier once per desktop session
+ConditionKernelCommandLine=kirin_partition
+After=user@1000.service
+BindsTo=user@1000.service
+StartLimitBurst=1
+StartLimitIntervalSec=60
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 -ISB /usr/local/lib/kirin/amp.py
+TimeoutStartSec=60s
+TimeoutStopSec=5s
+Restart=no
+UMask=0077

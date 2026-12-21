@@ -1,0 +1,9 @@
+[Unit]
+Description=Correct Ubuntu time after login and periodically on the configured WLAN
+ConditionKernelCommandLine=kirin_partition
+[Timer]
+OnBootSec=65s
+OnUnitInactiveSec=30min
+AccuracySec=3s
+[Install]
+WantedBy=timers.target

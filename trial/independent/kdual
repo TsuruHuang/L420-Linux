@@ -1,0 +1,42 @@
+#!/usr/bin/python3 -sB
+"""Use the tested dual 1080p layout on the Independent X11 session."""
+import sys
+from pathlib import Path
+from gi.repository import Gio, GLib
+
+SERVICE = 'org.gnome.Mutter.DisplayConfig'
+
+
+def layout(displays):
+    def select(connector):
+        modes = next(ms for spec, ms, props in displays if spec[0] == connector)
+        mode = next(name for name, w, h, hz, default, scales, flags in modes
+                    if (w, h) == (1920, 1080) and abs(hz - 60) < .01 and 1.0 in scales)
+        return connector, mode, {}
+    if len(displays) != 2:
+        raise ValueError()
+    return [(0, 0, 1.0, 0, False, [select('HDMI-1')]),
+            (0, 1080, 1.0, 0, True, [select('eDP-1')])]
+
+
+def main():
+    if 'kirin_partition' not in Path('/proc/cmdline').read_text().split() or len(sys.argv) != 1:
+        sys.exit('Usage: kdual (Ubuntu Independent desktop only)')
+    bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
+
+    def call(method, args=None):
+        return bus.call_sync(SERVICE, '/org/gnome/Mutter/DisplayConfig', SERVICE,
+                             method, args, None, 0, 7000, None)
+    try:
+        serial, displays, current, properties = call('GetCurrentState').unpack()
+        config = layout(displays)
+        for method in (0, 2):
+            call('ApplyMonitorsConfig', GLib.Variant('(uua(iiduba(ssa{sv}))a{sv})',
+                                                     (serial, method, config, {})))
+        print('HDMI above laptop. Choose Keep Changes if both screens work.')
+    except (StopIteration, ValueError, GLib.Error):
+        sys.exit('Check HDMI and 1080p / 60 Hz support. Verify the display settings.')
+
+
+if __name__ == '__main__':
+    main()

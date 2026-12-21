@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch for Independent Wi-Fi lease changes
+ConditionKernelCommandLine=kirin_partition
+[Path]
+PathChanged=/run/initramfs/run/kirin-ssh/address-result
+PathChanged=/run/initramfs/run/kirin-ssh/address-applied
+[Install]
+WantedBy=multi-user.target
