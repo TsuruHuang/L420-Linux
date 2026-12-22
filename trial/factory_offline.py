@@ -47,6 +47,36 @@ def package_state(plan):
     check(versions==plan['versions'] and waiting==expected,'unexpected package state')
 
 
+def sharing_policy(action):
+    # The rehearsal uses a scratch overlay. Only the real install saves the
+    # enrollment derived from the final on-disk partition table.
+    enrollment=dict(disk='sdd', sectors=info['size']//512, parts=info['new'],
+                    table=hashlib.sha256(table()).hexdigest(), volume=info['volume'],
+                    data=info['data_id'], swap=info['swap_id'])
+    files=dict(SHARING)
+    files['etc/kirin/sharing-enrollment.json']=0o600,json.dumps(enrollment,sort_keys=True).encode()
+    for name,(mode,content) in files.items():
+        path=target/name
+        check(path.parent.resolve()==path.parent and not path.is_symlink(),'sharing file path')
+        if action=='install':
+            with path.open('xb') as out:
+                os.fchmod(out.fileno(),mode)
+                out.write(content)
+        st=path.lstat()
+        check(stat.S_ISREG(st.st_mode) and st.st_uid==st.st_gid==0 and
+              stat.S_IMODE(st.st_mode)==mode and path.read_bytes()==content,'sharing file readback')
+    for name in ('kshare','kuos'):
+        path=target/'usr/local/bin'/name
+        dest='/usr/local/lib/kirin/share_control.py'
+        if action=='install':
+            path.symlink_to(dest)
+        check(path.is_symlink() and path.lstat().st_uid==0 and os.readlink(path)==dest,'sharing command')
+    for name in ('etc/kirin/shared.json','etc/kirin/uos-home.json','home/ubuntu/Shared',
+                 'home/ubuntu/UOS Home','etc/systemd/system/multi-user.target.wants/kirin-shared.service',
+                 'etc/systemd/system/kirin-shared.service.wants/kirin-uos-home.service'):
+        check(not os.path.lexists(target/name),'sharing must be disabled at install')
+
+
 def configure(action):
     check(action in ('install','verify') and target.is_mount() and
           target.stat().st_dev!=Path('/').stat().st_dev and
@@ -145,6 +175,8 @@ def configure(action):
               stat.S_IMODE(p.stat().st_mode)==mode and hashlib.sha256(p.read_bytes()).hexdigest()==sha,path)
     for path,content in files.items():
         check(path.resolve()==path and path.read_bytes()==content and path.stat().st_uid==0,'policy')
+    # Run after package installation so the root-owned lib directory exists.
+    sharing_policy(action)
     call('dash','-n',str(target/'usr/local/lib/kirin/finish-desktop'))
     for path,dest in {**links,**user_links}.items():
         check(os.readlink(path)==dest and path.lstat().st_uid==(1000 if path in user_links else 0)

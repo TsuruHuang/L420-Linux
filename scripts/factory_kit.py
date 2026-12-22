@@ -6,6 +6,13 @@ from probes.factory_readiness import reference, compatible
 
 SIZE=510740398080
 MEDIA=(1375035392,'2d01d53f1bbdab392e58fd3874a35029b728898e4f6722485785eded7d726621')
+SHARING = {
+    'usr/local/lib/kirin/share_control.py': (0o755, 'share_control.py'),
+    'usr/local/lib/kirin/shared.py': (0o644, 'shared.py'),
+    'usr/local/lib/kirin/uos_home.py': (0o644, 'uos_home.py'),
+    'etc/systemd/system/kirin-shared.service': (0o644, 'storage/kirin-shared.service'),
+    'etc/systemd/system/kirin-uos-home.service': (0o644, 'storage/kirin-uos-home.service'),
+}
 
 
 def section(raw, start, end):
@@ -20,8 +27,13 @@ def worker():
     # execute programs from secondary mounts on the factory kernel.
     health=pkg.read('factory_health.py')
     compile(health,'kcheck','exec')
+    sharing={path:(mode,pkg.read('independent/'+name)) for path,(mode,name) in SHARING.items()}
+    for path,(_,content) in sharing.items():
+        if path.endswith('.py'):
+            compile(content,path,'exec')
     storage=storage.replace(section(storage,b'def configure(',b'def populate('),
-                            b'HEALTH='+repr(health).encode()+b'\n'+pkg.read('factory_offline.py')+b'\n\n')
+                            b'HEALTH='+repr(health).encode()+b'\nSHARING='+repr(sharing).encode()+
+                            b'\n'+pkg.read('factory_offline.py')+b'\n\n')
     storage=storage.replace(b"call('chroot',str(target),'dash','-n','/usr/local/bin/kssh')",
                             b"call('dash','-n',str(dest))")
     pkg.require(b'chroot' not in storage,'offline worker must use RAM tools only')

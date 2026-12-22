@@ -1,0 +1,18 @@
+[Unit]
+Description=Open the Shared folder on the verified UOS data partition
+ConditionKernelCommandLine=kirin_partition
+After=local-fs.target
+Before=systemd-user-sessions.service umount.target
+Conflicts=umount.target
+
+[Service]
+Type=oneshot
+Restart=no
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 -ISB /usr/local/lib/kirin/shared.py open
+ExecStop=/usr/bin/python3 -ISB /usr/local/lib/kirin/shared.py close
+TimeoutStartSec=45
+TimeoutStopSec=90
+
+[Install]
+WantedBy=multi-user.target

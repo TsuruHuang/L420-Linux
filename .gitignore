@@ -14,9 +14,9 @@
 !*.conf
 !*.json
 !kdual
-!/LICENSE
 !.gitignore
 !.gitattributes
+!LICENSE
 /references/
 **/L420-Data/
 **/media/

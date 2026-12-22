@@ -10,6 +10,7 @@ import tempfile
 import zipfile
 
 from scripts import factory_media as media
+from scripts.factory_kit import SHARING
 from scripts.factory_prepare import check, pkg
 
 TEMPLATES="""scripts/partition_plan.py probes/partition-offline.py probes/factory_readiness.py
@@ -23,10 +24,12 @@ INDEPENDENT="""kirin-speakers.path kirin-speakers.service kirin-bluetooth.timer 
 kirin-clock.path kirin-clock.service kirin-clock.timer kirin-online.path kirin-online.service
 amp.py clock_sync.py online.py default.pa kdual 99-z-kirin-usb.rules mount_options.conf 99-kirin-usb.pkla
 wifi_panel.py kirin-wifi@l420.local/extension.js kirin-wifi@l420.local/metadata.json factory_profile.py""".split()
+INDEPENDENT += [name for _,name in SHARING.values()]
 NAME='L420-Ubuntu-22.04'
 PROGRAM='L420-Setup'
 README='使用说明.txt'
 HELP_FILES=('TROUBLESHOOTING.md','AI-HELP.md','AI-REPORT.txt')
+LICENSE='LICENSE'
 
 
 def help_files(folder):
@@ -44,6 +47,17 @@ def help_files(folder):
             f.write(body+'\n')
         paths.append(path)
     return paths
+
+
+def license_file(folder):
+    source=pkg.ROOT/'docs/distribution'/LICENSE
+    if not source.is_file():
+        source=pkg.ROOT/LICENSE
+    dest=folder/LICENSE
+    check(source.resolve()==source and source.is_file(),'missing release license')
+    with dest.open('x',encoding='utf8',newline='\n') as out:
+        out.write(source.read_text(encoding='utf8').rstrip()+'\n')
+    return dest
 
 
 def templates(work):
@@ -86,10 +100,7 @@ def release(folder,source,image):
     with (folder/README).open('x',encoding='utf-8-sig') as doc:
         doc.write(notes)
     # Never zip the whole working directory. A previous run could contain private files.
-    license_file=folder/'LICENSE'
-    with license_file.open('xb') as out:
-        out.write((pkg.ROOT/'LICENSE').read_bytes())
-    paths=[exe,folder/README,license_file]+help_files(folder)+[folder/'media'/name for name in media.inventory()]
+    paths=[exe,folder/README,license_file(folder)]+help_files(folder)+[folder/'media'/name for name in media.inventory()]
     archive=folder.parent/(folder.name+'.zip')
     with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_STORED) as out:
         for path in paths:

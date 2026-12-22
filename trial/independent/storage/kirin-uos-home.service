@@ -1,0 +1,19 @@
+[Unit]
+Description=Expose only the enrolled UOS home alongside Shared
+ConditionKernelCommandLine=kirin_partition
+BindsTo=kirin-shared.service
+PartOf=kirin-shared.service
+After=kirin-shared.service
+Before=systemd-user-sessions.service umount.target
+Conflicts=umount.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 -ISB /usr/local/bin/kuos open
+ExecStop=/usr/bin/python3 -ISB /usr/local/bin/kuos close
+TimeoutStartSec=45
+TimeoutStopSec=90
+
+[Install]
+WantedBy=kirin-shared.service

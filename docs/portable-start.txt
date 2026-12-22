@@ -1,4 +1,4 @@
-L420D    v4.6.0-rc.1    Ubuntu 22.04 ARM64    首个公开候选版
+L420D    v4.6.1-rc.1    Ubuntu 22.04 ARM64    社区预发布版
 
 遇到问题，用记事本打开同目录 AI-HELP.md，先看第 0 节，再按症状查找。
 需要求助时复制 AI-REPORT.txt，填好后遮盖私人信息。不要上传整个目录。
@@ -38,3 +38,7 @@ Data 还需超过 68 GiB 可用空间。两台电脑请接电，L420 电量至�
    OK 表示通过。CHECK 表示待检查，请稍后复查，勿重装。自检不上传资料或测试外网。
    请亲自试播声音、打开网页、保存文件。正常关机后重新开机，确认文件和网络仍可用。
    安装结束后关闭 kmaint 或 kssh 窗口。若仅为本次临时开启了 UOS SSH，回 UOS 后可停止该服务。
+8. 文件共享默认关闭。在 Ubuntu 的终端运行 kshare on，可打开主目录的 Shared，UOS 侧路径为 /data/Shared。
+   kuos on 同时打开 Shared 和 UOS Home。UOS Home 可直接读写 UOS 个人文件，需要匹配的原厂账户。
+   kuos off 只关闭个人目录。kshare off 同时关闭两个入口和开机挂载，保留文件。
+   可用 kshare status 和 kuos status 查看状态。若目录正在使用，关闭里面的文件和终端后再关共享。

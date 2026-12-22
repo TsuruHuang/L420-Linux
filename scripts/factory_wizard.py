@@ -373,6 +373,7 @@ def main():
         import tempfile
         pack=home/PACK_NAME
         client.local_check(home/'media',client.host.prep.load_pack(pack) if pack.exists() else None)
+        client.host.prep.kit.worker()
         with tempfile.TemporaryDirectory(dir=home) as tmp:
             key,public=client.boot.net.identity(Path(tmp))
             loaded=paramiko.Ed25519Key.from_private_key(io.StringIO(key.decode('ascii')))
