@@ -8,7 +8,9 @@
 
 ### 已有原料包
 
-当前 Release 尚未提供此原料包。手头没有原料时请看[只有源码](#只有源码)或[另一份本地缓存](#另一份本地缓存)。安装用户请直接查看[安装说明](INSTALL.md)。
+下载 [main 分支完整开发源码](https://github.com/TsuruHuang/L420-Linux/archive/refs/heads/main.zip)、[离线构建原料包](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/L420-build-inputs-rc1.zip)和[原料包 SHA-256 校验表](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/SHA256SUMS-build-inputs.txt)。先解压源码。发布页自动生成的 `Source code` 对应旧版精简安装器，缺少重建脚本。
+
+已有本地原料可直接复用，参见[另一份本地缓存](#另一份本地缓存)。也可以[只下载源码，联网补齐原料](#只有源码)。只想安装 Ubuntu 请看[安装说明](INSTALL.md)。
 
 将 `L420-build-inputs-rc1.zip` 与源码目录并排放置。它是单独保存的上游原料，未包含 L420 的成品镜像或设备资料。无需解压原料包。在源码根目录运行以下命令，每条成功后再执行下一条。
 

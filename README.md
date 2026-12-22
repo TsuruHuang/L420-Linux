@@ -45,7 +45,9 @@ py -3.12 -B -m scripts.rebuild test --fetch
 py -3.12 -B -m scripts.rebuild all --fetch
 ```
 
-构建会复用通过校验的原料。旧版上游文件可能下架，无法取得相同内容时会停止。**离线构建原料包 `L420-build-inputs-rc1.zip` 尚未在 Release 上提供。** 它与 Windows 安装包用途不同。已有原料包的开发者可按[离线步骤](REBUILD.md#已有原料包)操作。
+**离线重建**　下载[完整开发源码](https://github.com/TsuruHuang/L420-Linux/archive/refs/heads/main.zip)和[离线构建原料包（1.62 GiB）](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/L420-build-inputs-rc1.zip)，按[校验表](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/SHA256SUMS-build-inputs.txt)核对原料包。只解压源码，把原料 ZIP 放在解压出的源码文件夹旁边，再按[离线步骤](REBUILD.md#已有原料包)重建。安装 Ubuntu 无需原料包。
+
+构建会复用通过校验的原料。旧版上游文件可能下架，在线获取失败时可以用离线包补齐。
 
 ## 验证范围
 
