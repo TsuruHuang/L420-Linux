@@ -12,13 +12,30 @@
 | --- | --- |
 | L420-Check-…zip | 在 UOS 本机先做兼容性初筛，纯文本脚本，不联网、不改盘 |
 | L420-Setup-…win-x64.zip | 在 Windows 完整解压后运行 L420-Setup.exe。含桌面和维护介质 |
+| [kirin-l420d-uos1050-v1.zip](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/kirin-l420d-uos1050-v1.zip) | 可选的 L420D 原厂驱动补充包（9.82 MiB），含无线、蓝牙和声音组件 |
 | SHA256SUMS-full.txt | 核对完整包和检查包，SHA256SUMS.txt 仅列出检查包 |
 
-GitHub 自动生成的 Source code 只含代码。若版本页仅提供检查工具，就暂时只做初筛。用 PowerShell 运行 `Get-FileHash .\L420-Setup-*.zip -Algorithm SHA256`，逐字核对对应版本的摘要。程序尚未签名，请勿关闭系统保护。
+GitHub 自动生成的 Source code 只含代码。用 PowerShell 运行 `Get-FileHash .\L420-Setup-*.zip -Algorithm SHA256`，逐字核对对应版本的摘要。程序尚未签名，请勿关闭系统保护。
+
+## 如何使用原厂驱动补充包
+
+**通常无需下载。** 向导默认从这台 L420D 的 UOS 读取驱动。若要使用上表中的 UOS 1050 补充包，请按以下步骤操作。
+
+1. 在 Windows 上解压完整安装包，找到 `L420-Setup.exe`。
+2. 将 `kirin-l420d-uos1050-v1.zip` 放在与 `L420-Setup.exe` 相同的文件夹中。**补充包不要解压或改名。**
+3. 启动向导，它会自动识别并校验补充包。若文件放在其他位置，点击「选择补充包…」手动指定。仍需连接目标机的 UOS 完成兼容性检查。
+
+若提示补充包不完整或版本不匹配，可将它移出安装目录，重新启动向导，改用本机 UOS 的驱动。
+
+补充包的校验值单独列在下方。在补充包所在文件夹打开 PowerShell，运行 `Get-FileHash .\kirin-l420d-uos1050-v1.zip -Algorithm SHA256`，核对结果（不区分大小写）。
+
+```text
+3a13fa9b7d13cf9191cc6770fdfd30a66b0e8252e66c2a0d1e659db4a9527447
+```
 
 ## 遇到问题
 
-两个下载包都能离线查看[故障案例手册](AI-HELP.md)。先按第 0 节判断当前阶段，再按症状找编号。求助时复制[提问模板](AI-REPORT.txt)，只附对应案例和去掉个人信息的报错。写盘状态不明时请保持供电和连接，停止操作，参看 S05。
+完整安装包和检查包都能离线查看[故障案例手册](AI-HELP.md)。先按第 0 节判断当前阶段，再按症状找编号。求助时复制[提问模板](AI-REPORT.txt)，只附对应案例和去掉个人信息的报错。写盘状态不明时请保持供电和连接，停止操作，参看 S05。
 
 ## 适用条件
 
