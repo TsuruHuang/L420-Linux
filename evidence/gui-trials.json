@@ -1,0 +1,156 @@
+{
+  "date_local": "2026-12-16",
+  "system": "Ubuntu 24.04 ARM64 GNOME RAM",
+  "test_scope": "offline private extraction, uid 1000",
+  "ubuntu_archive_count": 23,
+  "ubuntu_trial_tar_sha256": "ef74574cd2bdf91e3599012ded52d35d2a2fd71f8c5ea1987d4d3bc543f093f9",
+  "chatgpt": {
+    "source": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_arm64.deb",
+    "version": "26.1212.42035",
+    "sha256": "8bc0ba9be59676b2393be3ab9261e293a1af63976dbaca3a4d00d9a930133ba1",
+    "index_signed": true,
+    "signing_key_source": "official HTTPS deb postinst public key; no scripts executed",
+    "bundled_cli_version": "0.178.0-alpha.5",
+    "user_saw_welcome_or_login": true,
+    "login_tested": false,
+    "model_request_tested": false,
+    "sandbox_state_verified": false
+  },
+  "windows": {
+    "calc": {
+      "visible": true,
+      "size": [
+        482,
+        609
+      ]
+    },
+    "edit": {
+      "visible": true,
+      "size": [
+        822,
+        642
+      ]
+    },
+    "fonts": {
+      "visible": true,
+      "size": [
+        922,
+        722
+      ]
+    },
+    "chat": {
+      "visible": true,
+      "size": [
+        1090,
+        760
+      ]
+    }
+  },
+  "first_boot_mali": {
+    "device_opened": true,
+    "private_wayland_exports": [
+      false,
+      false,
+      false
+    ]
+  },
+  "commits": {
+    "apps": "e029fa385729667d26313ab3e26bfb185d39a0cd",
+    "draw": "7271de0880bb8508e4ed026e844b6cf49f8e51c7"
+  },
+  "second_boot": {
+    "restored_from_windows": true,
+    "gio_recognized_shortcuts": 4,
+    "apps": {
+      "calc": {
+        "viewable": true,
+        "size": [
+          482,
+          609
+        ]
+      },
+      "edit": {
+        "viewable": true,
+        "size": [
+          822,
+          642
+        ]
+      },
+      "fonts": {
+        "viewable": true,
+        "size": [
+          922,
+          722
+        ]
+      },
+      "chat": {
+        "viewable": true,
+        "size": [
+          1090,
+          760
+        ]
+      }
+    },
+    "chat_monitor_no_renderer_match": true,
+    "system_bus_socket_diagnostic": true,
+    "mali": {
+      "library_inventory": 31,
+      "support_records": 11,
+      "trial_tar_sha256": "9649688eb9a6eca5e64848d257ab2d0615683969109c19d3db8d3231798e32d8",
+      "load": {
+        "test": "inspect",
+        "loaded": true,
+        "entrypoints": [
+          "eglGetDisplay",
+          "glClear",
+          "clGetPlatformIDs",
+          "gbm_create_device"
+        ]
+      },
+      "egl_x11_session": {
+        "test": "egl",
+        "loaded": true,
+        "error": "initialize 0x3001"
+      },
+      "egl_no_display": {
+        "test": "egl",
+        "loaded": true,
+        "error": "initialize 0x3001"
+      },
+      "egl_platforms_advertised": [
+        "GBM",
+        "Wayland"
+      ],
+      "opencl": {
+        "test": "compute",
+        "loaded": true,
+        "mali": true,
+        "buffer": true
+      },
+      "draw": {
+        "test": "draw",
+        "loaded": true,
+        "mali": true,
+        "buffer": true,
+        "image": [
+          800,
+          450
+        ]
+      },
+      "ppm_sha256": "326e3104405d2e165c608302c8cb4dd00a701cee0cfc555355229b695d442586",
+      "tk_displayed": true,
+      "vkcube": "selected Mali-G78, failed device creation",
+      "vk_no_window": {
+        "error": "create -4"
+      },
+      "vk_open_denied": [
+        "card0",
+        "renderD128"
+      ],
+      "egl_same_denial_seen": false,
+      "gnome_accelerated": false,
+      "vulkan_tools_sha256": "0f94baf8ce7d3eb401d9343e8119b8e59f16c4c0339647db2d6f4bd6a71e2df9",
+      "strace_sha256": "41a1f7409e46251b6e66db834456cbda1e4f0bf58c52d015a0130630f6ef0a24"
+    }
+  }
+}

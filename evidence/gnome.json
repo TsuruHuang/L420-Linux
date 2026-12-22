@@ -1,0 +1,456 @@
+{
+  "source_commit": "5f358c84a488ca8e3859e585dfd2164498f03089",
+  "desktop_source": "3ff6c12",
+  "suite": "Ubuntu 24.04 arm64 noble + noble-updates",
+  "packages_sha256": "6f9edc44809f2201d62ab868456989bb48a35c268e17d1b3af8e18c82380500c",
+  "versions": {
+    "gnome-shell": "46.0-0ubuntu6~24.04.18",
+    "libmutter-14-0": "46.2-1ubuntu0.24.04.18",
+    "gnome-shell-extension-ubuntu-dock": "90ubuntu3",
+    "ubuntu-session": "46.0-1ubuntu4",
+    "mesa-libgallium": "25.2.8-0ubuntu0.24.04.5",
+    "libllvm20": "1:20.1.2-0ubuntu1~24.04.3"
+  },
+  "lab": {
+    "layers": [
+      "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7",
+      "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072",
+      "4cc38991fbd415b4b2f9f2bfdf4c64b1efa2bc05b9c1f49bb59d4f4cc315f2a5"
+    ],
+    "gnome": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76",
+    "fixture": "bb142f74d6b888ca6e32d8a52f60d7b163b1ac3360081ebd49645d8f38dc7b5a",
+    "packages": 180,
+    "disk": false,
+    "nic": false,
+    "screen": [
+      2160,
+      1440
+    ],
+    "xterm_uid": 1000,
+    "shell": true,
+    "software_mesa": true,
+    "alt_tab": true,
+    "vendor_version": "2.9",
+    "synthetic_wifi_request": true,
+    "tty1_after": [
+      "logout",
+      "missing_manager"
+    ]
+  },
+  "windows_recovery": {
+    "files": 9,
+    "retired": [
+      "kirin-ubuntu-ram.gz",
+      "kirin-ubuntu-lan.gz",
+      "kirin-home.gz",
+      "kirin-system.gz"
+    ],
+    "retired_bytes": 244883462,
+    "old_menu": {
+      "size": 8347,
+      "sha256": "e1466a03e26ae9a33c03ef763bdb51947096be400742df6585535af504af10d8"
+    },
+    "simulated_full_restore": true,
+    "contains_persistent_volumes": false
+  },
+  "candidate": {
+    "image": {
+      "size": 93720705,
+      "sha256": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76"
+    },
+    "menu": {
+      "size": 2921,
+      "sha256": "ad15aafec003cc48ecb3eb0a5412916cfb25e87f11fd9b7718ef4259cb4339e4"
+    }
+  },
+  "operations": [
+    {
+      "utc": "20261217T020444.710257Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "desktop",
+      "image": {
+        "size": 23132828,
+        "sha256": "4cc38991fbd415b4b2f9f2bfdf4c64b1efa2bc05b9c1f49bb59d4f4cc315f2a5"
+      },
+      "menu": {
+        "size": 8347,
+        "sha256": "e1466a03e26ae9a33c03ef763bdb51947096be400742df6585535af504af10d8"
+      }
+    },
+    {
+      "utc": "20261217T020510.087474Z",
+      "mode": "install",
+      "stock_verified": true,
+      "profile": "gnome",
+      "image": {
+        "size": 93720705,
+        "sha256": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76"
+      },
+      "menu": {
+        "size": 2921,
+        "sha256": "ad15aafec003cc48ecb3eb0a5412916cfb25e87f11fd9b7718ef4259cb4339e4"
+      }
+    },
+    {
+      "utc": "20261217T020533.085198Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "gnome",
+      "image": {
+        "size": 93720705,
+        "sha256": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76"
+      },
+      "menu": {
+        "size": 2921,
+        "sha256": "ad15aafec003cc48ecb3eb0a5412916cfb25e87f11fd9b7718ef4259cb4339e4"
+      }
+    }
+  ],
+  "hardware": {
+    "source": "L420D local user observation",
+    "desktop_visible": true,
+    "wifi_connected": true,
+    "public_network_tested": false,
+    "persistent_volumes_used": false,
+    "terminal_version": "GNOME Shell 46",
+    "overview_toggle": true,
+    "window_switch_and_drag_usable": true,
+    "initial_tearing_suspected": true,
+    "modeline_hz_reported": 60,
+    "wifi_close_was_minimize": true,
+    "usb_mouse_worked_in_uos_only": true,
+    "arrows_reported_unresponsive": true,
+    "return_to_uos": true
+  },
+  "host_commit": "dd81930",
+  "tools": {
+    "source_commit": "5e92154d2ea3c8084c1f8fa4718f16a8101093d0",
+    "lab": {
+      "layers": [
+        "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+        "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7",
+        "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072",
+        "4cc38991fbd415b4b2f9f2bfdf4c64b1efa2bc05b9c1f49bb59d4f4cc315f2a5"
+      ],
+      "gnome": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76",
+      "fixture": "bb142f74d6b888ca6e32d8a52f60d7b163b1ac3360081ebd49645d8f38dc7b5a",
+      "packages": 180,
+      "disk": false,
+      "nic": false,
+      "screen": [
+        2160,
+        1440
+      ],
+      "xterm_uid": 1000,
+      "shell": true,
+      "software_mesa": true,
+      "alt_tab": true,
+      "vendor_version": "2.9",
+      "synthetic_wifi_request": true,
+      "tty1_after": [
+        "logout",
+        "missing_manager"
+      ],
+      "tools": "bd9b0e3c8dcf451a9581238fd865d7d1ef55e389299c7023a8642b6847f7d091",
+      "tools_fixture": "141f5b591fc849a9fd0bdd01c78dc616a5ce58c35c4986b17665c63b29e96909",
+      "radio_close_and_reopen": true,
+      "current_mode": true,
+      "mouse_motion": true,
+      "arrow_keys": 4
+    },
+    "operations": [
+      {
+        "utc": "20261217T022305.773588Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "gnome",
+        "image": {
+          "size": 93720705,
+          "sha256": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76"
+        },
+        "menu": {
+          "size": 2921,
+          "sha256": "ad15aafec003cc48ecb3eb0a5412916cfb25e87f11fd9b7718ef4259cb4339e4"
+        }
+      },
+      {
+        "utc": "20261217T022328.701609Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "gnome-tools",
+        "image": {
+          "size": 40911,
+          "sha256": "bd9b0e3c8dcf451a9581238fd865d7d1ef55e389299c7023a8642b6847f7d091"
+        },
+        "menu": {
+          "size": 2943,
+          "sha256": "c05cb68e8298d647442c9b6f323b2b0ca36ad3c3bdc2541b691832d4d9d7233a"
+        }
+      },
+      {
+        "utc": "20261217T022351.409332Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "gnome-tools",
+        "image": {
+          "size": 40911,
+          "sha256": "bd9b0e3c8dcf451a9581238fd865d7d1ef55e389299c7023a8642b6847f7d091"
+        },
+        "menu": {
+          "size": 2943,
+          "sha256": "c05cb68e8298d647442c9b6f323b2b0ca36ad3c3bdc2541b691832d4d9d7233a"
+        }
+      }
+    ],
+    "uos_read_only": {
+      "keyboard_advertises_four_arrows": true,
+      "usb_mouse_count": 1
+    },
+    "hardware": {
+      "source": "L420D user observation",
+      "arrow_keys_reported_working": true,
+      "usb_mouse_move_click": true,
+      "wifi_window_close_reopen": true,
+      "wifi_connected_after_reopen": true,
+      "mode": [
+        2160,
+        1440
+      ],
+      "refresh_hz_approx": 60,
+      "drag_edge_displacement_reported": true,
+      "exact_frame_rate_measured": false,
+      "renderer_measured": false,
+      "vsync_verified": false,
+      "return_to_uos": true,
+      "uos_tearing_reported": false
+    }
+  },
+  "uos_comparison": {
+    "source": "ordinary UOS session via KWin supportInformation",
+    "compositor": "kwin_wayland",
+    "compositing": "OpenGL ES",
+    "renderer_family": "Mali",
+    "vsync": "unknown",
+    "kwin_maps": "unreadable",
+    "xwayland_renderer": "not measured"
+  },
+  "debug": {
+    "source_commit": "b8edabde19af7aed6253b04a285f071f4f50b60c",
+    "lab": {
+      "layers": [
+        "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+        "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7",
+        "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072",
+        "4cc38991fbd415b4b2f9f2bfdf4c64b1efa2bc05b9c1f49bb59d4f4cc315f2a5"
+      ],
+      "gnome": "155d6b7de018039a120e529479ea385ba8a6a658b9e17732fd26e9c8d682ff76",
+      "fixture": "bb142f74d6b888ca6e32d8a52f60d7b163b1ac3360081ebd49645d8f38dc7b5a",
+      "packages": 180,
+      "disk": false,
+      "nic": false,
+      "screen": [
+        2160,
+        1440
+      ],
+      "xterm_uid": 1000,
+      "shell": true,
+      "software_mesa": true,
+      "alt_tab": true,
+      "vendor_version": "2.9",
+      "synthetic_wifi_request": true,
+      "tty1_after": [
+        "logout",
+        "missing_manager"
+      ],
+      "tools": "bd9b0e3c8dcf451a9581238fd865d7d1ef55e389299c7023a8642b6847f7d091",
+      "tools_fixture": "141f5b591fc849a9fd0bdd01c78dc616a5ce58c35c4986b17665c63b29e96909",
+      "radio_close_and_reopen": true,
+      "current_mode": true,
+      "mouse_motion": true,
+      "arrow_keys": 4,
+      "debug": "9c1bf4002d8696384c5bc42e116a614be9e71e4b52d4765e14cb313600bdc725",
+      "debug_fixture": "534afa09a630d8280e75fc1163062663924762685cf3e28cdbf3403107e2515c",
+      "ssh_loopback_only": true,
+      "closed_before_and_after": true,
+      "ssh_uid": 1000,
+      "sftp": true,
+      "unpaired_denied": true,
+      "gui_request": true,
+      "glx": "llvmpipe"
+    },
+    "operations": [
+      {
+        "utc": "20261217T024507.838207Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "gnome-tools",
+        "image": {
+          "size": 40911,
+          "sha256": "bd9b0e3c8dcf451a9581238fd865d7d1ef55e389299c7023a8642b6847f7d091"
+        },
+        "menu": {
+          "size": 2943,
+          "sha256": "c05cb68e8298d647442c9b6f323b2b0ca36ad3c3bdc2541b691832d4d9d7233a"
+        }
+      },
+      {
+        "utc": "20261217T024534.725874Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "gnome-debug",
+        "image": {
+          "size": 90796,
+          "sha256": "9c1bf4002d8696384c5bc42e116a614be9e71e4b52d4765e14cb313600bdc725"
+        },
+        "menu": {
+          "size": 2965,
+          "sha256": "30a49c1e1b833fc0a019295d3bbc5a88c84a05bd8e6fba7771079d5e5cd49c72"
+        }
+      },
+      {
+        "utc": "20261217T024601.330132Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "gnome-debug",
+        "image": {
+          "size": 90796,
+          "sha256": "9c1bf4002d8696384c5bc42e116a614be9e71e4b52d4765e14cb313600bdc725"
+        },
+        "menu": {
+          "size": 2965,
+          "sha256": "30a49c1e1b833fc0a019295d3bbc5a88c84a05bd8e6fba7771079d5e5cd49c72"
+        }
+      }
+    ],
+    "hardware": {
+      "date_local": "2026-12-16",
+      "session": "GNOME RAM",
+      "gnome_shell": "46.0",
+      "uid": 1000,
+      "root_fs": "tmpfs",
+      "swap_entries": 0,
+      "paired_ssh_exec": true,
+      "initial_listener_unavailable_after_first_command": true,
+      "local_debug_reopened_same_identity": true,
+      "sftp_roundtrip_sha256": "7787e8af510d6ef491f9a12ad1ac81d8ac07603db351c75b38793cfcc646d2d1",
+      "xorg": {
+        "shadowfb": true,
+        "page_flip": false,
+        "accel_method": "none",
+        "glx_provider": "DRISWRAST"
+      },
+      "mali0_user_rw_permission": true,
+      "mali_gpu_rendering_verified": false,
+      "baseline": {
+        "cores": 8,
+        "cpu_pct": [
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          },
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          },
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          },
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          },
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          },
+          {
+            "Xorg": 0,
+            "gnome-shell": 0
+          }
+        ],
+        "glx": "llvmpipe",
+        "mode": [
+          "2160x1440",
+          "60.00"
+        ],
+        "shell_libs": [
+          "libLLVM",
+          "libgallium",
+          "libmutter"
+        ]
+      },
+      "motion": {
+        "move_requests": 360,
+        "cpu_pct": [
+          {
+            "Xorg": 18.7,
+            "gnome-shell": 79.9
+          },
+          {
+            "Xorg": 19.8,
+            "gnome-shell": 87.3
+          },
+          {
+            "Xorg": 17.8,
+            "gnome-shell": 80.2
+          },
+          {
+            "Xorg": 18.8,
+            "gnome-shell": 87.1
+          },
+          {
+            "Xorg": 17.9,
+            "gnome-shell": 80.5
+          }
+        ]
+      },
+      "present_probe_commit": "597f014bbb7027a1ac22dc5c52adfdf2403edaf3",
+      "present_probe_sha256": "2a9d0c8b7d7787ff5793e73d3c7f6e607f6d8fbd5bbf048c52e47bb5e7c9050c",
+      "present_baseline": {
+        "intervals": 120,
+        "missed_counters": 0,
+        "median_ms": 16.718,
+        "min_ms": 15.988,
+        "max_ms": 17.476,
+        "wall_ms": 2007
+      },
+      "present_during_motion": {
+        "intervals": 120,
+        "missed_counters": 0,
+        "median_ms": 16.719,
+        "min_ms": 16.111,
+        "max_ms": 17.333,
+        "wall_ms": 2005.9
+      },
+      "second_motion": {
+        "move_requests": 360,
+        "cpu_pct": [
+          {
+            "gnome-shell": 81.7,
+            "Xorg": 17.7
+          },
+          {
+            "gnome-shell": 87.3,
+            "Xorg": 18.8
+          },
+          {
+            "gnome-shell": 81.4,
+            "Xorg": 19.9
+          },
+          {
+            "gnome-shell": 87.1,
+            "Xorg": 18.8
+          },
+          {
+            "gnome-shell": 80.4,
+            "Xorg": 16.9
+          }
+        ]
+      },
+      "scanout_synchronization_verified": false
+    }
+  }
+}

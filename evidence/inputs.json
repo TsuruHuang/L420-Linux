@@ -1,0 +1,68 @@
+{
+  "commits": {
+    "kegechen/kirin9006c-deepin25": "13c095ae029579667886589b15b499b1f16a857e",
+    "liuwang97/l410-mainline": "6d43b38010363dac457ee4fb7eb5824fd4684a61",
+    "liuwang97/linux-l410": "a7b37088ae4c02ccd242f8af986905e48cae6e0a"
+  },
+  "blog_sha256": "c1ae913490a2bda711e89a3ed5c35cf9214ab34a2d74023d266cfaaee1c9c9d0",
+  "image_signer": "843938DF228D22F7B3742BC0D94AA3F0EFE21092",
+  "archive_signer": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "signed_list_only": {
+    "ubuntu-24.04.5-desktop-arm64.iso": "2be09ca883921bff6d8e6b0bfbafd13e32436553b7086f33bce3a4c5bad8bd14",
+    "ubuntu-24.04.5-live-server-arm64.iso": "f12484464c7d4d73e2167e0a7dbda1e669f8fae9bcf778dc0944937034b320cb"
+  },
+  "verified_file": {
+    "ubuntu-base-24.04.5-base-arm64.tar.gz": "a91d5a93010193712d346d761372b7c9db6dfcf093893161c64ca107f05914f2"
+  },
+  "base_packages": {
+    "apt": "2.8.3",
+    "libc6": "2.39-0ubuntu8.8",
+    "libsystemd0": "255.4-1ubuntu8.17",
+    "systemd": null,
+    "systemd-sysv": null,
+    "udev": null,
+    "openssh-server": null,
+    "libssl3t64": "3.0.13-0ubuntu3.15"
+  },
+  "noble": {
+    "index_sha256": "4a1901e6124fb0a111f5dffc8f5c14474f449e2ecfa71f2eaf0b29917edb53f9",
+    "packages": {
+      "gnome-shell": "46.0-0ubuntu5",
+      "initramfs-tools": "0.142ubuntu25",
+      "libc6": "2.39-0ubuntu8",
+      "libdrm2": "2.4.120-2build1",
+      "libgbm1": "24.0.5-1ubuntu1",
+      "libmutter-14-0": "46.0-1ubuntu9",
+      "libssl3t64": "3.0.13-0ubuntu3",
+      "libwayland-client0": "1.22.0-2.1build1",
+      "network-manager": "1.46.0-1ubuntu2",
+      "systemd": "255.4-1ubuntu8",
+      "wpasupplicant": "2:2.10-21build4"
+    }
+  },
+  "wayland": {
+    "Filename": "pool/main/w/wayland/libwayland-client0_1.22.0-2.1build1_arm64.deb",
+    "SHA256": "f1d258e71fd42820cbc7ddd0cae3ae0b928e27b46e0b63877caa6affbe653752",
+    "exports": {
+      "wl_proxy_destroy": true,
+      "wl_proxy_ref": false,
+      "wl_proxy_unref": false,
+      "wl_proxy_get_refcount": false
+    }
+  },
+  "noble-updates": {
+    "index_sha256": "47cc882940cfbd35ada9d4508dae6fb1d4a47c8bdf4e58a58f4190c7a657d4cf",
+    "packages": {
+      "gnome-shell": "46.0-0ubuntu6~24.04.18",
+      "initramfs-tools": "0.142ubuntu25.8",
+      "libc6": "2.39-0ubuntu8.13",
+      "libdrm2": "2.4.125-1ubuntu0.1~24.04.2",
+      "libgbm1": "25.2.8-0ubuntu0.24.04.5",
+      "libmutter-14-0": "46.2-1ubuntu0.24.04.18",
+      "libssl3t64": "3.0.13-0ubuntu3.18",
+      "network-manager": "1.46.0-1ubuntu2.9",
+      "systemd": "255.4-1ubuntu8.19",
+      "wpasupplicant": "2:2.10-21ubuntu0.4"
+    }
+  }
+}

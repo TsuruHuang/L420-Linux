@@ -1,0 +1,59 @@
+{
+  "base_commit": "816a14c",
+  "previous": "jammy-retry.json",
+  "retry_signature": "837d59835180d6e5564c5434d75641365c74c14b0e1128ed0d837c1db24b6283",
+  "unit_tests": 144,
+  "scope": "Windows ARM64 QEMU, generic guest kernel, separate copy of synthetic disk, restricted internal DHCP, no forwarding. No L420 action.",
+  "login": "Two GDM X11 password logins. First submission called directly, second via GNOME autostart. Synthetic network stored in login keyring, retrieved after power cycle.",
+  "network": "Verified original client in no-driver mode, mock authentication, real DHCP over the isolated NIC, local subnet check, no default route.",
+  "audio": "Virtual sink only",
+  "codex": "Offline CLI and sandbox only",
+  "warning": "SSSD dependency notices during startup. No failed units listed at end of either session.",
+  "not_verified": [
+    "physical radio",
+    "hardware audio",
+    "vendor shutdown or reboot",
+    "physical persistence",
+    "Internet"
+  ],
+  "both": [
+    "NOBLE-GREETER",
+    "Type=x11",
+    "JAMMY-USER",
+    "JAMMY-VIRTUAL-AUDIO",
+    "JAMMY-KEYRING",
+    "SANDBOX-PASS",
+    "JAMMY-CODEX",
+    "JAMMY-FILES",
+    "JAMMY-WORKER",
+    "0 loaded units listed.",
+    "JAMMY-POWERDOWN",
+    "STORAGE-RETURN poweroff",
+    "STORAGE-CLEAN"
+  ],
+  "per_boot": {
+    "first": [
+      "JAMMY-SAVED-LAN",
+      "JAMMY-APP-INSTALLED"
+    ],
+    "second": [
+      "NOBLE-READBACK",
+      "JAMMY-AUTO-LAN",
+      "JAMMY-READBACK"
+    ]
+  },
+  "form_sha256": "0c703e63d800503739e1a482a3d7a20733ac7cafeedfdb75c92e09711c482f95",
+  "sources_sha256_lf": {
+    "lab/jammy_persistent.py": "b780afa95f328794a5035f51a2f4613801a47bdc4bb057e978536e254e583710",
+    "lab/jammy_login.py": "f3a8e0050645a665896592bf470ea0303893e66e01e17216de8108d441307642",
+    "lab/jammy_login.sh": "2fcf1c0fe0a4b7eed6e10b831620bee791468522ab6d6f4c3bc445047f418d68",
+    "trial/jammy_login.py": "271c7b567f3f62ee90bfbeb0adcd569a32d0573f62e845f0f117f04fb98dd253",
+    "tests/test_jammy_login.py": "81fea906d7280863e031a1b985cace70460a4cee028d7ab32894e1457ecf0186",
+    "lab/jammy_lease.py": "688e0e1d3d78c63a15acb102e89179c0b4e15ef4b23e57db28f67e2ad48a8543",
+    "lab/jammy_session.sh": "dbf8c82095e306c27c2fab9d02bcea963681dfb9fabec509313ad58addcac40e",
+    "lab/noble_shutdown.sh": "97f72a5c6d31f0bdaa0480f1b433b431b8d51c9a1ca3f559136fc7699d36eeae",
+    "lab/noble_check.sh": "387b6e6e4473762d9e9dba12c9eaf3bc3048ff8097ed081aa9e3d4e1a3ac7880",
+    "lab/noble_install.sh": "55f41d1c113e320aa4067abb0f550c159b6e6eb0a67b60c02b13d383c3336e35",
+    "lab/noble_init.sh": "9b3ac5d457254d3b24c299dde235845aec4fd328e09e6484183ea743772b6d4a"
+  }
+}

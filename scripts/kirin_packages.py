@@ -70,6 +70,42 @@ def read(name):
     return (TRIAL/name).read_bytes().replace(b'\r\n', b'\n')
 
 
+def reference(pin, command):
+    require(re.fullmatch(r'SHA256:[A-Za-z0-9+/]{43}', pin), 'SSH fingerprint')
+    guard = ('set -eu; test "$(id -u)" = 1000; grep -qw kirin_partition /proc/cmdline; '
+             'test "$(findmnt -nro SOURCE,FSTYPE -T /)" = "/dev/sdd8 ext4"; '
+             'grep -qx jammy-independent-1 /etc/kirin/partition-v1; cd /; ')
+    return subprocess.check_output([sys.executable, '-B', '-m', 'scripts.gnome_client',
+                                    'exec', '--fingerprint', pin, '--command', guard+command],
+                                   cwd=ROOT, timeout=135)
+
+
+def collect(pin):
+    # Only pre-approved, fixed root-owned files. No home, SSH, identities or network profiles.
+    import base64
+    names = sorted(pins())
+    require(all(re.fullmatch(r'(vendor|usr/local/lib/kirin|usr/lib/firmware)/[a-zA-Z0-9_./-]+', n)
+                and '..' not in n for n in names), 'device file path')
+    code = """import os,stat,sys,hashlib,base64
+from pathlib import Path
+for n,h in sorted(PINS.items()):
+    p=Path('/')/n
+    if p.resolve()!=p or any(x.stat().st_uid or x.stat().st_mode & 18 for x in (p,*p.parents)):
+        sys.exit('unexpected device file permissions')
+    if not p.is_file() or p.stat().st_size>4194304:
+        sys.exit('unexpected device file')
+    b=p.read_bytes()
+    if hashlib.sha256(b).hexdigest()!=h:
+        sys.exit('unknown driver version')
+    print(base64.b64encode(b).decode('ascii'))
+"""
+    lines = reference(pin, 'python3 -ISB -c '+shlex.quote('PINS='+repr(pins())+'\n'+code)).splitlines()
+    require(len(lines) == len(names), 'driver count')
+    payload = {n: base64.b64decode(b, validate=True) for n, b in zip(names, lines)}
+    verify_device(payload)
+    return payload
+
+
 def verify_device(payload):
     require({k: digest(v) for k,v in payload.items()} == pins(), 'unexpected device content')
 
@@ -201,6 +237,31 @@ def deb(group, files, version):
     return bytes(output)
 
 
+def audit(pin, groups):
+    # Compare executable/configuration bytes, never read user secrets.
+    expected = {n: digest(b) for files in groups.values() for n, (_,b) in files.items()}
+    legacy = {LIB+'default.pa': 'home/ubuntu/.config/pulse/default.pa',
+              LIB+'pulse-base.pa': 'etc/pulse/default.pa',
+              'usr/local/bin/kdual':'home/ubuntu/bin/kdual',
+              'usr/local/bin/kwifi-panel':'home/ubuntu/bin/kwifi-panel'}
+    for n in ('extension.js','metadata.json'):
+        legacy[EXTDIR+n] = 'home/ubuntu/.local/share/gnome-shell/extensions/'+EXT+'/'+n
+    skip = {'usr/share/glib-2.0/schemas/99_kirin_wifi.gschema.override',
+            'etc/polkit-1/localauthority/90-mandatory.d/99-kirin-usb.pkla'}
+    expected[SYSTEM+'kirin-online.service'] = digest(read('independent/kirin-online.service'))
+    expected[LIB+'default.pa'] = digest(read('independent/default.pa'))
+    paths = {legacy.get(n,n): h for n,h in expected.items() if n not in skip}
+    cmd = 'sha256sum -- '+shlex.join(sorted(paths))
+    got = {name: sha for sha,name in (line.split('  ') for line in reference(pin,cmd).decode().splitlines())}
+    require(got == paths, 'reference drift: '+str([n for n in paths if paths[n]!=got.get(n)]))
+    flags = ('grep -qw kirin_jammy_login /proc/cmdline; test -S /run/kirin-radio; '
+             'test -S /run/kirin-nearby; test -x /usr/local/bin/wifi; '
+             'test -f /run/kirin-online-owned; test ! -x /usr/sbin/wpa_supplicant; ')
+    flags += 'for u in '+shlex.join(MASK)+'; do test "$(readlink /etc/systemd/system/$u)" = /dev/null; done'
+    reference(pin,flags)
+    print('Reference file matches:', len(paths), 'masked units:',len(MASK), flush=True)
+
+
 def release(groups):
     require(groups.keys() == VERSIONS.keys(), 'incomplete hardware release')
     assets, packages, files = {}, {}, {}
@@ -215,3 +276,40 @@ def release(groups):
                 packages=packages, target='jammy-independent-1', architecture='arm64',
                 boot_flags=['kirin_partition','kirin_jammy_login','noresume'])
     return files, plan
+
+
+def save_private(groups):
+    # A driver set is private to its source device and is never a publishable release.
+    files, plan = release(groups)
+    folder = ROOT/'references/jammy/kirin-packages'
+    require(folder.resolve()==folder, 'private cache path')
+    folder.mkdir(exist_ok=True)
+    manifest = json.dumps(plan,sort_keys=True,indent=2).encode()+b'\n'
+    path = folder/('set-'+digest(manifest)[:16])
+    require(path.resolve()==path, 'release path')
+    path.mkdir(exist_ok=True)
+    files['plan.json'] = 0o600, manifest
+    for name, (_,raw) in files.items():
+        dest = path/name
+        require(dest.resolve()==dest, 'release file path')
+        if not dest.exists():
+            with dest.open('xb') as out:
+                out.write(raw)
+        require(dest.is_file() and dest.stat().st_nlink==1 and dest.read_bytes()==raw,
+                'changed release, leaving original intact')
+    require({p.name for p in path.iterdir()}==set(files),'unexpected private release file')
+    return path
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--fingerprint', required=True)
+    parser.add_argument('--save-private', action='store_true')
+    args = parser.parse_args()
+    pin = args.fingerprint
+    bundle = components(collect(pin))
+    audit(pin, bundle)
+    for group, files in bundle.items():
+        print(group, len(files), len(deb(group,files,VERSIONS[group])))
+    if args.save_private:
+        print(save_private(bundle).relative_to(ROOT))

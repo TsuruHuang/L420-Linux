@@ -13,7 +13,7 @@ import subprocess as sp
 import sys
 import tempfile
 import uuid
-from scripts import collect, factory_prepare as prep, inspect_boot
+from scripts import collect, factory_prepare as prep, inspect_boot, network_client
 from scripts import partition_backup as backup
 from trial import factory_boot as boot
 
@@ -51,6 +51,30 @@ def stock_loader(program):
     return inspect_boot.SUDO+'-- /usr/bin/python3 -ISBu -c '+shlex.quote(loader)
 
 
+def stock_command(target,secret,program,stream=None):
+    remote=stock_loader(program)
+    env=dict(os.environ,SSH_ASKPASS=(collect.ROOT/'scripts/askpass.sh').as_posix(),
+             SSH_ASKPASS_REQUIRE='force',DISPLAY='local:0',KIRIN_ONESHOT=secret)
+    cmd=[collect.program('ssh',True),*collect.OPTIONS,'-oPreferredAuthentications=password',
+         '-oForwardX11=no','-oControlPath=none','-T',target,remote]
+    with sp.Popen(cmd,env=env,stdin=sp.PIPE,stdout=sp.PIPE,stderr=sp.DEVNULL) as p:
+        try:
+            p.stdin.write(secret.encode()+b'\n'+program)
+            if stream:
+                image,files=stream
+                with image.open('rb') as src:
+                    shutil.copyfileobj(src,p.stdin,4<<20)
+                for blob in files.values():
+                    p.stdin.write(blob)
+            p.stdin.close()
+            out=p.stdout.read(64<<20)
+            check(p.wait(timeout=120)==0,'UOS check or transfer stopped. Do not retry a partial stage.')
+            return stock_reply(out)
+        finally:
+            if p.poll() is None:
+                p.kill()
+
+
 def save_stock(folder,stock,record,table):
     backup.seal(folder/'gpt.dpapi',table)
     for i,name in enumerate(inspect_boot.FILES):
@@ -70,6 +94,50 @@ def check_stock(folder):
             h.update(backup.unseal(part))
         check(h.hexdigest()==record['stock'][name],'boot backup')
     return record
+
+
+def select_pack(args):
+    if args.from_uos:
+        return None
+    default=ROOT/prep.PACK_NAME
+    if args.supplement is None and not os.path.lexists(default):
+        return None
+    return prep.load_pack(args.supplement or default)
+
+
+def uos(args):
+    check(re.fullmatch(r'[A-Za-z_][A-Za-z0-9_.-]{0,63}',args.user),'UOS username')
+    target=args.user+'@'+private(args.address)
+    if args.action=='drivers':
+        secret=getpass.getpass('UOS password (hidden): ')
+        result=json.loads(stock_command(target,secret,prep.driver_check(args.save_pack)))
+        if args.save_pack:
+            check(isinstance(result,dict) and result.keys()<=prep.requests().keys(),'invalid inventory')
+            missing=sorted(prep.requests().keys()-result.keys())
+        else:
+            missing=result
+        check(isinstance(missing,list) and set(missing)<=prep.requests().keys(),'invalid report')
+        if missing:
+            print('Unmatched components:',*missing,sep='\n')
+            raise SystemExit('Review UOS file paths and versions.')
+        print('All 30 stock files matched. No installation requested.')
+        if args.save_pack:
+            prep.save_pack(ROOT/prep.PACK_NAME,{k:prep.decode(v) for k,v in result.items()})
+            print('Verified private supplement:',ROOT/prep.PACK_NAME)
+        return
+    supplement=select_pack(args)
+    print('Drivers: verified local supplement' if supplement is not None else 'Drivers: target UOS')
+    image=args.image.absolute()
+    check(image.resolve()==image and image.is_file() and image.stat().st_size==prep.kit.MEDIA[0],
+          'Jammy image size')
+    with image.open('rb') as f:
+        check(hashlib.file_digest(f,'sha256').hexdigest()==prep.kit.MEDIA[1],'Jammy image')
+    base,busy=boot.bootstrap(args.bootstrap)
+    secret=getpass.getpass('UOS password (hidden): ')
+    run=inspect_boot.command_runner(target,secret)
+    def submit(code,stream=None):
+        return stock_command(target,secret,code,stream)
+    return enroll(run,submit,args.action,image,(base,busy,None),supplement,ROOT,boot.net.DIR,confirm,internet=not args.lan_only)
 
 
 def differences(state):
@@ -186,3 +254,83 @@ def finish_session(folder,ssh,tmp,record,apply,connection,approve,invoke):
     check(out.endswith(b'KIRIN offline verification complete'),'no completion marker')
     backup.seal(folder/'completed.dpapi',session)
     print('Installation read back. No reboot requested. Select Ubuntu 22.04 Independent manually.')
+
+
+def paired(args):
+    check(re.fullmatch(r'machine-[a-z0-9_]{8}',args.machine),'enrollment name')
+    folder=ROOT/args.machine
+    check(folder.resolve()==folder and folder.is_dir(),'missing enrollment')
+    update=args.action in ('kirin-plan','kirin-upgrade')
+    record=check_stock(folder)
+    if update:
+        check(backup.unseal(folder/'started.dpapi')==backup.unseal(folder/'completed.dpapi'),
+              'no verified installation')
+        check('device' not in args.packages,'firmware remains enrolled')
+    else:
+        check(not (folder/'started.dpapi').exists(),'already used enrollment')
+        code=prep.staging_code(record)
+        check(backup.unseal(folder/'staged.dpapi')==collect.digest(code).encode(),'stage mismatch')
+    addr=private(args.address)
+    line,offered=network_client.read_public_identity(addr)
+    if args.action=='setup':
+        print('Match the entire kmaint fingerprint on the L420:',offered)
+        confirm('MATCH')
+    else:
+        check(args.fingerprint==offered,'confirm the current SSH fingerprint locally')
+    raw,public=boot.net.identity()
+    check(collect.digest(public)==record['public'],'paired key changed')
+    with tempfile.TemporaryDirectory(dir=folder,prefix='ssh-') as tmp:
+        tmp=Path(tmp)
+        network_client.write_private_key(tmp/'key',raw)
+        (tmp/'known').write_bytes(line+b'\n')
+        opts=['BatchMode=yes','IdentitiesOnly=yes','IdentityAgent=none','PasswordAuthentication=no',
+              'UserKnownHostsFile=known','GlobalKnownHostsFile=none','HostKeyAlgorithms=ssh-ed25519',
+              'ServerAliveInterval=15','ServerAliveCountMax=6']
+        ssh=['ssh','-F','none','-i','key',*collect.OPTIONS,*['-o'+opt for opt in opts],
+             '-p','2222','-T','ubuntu@'+addr]
+        if update:
+            from scripts import kirin_update
+            volume=sp.check_output([*ssh,'cat /etc/kirin/factory-ready'],cwd=tmp,timeout=20)
+            check(volume==record['info']['volume'].encode(),'different Ubuntu volume')
+            kirin_update.send(ssh,tmp,args.packages,args.action,offered)
+        else:
+            run_session(folder,ssh,tmp,record,args.action in ('setup','install'))
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    subs=p.add_subparsers(required=True,dest='action')
+    for action in ('drivers','inspect','stage','preview','install','setup','kirin-plan','kirin-upgrade'):
+        s=subs.add_parser(action)
+        s.add_argument('address')
+        if action=='drivers':
+            s.add_argument('--user',required=True)
+            s.add_argument('--save-pack',action='store_true',help='save the 30 stock files on Windows')
+        elif action in ('inspect','stage','setup'):
+            s.add_argument('--user',required=True)
+            s.add_argument('--image',required=True,type=Path)
+            s.add_argument('--lan-only',action='store_true',help='disable automatic Internet on the installed desktop')
+            s.add_argument('--bootstrap',type=Path,default=boot.build.IMAGE)
+            group=s.add_mutually_exclusive_group()
+            group.add_argument('--supplement',type=Path,help='verified stock ZIP (auto-detect in factory22)')
+            group.add_argument('--from-uos',action='store_true',help='ignore the cached ZIP and use UOS files')
+        else:
+            s.add_argument('--machine',required=True)
+            s.add_argument('--fingerprint',required=True)
+            if action.startswith('kirin-'):
+                s.add_argument('--packages',nargs='+',default=['all'])
+    args=p.parse_args()
+    check(sys.stdin.isatty() and ROOT.resolve()==ROOT,'Windows interactive session required')
+    ROOT.mkdir(parents=True,exist_ok=True)
+    if args.action in ('drivers','inspect','stage','setup'):
+        args.machine=uos(args)
+        if args.action!='setup':
+            return
+        print('Save work, stay at the L420 and keep AC connected. Restart manually when ready.')
+        print('In Install RAM set a temporary password, log in, connect to the same LAN, run kmaint.')
+        args.address=input('When ready, enter the RAM IPv4 address (Enter keeps the original): ').strip() or args.address
+    paired(args)
+
+
+if __name__=='__main__':
+    main()

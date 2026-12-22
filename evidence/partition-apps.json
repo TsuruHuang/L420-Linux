@@ -1,0 +1,115 @@
+{
+  "date_pt": "2026-12-18",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/jammy_apps.py": "edb42ca5fa60532ee8a0933a766c9028cb57a1358e22239e0e647cdf1dbd490d",
+    "scripts/gnome_client.py": "37e0c1901e9a881ae07497ab2e539f42406d919527d89217d3f190add9b657f7",
+    "trial/partition_apps.py": "8332dfe4a9550a4fdefcbbbfb37f3cd1d9a899115c40d6a5a00437cd38a65626",
+    "lab/partition_apps.py": "0fa1a37e72cbfaf697832f47ce8968743585ca0d3f4c96bc011b76846ce787fe",
+    "tests/test_partition_apps.py": "9ccb49980e7a57cf662f72b332063aa7eea87756313df6329951d79b67981411",
+    "probes/partition-apps.py": "cd3c93f1d5c1826f1eae2ee8b072333b86f099d4b7d5629d5ea03f7443193bc3"
+  },
+  "unit_tests": 194,
+  "packages": {
+    "drawing": {
+      "component": "universe",
+      "suite": "jammy",
+      "architecture": "arm64",
+      "version": "0.8.5-2",
+      "sha256": "37a18a108dab814b6f1ba4763c0fcc1ebde5f54aef8f6c52f477d8e9c665db35"
+    },
+    "geany": {
+      "component": "universe",
+      "suite": "jammy",
+      "architecture": "arm64",
+      "version": "1.38-1",
+      "sha256": "b1b975dece240d75369334413d261e80b7843a3a5f175d90e701ce44872106f9"
+    },
+    "geany-common": {
+      "component": "universe",
+      "suite": "jammy",
+      "architecture": "all",
+      "version": "1.38-1",
+      "sha256": "0d7862df449cf567309c3f6682fbf854368aba807371916ab010b532f7707a02"
+    },
+    "gnome-clocks": {
+      "component": "universe",
+      "suite": "jammy",
+      "architecture": "arm64",
+      "version": "41.0-2",
+      "sha256": "9b604bbfb27691a14d1d39a3f0ae21f27bfb5635e02aa25827635e1cfa2e87ca"
+    },
+    "gtk-3-examples": {
+      "component": "main",
+      "suite": "jammy-updates",
+      "architecture": "arm64",
+      "version": "3.24.33-1ubuntu2.2",
+      "sha256": "b1a2bbc9c117a4d730f3ffc7747958023a6f00685adc4e250d5b2fc4e5ddc909"
+    },
+    "sqlite3": {
+      "component": "main",
+      "suite": "jammy-updates",
+      "architecture": "arm64",
+      "version": "3.37.2-2ubuntu0.10",
+      "sha256": "bb08fc443a75f92ee3e5871b9b853cd5f58020b4edaf49401dd67e129791bb28"
+    }
+  },
+  "lab": {
+    "target": "isolated ARM64 overlay, no NIC",
+    "temporary_boot_bytes": 25556308,
+    "passed": [
+      "install six packages",
+      "SQLite compute",
+      "remove gtk-3-examples only"
+    ]
+  },
+  "field": {
+    "target": "Ubuntu 22.04 Independent ARM64, ext4 slot 8",
+    "source": "offline Ubuntu archive, signed indexes and package checksums",
+    "additions": 6,
+    "changed_preexisting_versions": 0,
+    "removed": [
+      "gtk-3-examples"
+    ],
+    "retained_installed_size_kib": 19977,
+    "checks": [
+      "dpkg audit",
+      "dpkg verify retained packages",
+      "apt dependency check",
+      "SQLite temporary file reopen, sum 42 and integrity ok"
+    ],
+    "private_bus_13s_unverified": [
+      "drawing",
+      "gnome-clocks",
+      "gtk3-demo"
+    ],
+    "private_bus_demo_longer_check_s": 27.5,
+    "desktop_bus_two_visible_samples": [
+      "gtk3-demo",
+      "geany",
+      "drawing",
+      "gnome-clocks"
+    ],
+    "post_removal_retest_passed": [
+      "geany",
+      "drawing",
+      "gnome-clocks",
+      "sqlite3"
+    ],
+    "health": {
+      "uptime_s": 5202,
+      "oom_kill_before": 92,
+      "oom_kill_after": 92,
+      "failed_units": 0,
+      "active": [
+        "NetworkManager",
+        "kirin-lease"
+      ]
+    }
+  },
+  "pending": [
+    "cross-boot app and file persistence",
+    "online store",
+    "eight-partition maintenance boot and scoped reinstall recovery"
+  ]
+}

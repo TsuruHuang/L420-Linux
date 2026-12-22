@@ -1,0 +1,77 @@
+{
+  "lab": {
+    "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+    "lab_addon": "c54e6d423bd52869dfefe319227006548ee2185b15db2eed8d86c8f01145f628",
+    "persisted": true,
+    "refused": [
+      "suspend",
+      "dirty",
+      "wrong"
+    ],
+    "outside_data_unchanged": true,
+    "home_size_mib": 128,
+    "write_kernel": "7.0.0-1021-aws",
+    "read_kernel": "6.8.0-155-generic",
+    "root_owner": 1000,
+    "private_parent_owner": 0
+  },
+  "hardware": {
+    "location": "/data/root/.kirin-ubuntu-v1/home.img",
+    "size": 17179869184,
+    "allocated_bytes_before_reserve": 16777162752,
+    "allocated_bytes_at_verify": 17179873280,
+    "outer_permission": "0755, UID 1000",
+    "anchor_permission": "0700, root",
+    "image_permission": "0600, root",
+    "readonly_e2fsck_passed": true,
+    "operations": [
+      {
+        "utc": "20261216T090441.819392Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "home",
+        "image": {
+          "size": 6784,
+          "sha256": "91fe08ba65fc1157b67a0e75a60aacfe4dae4476fa3d0be4af6aee64474b97c4"
+        },
+        "menu": {
+          "size": 4155,
+          "sha256": "4518135344c3c92095e202d74cf109876f8b82899e928680e0eaee930060f210"
+        }
+      },
+      {
+        "utc": "20261216T090521.347827Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "home",
+        "image": {
+          "size": 6784,
+          "sha256": "91fe08ba65fc1157b67a0e75a60aacfe4dae4476fa3d0be4af6aee64474b97c4"
+        },
+        "menu": {
+          "size": 4155,
+          "sha256": "4518135344c3c92095e202d74cf109876f8b82899e928680e0eaee930060f210"
+        }
+      }
+    ],
+    "request_utc": "20261216T090522.886597Z",
+    "ssh_closed_on_reboot": true,
+    "local_console": {
+      "source": "user readback on L420D",
+      "first_write_and_read": true,
+      "home_loop_confirmed": true,
+      "reboot_via_local_exit": true,
+      "second_boot_marker_read_without_rewrite": true,
+      "test_file": "proof.txt",
+      "expected_content": "5827"
+    },
+    "scope": "home directory only",
+    "encryption": false,
+    "not_tested": [
+      "power loss",
+      "hibernation",
+      "cold boot from powered-off state",
+      "persistent system packages"
+    ]
+  }
+}

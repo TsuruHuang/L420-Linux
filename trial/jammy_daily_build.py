@@ -5,7 +5,7 @@ from hashlib import sha256
 import stat
 
 from lab.build import Cpio, check
-
+from scripts import toolkit
 from trial import jammy_disk_build as old
 from trial.system_build import replace
 
@@ -79,3 +79,22 @@ export PATH="/opt/kirin-codex/bin:/opt/kirin-codex/codex-path:$PATH"
 exec /opt/kirin-codex/bin/codex "$@"
 """)
     return entry, files
+
+
+@lru_cache(maxsize=1)
+def tools_layer():
+    raw = (toolkit.CACHE/'codex.tgz').read_bytes()
+    check(sha256(raw).hexdigest() == toolkit.CODEX_SHA, 'Codex archive')
+    cpio = Cpio()
+    cpio.add('kirin-codex.tgz', raw, stat.S_IFREG|0o600)
+    cpio.add('TRAILER!!!', mode=0)
+    return gzip.compress(bytes(cpio.raw), compresslevel=0, mtime=0)
+
+
+def pack(entry, files):
+    return tools_layer() + old.pack(entry, files)
+
+
+def signature(cfg, base):
+    public = dict(cfg, data='', swap='', anchor=0, disk='', parts=[])
+    return sha256(FLAGS.encode()+tools_layer()+old.pack(*parts(public,base))).hexdigest()

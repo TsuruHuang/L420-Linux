@@ -1,0 +1,127 @@
+{
+  "signature": "837d59835180d6e5564c5434d75641365c74c14b0e1128ed0d837c1db24b6283",
+  "menu": {
+    "size": 15537,
+    "sha256": "a6de401cb1b8159f78f2c0a990188212d78af6327f9eab3424ab706278bda156"
+  },
+  "image": {
+    "size": 15005,
+    "sha256": "5ba55d6328ce07cefd561ff66255e1fd26bb95abd4d2d032fc316795ee0a829b"
+  },
+  "base_commit": "816a14c",
+  "previous": "jammy-lease.json",
+  "unit_tests": 140,
+  "hardware": {
+    "installed": true,
+    "operations": [
+      {
+        "utc": "20261218T080329.170392Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-retry",
+        "image": {
+          "size": 15005,
+          "sha256": "5ba55d6328ce07cefd561ff66255e1fd26bb95abd4d2d032fc316795ee0a829b"
+        },
+        "menu": {
+          "size": 15537,
+          "sha256": "a6de401cb1b8159f78f2c0a990188212d78af6327f9eab3424ab706278bda156"
+        }
+      },
+      {
+        "utc": "20261218T080332.897193Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-retry",
+        "image": {
+          "size": 15005,
+          "sha256": "5ba55d6328ce07cefd561ff66255e1fd26bb95abd4d2d032fc316795ee0a829b"
+        },
+        "menu": {
+          "size": 15537,
+          "sha256": "a6de401cb1b8159f78f2c0a990188212d78af6327f9eab3424ab706278bda156"
+        }
+      }
+    ],
+    "media_verified_before_and_after": true,
+    "previous_menu_backup_verified": true,
+    "reboot_request_accepted_once": true,
+    "requested_utc": "20261218T080411.142745Z",
+    "user_report": {
+      "desktop": true,
+      "wlan0_ipv4_reported": true,
+      "settings_after_connection": "Opening and changing pages normal",
+      "keyring": "New keyring prompt, requesting application unknown"
+    },
+    "windows_lan_checks": [
+      {
+        "method": "ICMP echo",
+        "sent": 5,
+        "received": 5,
+        "rtt_ms": [
+          56,
+          8,
+          14,
+          9,
+          6
+        ]
+      },
+      {
+        "method": "ICMP echo",
+        "payload_bytes": 1400,
+        "dont_fragment": true,
+        "sent": 10,
+        "received": 10,
+        "rtt_ms": [
+          9,
+          7,
+          7,
+          10,
+          9,
+          16,
+          9,
+          11,
+          15,
+          7
+        ]
+      }
+    ],
+    "scope": "Short LAN reachability only. No SSH, internet, persistent credentials, physical speaker or restart validation in this run."
+  },
+  "vm": {
+    "passed": [
+      "normal",
+      "restart",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "vendor_protocol": true,
+    "late_control_reused": true,
+    "exited_client_replaced": true,
+    "late_shutdown_markers": true,
+    "reboot_watchdog_usec": 0,
+    "isolated_dhcp": true,
+    "rejected_foreign_lease": true,
+    "scope": "ARM64 QEMU with one restricted virtual NIC, no port forwarding. Vendor client with none driver and synthetic authentication. Actual BusyBox DHCP request, lease validation, address and no default route. Normal case masked the control socket at boot, then reused the original process. Restart case replaced a stopped client, rejected a mismatched subnet, then obtained a valid lease without reboot. Physical radio, sound and vendor kernel untested.",
+    "restart_frame_sha256": "b830ea42056bcb71e2e1f3abfae34b576d6d336060893bcf4586c116fb26cf35",
+    "restart_loop_warning": true,
+    "restart_late_warning": false,
+    "poweroff_frame_sha256": "ff68131c5a8881fb539044dbfa099d3e904c1bdb7f45631b1e68f9d21e03a7a4",
+    "poweroff_loop_warning": true,
+    "poweroff_late_warning": false
+  },
+  "source_sha256_lf": {
+    "trial/jammy_retry.py": "751889a05f497022cb222cf7eab714a195c75959f5bcf6dcc7542603959c3646",
+    "trial/jammy_retry_build.py": "c6251257929795b5897fcff9bd8c6938aac37d9de93c191ca90314e8a41680f3",
+    "scripts/jammy_retry_host.py": "b860676c58d7f4571c44464a3ec0b337bccef3e7d16b42cf1d25495e8073404e",
+    "scripts/trial_host.py": "2468798e011bcf2673a643c964df88f655cba485d8d8453fd749c222f2601144",
+    "lab/jammy_retry.py": "9f012b8507d435c913331e09dab42a6dc1a02bb877f8efd9fb4a10e0b21971c6",
+    "lab/jammy_ready.py": "bab5ac58648a8635803d055b1a52f1d5e7cf05f210756e6b2faf2c7842ba028b",
+    "lab/jammy_lease.py": "688e0e1d3d78c63a15acb102e89179c0b4e15ef4b23e57db28f67e2ad48a8543",
+    "lab/jammy_l420.py": "367175416b6a037343de2ea3d5eb0f6e4bcf6783d544f332016a609c4c1ef7e2",
+    "tests/test_jammy_retry.py": "dbbb295cbcb6ca696881f13cb3f8a614e1ff168f94b11cee682432421f248f38"
+  }
+}

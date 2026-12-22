@@ -1,0 +1,95 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/gnome_client.py": "cd8ab41c8ae7750be754453f11a10a5cbe2e520a81176c6de847c0f2a2be3b53",
+    "scripts/independent_backup.py": "368f3a2c28021fd51d7c03d635f0cf79506a7049fee4a0ec21993bd770374108",
+    "scripts/partition_backup.py": "bd7a03c4beaff34aa9cb2d4f03f55bcd1626e6b2e05abf1bc1a3e92160c4281b",
+    "probes/independent_backup.py": "1147883615c1b68921b8116c75e48624ce10486c3d30d39e368e0815e5792728",
+    "scripts/independent_shared.py": "a553ad70b5174d9bd0ba1649c1ea28802aa2ea1c3dffb235e90876ec30405206",
+    "trial/independent/storage/kirin-shared.service": "2e1c000811ea3932e5091aa2c8539a366fadf5926185df6ec550418a6580b3ab",
+    "trial/independent/shared_setup.py": "af46b916bef5a8179b8b696d228f773597d38055ff5423658e23664d69564224",
+    "trial/independent/shared.py": "d1c40c1bc795014e45826fcf31c89e738bd364a2e612b34ce2ae89d3206be919",
+    "lab/independent_shared.py": "6291598174f8ada8d3fd5e4426d0930380d6589bc03fb9165ca34d5dc9dbb417",
+    "tests/test_independent_shared.py": "6cbff7946ca15248ce8a0fc141019ebd45616f03fa162e8073d97d9cec20b817"
+  },
+  "unit_tests": 259,
+  "field_before": {
+    "independent_used_bytes": 5041192960,
+    "data_available_bytes": 235841642496,
+    "rootb_used_bytes": 46161920,
+    "shared_folder_found": false,
+    "noble_image_bytes": 51539607552
+  },
+  "backup": {
+    "environment": "Ubuntu 22.04 Maintenance RAM",
+    "verified_fingerprint": true,
+    "offline_preflight": true,
+    "archive_size_bytes": 2878209930,
+    "volumes": [
+      {
+        "number": 8,
+        "size": 103079215104,
+        "compressed": 2066283058,
+        "count": 247
+      },
+      {
+        "number": 2,
+        "size": 1610612736,
+        "compressed": 783294041,
+        "count": 94
+      },
+      {
+        "number": 1,
+        "size": 314572800,
+        "compressed": 28492214,
+        "count": 4
+      }
+    ],
+    "verified_streams": true,
+    "separate_full_decode_passed": true,
+    "confirmed_post_split_gpt": true,
+    "hardware_restore_performed": false,
+    "postcheck_all_eight_offline_read_only": true
+  },
+  "lab": {
+    "synthetic_arm64": true,
+    "temporary_mib": 408,
+    "isolated_user_write": true,
+    "busy_refused": true,
+    "closed_read_only": true,
+    "readback": true,
+    "other_partitions_unchanged": true
+  },
+  "shared_field": {
+    "host": "Ubuntu 22.04 Independent",
+    "post_backup_install": true,
+    "shortcut_uos": true,
+    "shortcut_independent": true,
+    "user_dirs": 5,
+    "only_shared_bind": true,
+    "noexec_nodev_nosuid": true,
+    "protected_read_only": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "independent_write_then_reopen_match_bytes": 1048576,
+    "stopped_data_protected": true,
+    "uos_home_path_readonly_same_inode_and_bytes": 1048576,
+    "uos_home_path_method": "Real Data with /home binding in a private namespace, uid 1000, from Independent",
+    "test_files_removed": true,
+    "service_active": true,
+    "service_enabled": true,
+    "desktop_shared_location_open": true,
+    "fs_errors_data": 0,
+    "fs_errors_root": 0,
+    "failed_units": 0,
+    "data_available_bytes": 235841617920,
+    "uos_desktop_tested": false,
+    "shared_on_fresh_boot_tested": false
+  }
+}

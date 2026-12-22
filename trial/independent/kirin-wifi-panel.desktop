@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Kirin Wi-Fi Indicator
+Name[zh_CN]=Kirin Wi-Fi 顶栏图标
+Comment=Show Wi-Fi status and open Kirin Wi-Fi
+Comment[zh_CN]=显示无线连接状态并打开 Kirin Wi-Fi
+Icon=network-wireless
+Exec=kwifi-panel
+TryExec=kwifi-panel
+Terminal=false
+OnlyShowIn=GNOME;
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,40 @@
+{
+  "signature": "d42bce308e9a0bf5fe4ef5c715260ba03caf330277cb7c612d37b66d7be9006c",
+  "menu": {
+    "size": 18347,
+    "sha256": "bf2af56a0819eaded850c1554399c99aef635cf63ef1840853cf2687fdd2dbb0"
+  },
+  "image": {
+    "size": 15688,
+    "sha256": "59e61f62189c66750d1869d291e0e4bf05cc2c9ee90c2a4d60dabab176dde186"
+  },
+  "lab": [
+    "reboot",
+    "poweroff"
+  ],
+  "lab_scope": "Installed synthetic disk copy, GDM greeter, write/read across restart. Guest systemd reported busy mounts, supervisor subsequently verified clean detach twice.",
+  "hardware": {
+    "entry12_poweroff": "late marker, returned UOS, pending journal, fsck 4",
+    "staged_copy": "second incident, replay only, fsck -fn passed before and after reservation, marker and OS verified",
+    "originals_retained": true,
+    "menu_12_archived": true,
+    "menu_13_and_attachment_verified": true,
+    "volume_readback_verified": true,
+    "entry13_poweroff": "unverified",
+    "entry13_reboot": "unverified",
+    "entry13_login": "User reported black screen after password, repeated apparent CUPS start job. State after VT switch unknown."
+  },
+  "base_commit": "816a14c",
+  "unit_tests": 151,
+  "source": {
+    "scripts/jammy_close_copy.py": "0c33716b32f027dd97c5aade21615ae5fa0e7cd4d6b31d0f85fd0dd18b9fc7f5",
+    "scripts/jammy_close_host.py": "62bb7c27516c9ad61927dac2c90c9cc25e096ab90b6ef0b1c0dc80cf765745cd",
+    "scripts/jammy_close_info.py": "814cbdb2d8b462e6edaa0f7ea47bdb54bfd35c99f00782c52098f2f477f01b36",
+    "scripts/jammy_close_resume.py": "48d3373dbf7ce06836b2faa65281bc38d50fc87e397b9b1a2205b6126fbf01be",
+    "scripts/jammy_close_volume.py": "f30b422a85ab49feaccea43f5a64039177daa1f9b75210ef5420bb143a6b73b3",
+    "trial/jammy_close.py": "5cfdd7ee2a6da9b51c1803ed2b1946c4070b67bb26d9806ec017da2c0258cc85",
+    "trial/jammy_close_build.py": "03828f1e0739d560562b1b90b4f4230a0f03173e4d391881ea1150c8423a4b22",
+    "lab/jammy_close.py": "79156267c6f6d79317a53fe56a2958bbec4b990aa553b6723c11b739fc70964e",
+    "tests/test_jammy_close.py": "a09bd152db6b19f47358bdee410d239818a12bfe6cf7a2a4fe41e1003c3cc4a8"
+  }
+}

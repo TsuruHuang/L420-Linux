@@ -1,0 +1,34 @@
+{
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/partition_stage.py": "1b049c8f7cab2161fc63d534afbb07a4e4d4bed1d4ca74c8fb9b0e1bbbda91c3",
+    "trial/stage_root.py": "703ce38d1b7ebb108d4d59a7e25537e957fce78f19854943edac5a8eb86ef0fc",
+    "tests/test_partition_install.py": "0799696243884e64e9f38c6b0384da7696af7233ca98895314dcddae4f098e67",
+    "lab/partition_ram.py": "92d6d5f86f4577248f45fb403910fc1a1372dfd2e5e070b8adf5b67bd1ca3bb3",
+    "probes/partition-health.py": "1ba117ca9ebb5905272638b3865fe863aa6e7653a87cea77474dad7c1ac3166c"
+  },
+  "prior_build": "partition-independent.json",
+  "user_report": "Desktop reached after network wait timed out",
+  "photo": [
+    "wait for network to be configured",
+    "network configuration restarts",
+    "OOM killed networkctl",
+    "networkd-dispatcher failed"
+  ],
+  "code_comparison": "Raw template omitted five Daily networkd masks and software renderer limits",
+  "unit_tests": 191,
+  "arm64_lab": [
+    "staged policy in isolated RAM fixture",
+    "five mask targets",
+    "preexisting alias replaced in fixture",
+    "renderer thread limit",
+    "maintenance guards",
+    "shutdown",
+    "test disk unchanged"
+  ],
+  "pending": [
+    "installed system state",
+    "memory trend",
+    "next boot timing"
+  ]
+}

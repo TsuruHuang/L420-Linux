@@ -1,0 +1,7 @@
+#!/bin/bash
+cd /home/ubuntu || exit 1
+exec /usr/bin/xterm -T 'Ubuntu 24.04  /  RAM' -fa 'DejaVu Sans Mono' -fs 17 \
+    -fw fixed -geometry 79x29+70+110 -bg '#0E2131' -fg '#EBF6F7' -cr '#53E1B6' \
+    -xrm 'XTerm*allowWindowOps: false' -xrm 'XTerm*allowFontOps: false' \
+    -xrm 'XTerm*allowTitleOps: false' -xrm 'XTerm*locale: false' -u8 -sb -rightbar -sl 3000 \
+    -e /bin/bash --noprofile --rcfile /panel/desk_shell -i

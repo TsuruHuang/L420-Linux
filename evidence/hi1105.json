@@ -1,0 +1,15 @@
+{
+  "package": "hw-kv-conn",
+  "version": "2023.08.25",
+  "source": "L420D UOS original SHA-256 records and repeat SSH read",
+  "files": {
+    "vendor/etc/cfg_noah_nr_vb.ini": "2870f9b5f490c24911f668eb980561b500bcde6afabeab7f4b04232dd57ec681",
+    "vendor/firmware/hi1105/pilot/wifi_cfg": "9be49c5fd2c2554f479a0a42b7e9d51b35dd0539af0e26850b263f8e23cd8b3d",
+    "vendor/firmware/hi1105/pilot/bfgx_cfg": "e5e9b83f4ffc30b502364faa6d9d2f8759c161cf1508a6ef7c4037eb5d1ce42a",
+    "vendor/firmware/hi1105/pilot/bfgx_and_wifi_cfg": "fa559ce5d3a9dac986c6479f31782824a10ae161754daa5c3897b17fcd952bc2",
+    "vendor/firmware/hi1105/pilot/VECTORS.bin": "8504140c672fa948f5d58914bf77cf1756517df9c865daed39f2ca57c32fab54",
+    "vendor/firmware/hi1105/pilot/RAM_VECTOR.bin": "b3d2ede29d0e0ac89d5dac63c64f17a9dfb792c96fd81254478060ab3c446b81",
+    "vendor/firmware/hi1105/pilot/WL_ITCM.bin": "fe3923de14c8cfd7a53f4fd81a0dc4d1b0590a73778c1fda50ae41c34e8b08bf",
+    "vendor/firmware/hi1105/pilot/PLAT_RAM_EXCEPTION.bin": "02528f5880d80b6951f8bc1d253984ed566c1c9bb27536d64d8ade88962c0bd8"
+  }
+}

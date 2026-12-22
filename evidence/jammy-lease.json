@@ -1,0 +1,110 @@
+{
+  "signature": "ce4d11ec22f0662cc67128ad827f89ca263e0591c1a5ced42dc1aa4fe57563dc",
+  "menu": {
+    "size": 14136,
+    "sha256": "0bc46fa759c9ea21f9442d6385d752da97b61659a2289b0b0defe4cd12992cce"
+  },
+  "image": {
+    "size": 14854,
+    "sha256": "4875ba40923b9b58da7ee2a997060553e274c9c4c17787c45bca141e1bcc2e2a"
+  },
+  "base_commit": "816a14c",
+  "previous": "jammy-ready.json",
+  "unit_tests": 136,
+  "hardware": {
+    "installed": true,
+    "operations": [
+      {
+        "utc": "20261218T075104.769730Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-lease",
+        "image": {
+          "size": 14854,
+          "sha256": "4875ba40923b9b58da7ee2a997060553e274c9c4c17787c45bca141e1bcc2e2a"
+        },
+        "menu": {
+          "size": 14136,
+          "sha256": "0bc46fa759c9ea21f9442d6385d752da97b61659a2289b0b0defe4cd12992cce"
+        }
+      },
+      {
+        "utc": "20261218T075108.500755Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-lease",
+        "image": {
+          "size": 14854,
+          "sha256": "4875ba40923b9b58da7ee2a997060553e274c9c4c17787c45bca141e1bcc2e2a"
+        },
+        "menu": {
+          "size": 14136,
+          "sha256": "0bc46fa759c9ea21f9442d6385d752da97b61659a2289b0b0defe4cd12992cce"
+        }
+      }
+    ],
+    "media_verified_before_and_after": true,
+    "previous_menu_backup_verified": true,
+    "reboot_request_accepted_once": true,
+    "user_report": {
+      "desktop": true,
+      "radio": "W3: Client did not create its interface before login.",
+      "address_request_reached": false,
+      "later_vendor_rss_kib": 7792,
+      "later_control_socket_present": true,
+      "assessment": "The initial 10 second failure was cached. Later socket availability confirmed by user, later response not tested.",
+      "return": "User reported selecting the Ubuntu poweroff icon and returning to UOS. Terminal reboot not tested."
+    },
+    "return_checks": {
+      "uos_roota_and_wlan": true,
+      "menu_and_boot_verified": true,
+      "ram_media_verified": true
+    },
+    "requested_utc": "20261218T075146.156732Z"
+  },
+  "vm": {
+    "passed": [
+      "normal",
+      "restart",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "vendor_protocol": true,
+    "late_shutdown_markers": true,
+    "reboot_watchdog_usec": 0,
+    "isolated_dhcp": true,
+    "rejected_foreign_lease": true,
+    "scope": "ARM64 QEMU with one restricted virtual NIC, no port forwarding. Vendor client with none driver and synthetic authentication. Actual BusyBox DHCP request, lease validation, address and no default route. Restart case first rejected a mismatched subnet, then obtained a valid lease without reboot. Physical radio, sound and vendor kernel untested.",
+    "restart_frame_sha256": "55a1f8b2eb7d09bebbf863a5276b0906c99b55020dc9d3006d5e2111529db091",
+    "restart_loop_warning": true,
+    "restart_late_warning": false,
+    "poweroff_frame_sha256": "74606d05149f37d297ba6420d157ff47abd126524b54d750663eb0d6d0b3c086",
+    "poweroff_loop_warning": true,
+    "poweroff_late_warning": false
+  },
+  "source_sha256_lf": {
+    "trial/jammy_lease.py": "6f4fcfcb0dea3fad8c6872da2f43a053ba39a2922bf6464b48908cf6bf92606a",
+    "trial/jammy_lease_build.py": "aaf62a26c86958b8ff0b0d147b25d5765dc14d007b1f2375fdfa6dffe4272f16",
+    "scripts/jammy_lease_host.py": "fe1bc16aa2fdcc3f3136fbf1f2440ef50a87ac1ce0d26010bd649080b0040fb6",
+    "scripts/trial_host.py": "ca0fd99d1c526c8302dc8227b87fe61f21a1c76d85a03a77208deaa00a960c1c",
+    "lab/jammy_lease.py": "688e0e1d3d78c63a15acb102e89179c0b4e15ef4b23e57db28f67e2ad48a8543",
+    "lab/jammy_ready.py": "bab5ac58648a8635803d055b1a52f1d5e7cf05f210756e6b2faf2c7842ba028b",
+    "lab/jammy_l420.py": "367175416b6a037343de2ea3d5eb0f6e4bcf6783d544f332016a609c4c1ef7e2",
+    "tests/test_jammy_lease.py": "1295cc9e798c94d021d3c9542022b6b075fc61ee16a26f484fd953a69c9ff5c2"
+  },
+  "before_shutdown_change": {
+    "signature": "cec40bc5c3f2b45963fee23d3670b062ebd42427c011bb474cd05443a5b9fa7a",
+    "passed": [
+      "normal",
+      "restart",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "installed": false
+  }
+}

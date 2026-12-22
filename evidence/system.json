@@ -1,0 +1,710 @@
+{
+  "lab": {
+    "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+    "addon": "77d8ec86d76a226a3b64abda6aa06c828a3a721dfcdea9b598a144b7aca62f9f",
+    "install": "aws",
+    "recover": "generic",
+    "native_ext4": true,
+    "home": true,
+    "stable_key": true,
+    "less": true,
+    "closed": true,
+    "refused": [
+      "suspend",
+      "dirty",
+      "wrong"
+    ],
+    "outside_data_unchanged": true
+  },
+  "package": {
+    "suite": "noble-updates",
+    "Architecture": "arm64",
+    "Version": "590-2ubuntu2.1",
+    "SHA256": "8afcfde098723965c4a11981ce09551d0e2da0733db4631415e3aa876ffa858c",
+    "Size": "141504",
+    "Filename": "pool/main/l/less/less_590-2ubuntu2.1_arm64.deb"
+  },
+  "hardware": {
+    "operations": [
+      {
+        "utc": "20261216T094305.492734Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "system",
+        "image": {
+          "size": 154114,
+          "sha256": "fecdaac72977f723d5f3840c842984e2025b3023cdf59c5ed6367f80000e5c5e"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T094326.061148Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "system",
+        "image": {
+          "size": 154114,
+          "sha256": "fecdaac72977f723d5f3840c842984e2025b3023cdf59c5ed6367f80000e5c5e"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T094353.467231Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "system",
+        "image": {
+          "size": 154114,
+          "sha256": "fecdaac72977f723d5f3840c842984e2025b3023cdf59c5ed6367f80000e5c5e"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "root_size": 34359738368,
+    "allocated": 34359746560,
+    "home_size": 17179869184,
+    "reboot_requested_utc": "20261216T094355.394058Z",
+    "uos_accepted_reboot": true,
+    "first_session": {
+      "installed": true,
+      "less": "590",
+      "root_ext4_mib": 31998,
+      "home_ext4_mib": 15999,
+      "home_marker": true,
+      "ssh_wifi": true,
+      "toolkit": true,
+      "codex_sandbox": true,
+      "transfer_bytes": 1884160,
+      "exit": "umount failure, user reported forced shutdown"
+    }
+  },
+  "recovery": {
+    "readonly_before": {
+      "home": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "readonly_after": {
+      "home": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "fields": [
+      "state",
+      "needs_recovery",
+      "orphan",
+      "allocated",
+      "readonly_e2fsck"
+    ],
+    "cloned_both": true,
+    "journal_only_on_copies": true,
+    "originals_retained": true,
+    "lab_cut_after_sync": true
+  },
+  "system2": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "bba4617fa70492dad236785042c2cef0f3dd7a200defb30ab74813b9a4ac2fc0",
+      "install": "aws",
+      "recover": "generic",
+      "native_ext4": true,
+      "home": true,
+      "stable_key": true,
+      "less": true,
+      "closed": true,
+      "refused": [
+        "suspend",
+        "dirty",
+        "wrong"
+      ],
+      "outside_data_unchanged": true
+    },
+    "private_root_simulated_pauses_before": 2,
+    "private_root_simulated_pauses_after": 0,
+    "operations": [
+      {
+        "utc": "20261216T095921.296495Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "system2",
+        "image": {
+          "size": 154259,
+          "sha256": "d3365031d7c6adb99ad44c63f24498fa31bb57c4d3b6fe7e22d9e006c834ef3f"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T095941.773032Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "system2",
+        "image": {
+          "size": 154259,
+          "sha256": "d3365031d7c6adb99ad44c63f24498fa31bb57c4d3b6fe7e22d9e006c834ef3f"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T100008.987354Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "system2",
+        "image": {
+          "size": 154259,
+          "sha256": "d3365031d7c6adb99ad44c63f24498fa31bb57c4d3b6fe7e22d9e006c834ef3f"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "reboot_requested_utc": "20261216T100010.881972Z",
+    "uos_accepted_reboot": true,
+    "hardware": {
+      "source": "user after second boot",
+      "terminal": true,
+      "manual_wifi": false,
+      "after_exit": "Still mounted: /sysroot status 32",
+      "clean_shutdown": false,
+      "returned_uos_verified": true,
+      "cause": "not identified"
+    }
+  },
+  "recovery_02": {
+    "readonly_before": {
+      "home": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "readonly_after": {
+      "home": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "fields": [
+      "state",
+      "needs_recovery",
+      "orphan",
+      "allocated",
+      "readonly_e2fsck"
+    ],
+    "cloned_both": true,
+    "journal_only_on_copies": true,
+    "originals_retained": true,
+    "lab_cut_after_sync": true,
+    "data_ext4_errors_count": 0,
+    "backup_suffix": "before-recovery-02",
+    "debugfs_readonly": {
+      "system_id_matches": true,
+      "initialized": true,
+      "less_installed": true,
+      "home_proof_matches": true
+    }
+  },
+  "guard": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "169c15919f75a6c20ed8e75b06c1c9a45e1c01947ec9808a6b8d64b96b128bd7",
+      "kernels": [
+        "aws",
+        "generic"
+      ],
+      "unchanged": true,
+      "loaded_package": true,
+      "closed": true
+    },
+    "operations": [
+      {
+        "utc": "20261216T101355.232365Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "guard",
+        "image": {
+          "size": 157406,
+          "sha256": "0f1a2dcaf75cf617317a5e95c6d4dff46dfc1d0045f68ce16426aad6df51ce96"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T101423.153175Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "guard",
+        "image": {
+          "size": 157406,
+          "sha256": "0f1a2dcaf75cf617317a5e95c6d4dff46dfc1d0045f68ce16426aad6df51ce96"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "reboot_requested_utc": "20261216T101425.077940Z",
+    "uos_accepted_reboot": true,
+    "hardware": {
+      "source": "user photo, reported exit, UOS verification",
+      "data_released": true,
+      "package_recovered": true,
+      "terminal": true,
+      "background_hi1105_after_prompt": true,
+      "exit": "loop busy /sysroot",
+      "clean_shutdown": false,
+      "automatic_reboot": true,
+      "returned_uos_verified": true,
+      "postcheck": {
+        "data_ext4_errors_count": 0,
+        "home_proof_matches": true,
+        "less_installed": true,
+        "journals_clean": true
+      }
+    }
+  },
+  "managed": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "766cac1ffa4ec5e4cf77c3e062e8b5801dd23148181a12201562e43cde3146bf",
+      "install": "aws",
+      "recover": "generic",
+      "native_ext4": true,
+      "home": true,
+      "stable_key": true,
+      "less": true,
+      "closed": true,
+      "refused": [
+        "suspend",
+        "dirty",
+        "wrong"
+      ],
+      "outside_data_unchanged": true
+    },
+    "busy": {
+      "addon": "766cac1ffa4ec5e4cf77c3e062e8b5801dd23148181a12201562e43cde3146bf",
+      "private_root_closed": true
+    },
+    "operations": [],
+    "before_prompt_change": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "d9b06f1fa41b99bfc46d2422187dee0ce96b12f87873a9fb63eea0ef3ff254d3",
+      "install": "aws",
+      "recover": "generic",
+      "native_ext4": true,
+      "home": true,
+      "stable_key": true,
+      "less": true,
+      "closed": true,
+      "refused": [
+        "suspend",
+        "dirty",
+        "wrong"
+      ],
+      "outside_data_unchanged": true
+    },
+    "blocked": "loop busy on RAM copy"
+  },
+  "compare": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "c051f6bdb4ba122cf333849fb3615425db7a87cc2cb5363afe12983d1474eefc",
+      "kernels": [
+        "aws",
+        "generic"
+      ],
+      "unchanged": true,
+      "loaded_package": true,
+      "closed": true
+    },
+    "operations": [
+      {
+        "utc": "20261216T102437.601387Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "compare",
+        "image": {
+          "size": 157999,
+          "sha256": "a4537b5d227eb86e0f7b28690c9a8eafdab301d728fa17efafcacf090bb8ebbe"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T102501.802297Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "compare",
+        "image": {
+          "size": 157999,
+          "sha256": "a4537b5d227eb86e0f7b28690c9a8eafdab301d728fa17efafcacf090bb8ebbe"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "reboot_requested_utc": "20261216T102503.711407Z",
+    "uos_accepted_reboot": true,
+    "hardware": {
+      "source": "user readout on L420D",
+      "result": "A PASS / Radio UP / B PASS",
+      "real_wifi_association_tested": false,
+      "uos_return_verified": true,
+      "after_clean": true
+    }
+  },
+  "warm": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "9be641d6d60410c768b89fd615b7a5a2187fc094909d9047a942cb7ad0bb9809",
+      "install": "aws",
+      "recover": "generic",
+      "native_ext4": true,
+      "home": true,
+      "stable_key": true,
+      "less": true,
+      "closed": true,
+      "refused": [
+        "suspend",
+        "dirty",
+        "wrong"
+      ],
+      "outside_data_unchanged": true
+    },
+    "busy": {
+      "addon": "9be641d6d60410c768b89fd615b7a5a2187fc094909d9047a942cb7ad0bb9809",
+      "private_root_closed": true
+    },
+    "operations": [
+      {
+        "utc": "20261216T103019.447860Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "warm",
+        "image": {
+          "size": 154916,
+          "sha256": "c1fae81ea32e37dbf89bc1a3517a240d2f4d6ff00d8732c0bd2a1f1acb463a4a"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T103041.227670Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "warm",
+        "image": {
+          "size": 154916,
+          "sha256": "c1fae81ea32e37dbf89bc1a3517a240d2f4d6ff00d8732c0bd2a1f1acb463a4a"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "remote_restart_requested": false,
+    "physical_exit": {
+      "source": "user on L420D",
+      "offline_closed": true,
+      "home_readback": true,
+      "less_version": "590",
+      "wifi_connected": true,
+      "online_closed": false,
+      "error": "loop busy",
+      "forced_power_off": true,
+      "which_loop": "unknown"
+    }
+  },
+  "recovery_03": {
+    "readonly_before": {
+      "home": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "readonly_after": {
+      "home": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "fields": [
+      "state",
+      "needs_recovery",
+      "orphan",
+      "allocated",
+      "readonly_e2fsck"
+    ],
+    "cloned_both": true,
+    "journal_only_on_copies": true,
+    "originals_retained": true,
+    "lab_cut_after_sync": true,
+    "data_ext4_errors_count": 0,
+    "backup_suffix": "before-recovery-03",
+    "debugfs_readonly": {
+      "system_id_matches": true,
+      "initialized": true,
+      "less_installed": true,
+      "home_proof_matches": true,
+      "home_field_marker": true
+    }
+  },
+  "link": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "2ead2c37c6b5c6400ccf5f20e28ae5dd31c4d908b2b2223e49e7a9d15645399e",
+      "kernels": [
+        "aws",
+        "generic"
+      ],
+      "unchanged": true,
+      "loaded_package": true,
+      "closed": true
+    },
+    "wifi_hardware_simulated": false,
+    "operations": [
+      {
+        "utc": "20261216T110307.812249Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "link",
+        "image": {
+          "size": 161648,
+          "sha256": "0b7e8e443f45ad1bf9406b7c254fe47ea763320405444499e116f86242d03e1a"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T110327.955812Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "link",
+        "image": {
+          "size": 161648,
+          "sha256": "0b7e8e443f45ad1bf9406b7c254fe47ea763320405444499e116f86242d03e1a"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T111159.130800Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "link",
+        "image": {
+          "size": 161648,
+          "sha256": "0b7e8e443f45ad1bf9406b7c254fe47ea763320405444499e116f86242d03e1a"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "hardware": {
+      "source": "user readout and UOS read-only checks",
+      "wifi_connected": true,
+      "exit_pass": true,
+      "ssh_login": "unverified",
+      "data_errors": 0,
+      "volumes_clean": true,
+      "home_proofs": true,
+      "less_installed": true
+    }
+  },
+  "linked": {
+    "lab": {
+      "base": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "addon": "95c944c4db5197e2a44db98915143c5921739a37bb7332240f71b0a886b1c405",
+      "install": "aws",
+      "recover": "generic",
+      "native_ext4": true,
+      "home": true,
+      "stable_key": true,
+      "less": true,
+      "closed": true,
+      "refused": [
+        "suspend",
+        "dirty",
+        "wrong"
+      ],
+      "outside_data_unchanged": true
+    },
+    "busy": {
+      "addon": "95c944c4db5197e2a44db98915143c5921739a37bb7332240f71b0a886b1c405",
+      "private_root_closed": true
+    },
+    "operations": [
+      {
+        "utc": "20261216T111534.094990Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "linked",
+        "image": {
+          "size": 160169,
+          "sha256": "4092cccbc785dcd1448b9708228deac8c899ca74df565ff2fb7ac2ceadb316e4"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T111604.589879Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "linked",
+        "image": {
+          "size": 160169,
+          "sha256": "4092cccbc785dcd1448b9708228deac8c899ca74df565ff2fb7ac2ceadb316e4"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T112151.515664Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "linked",
+        "image": {
+          "size": 160169,
+          "sha256": "4092cccbc785dcd1448b9708228deac8c899ca74df565ff2fb7ac2ceadb316e4"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      }
+    ],
+    "uos_accepted_reboot": true,
+    "hardware": {
+      "source": "现场确认与 Windows 经已配对的 Ubuntu SSH 登录执行 check、system、home、path、display、battery、check-tools",
+      "wifi_connected": true,
+      "ssh_pinned": true,
+      "path": "wlan0",
+      "return_route": "wlan0",
+      "uid": 1000,
+      "swap": false,
+      "kernel": "5.4.96-arm64-desktop",
+      "python": "3.12.3",
+      "less": "590",
+      "package_recovered": true,
+      "system_ext4_mib": 31998,
+      "home_ext4_mib": 15999,
+      "home_marker": true,
+      "holder_inaccessible": true,
+      "git": "2.43.0",
+      "codex_cli": "0.178.0",
+      "offline_sandbox": true,
+      "online_model_request": false,
+      "exit": {
+        "source": "user and post-boot checks",
+        "storage_safely_closed": true,
+        "uos_return": true,
+        "recorded_session": "online",
+        "data_errors_count": 0,
+        "journal_recovery_needed": false,
+        "readonly_fsck": {
+          "home": 0,
+          "system": 0
+        },
+        "home_markers_read": true,
+        "less_installed": true
+      }
+    }
+  }
+}

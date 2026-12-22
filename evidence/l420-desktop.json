@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-17",
+  "source_base": "816a14c",
+  "media": "noble-desktop.json",
+  "unit_tests": 103,
+  "source_sha256_lf": {
+    "lab/l420_accept.py": "5722d60103dc3ab2a1ef2b219d25c4b894299361410bdf5289277182651aa978",
+    "lab/l420_check.py": "c28579eb7ea63035996982e5ff7b2f8d8e4736955eef000d287f98c51cafc1a2",
+    "lab/l420_extra.sh": "9a3962ecfe9b5b3433f54c258f8a14d25329d7fd03ba051a63f425c74ed5810a",
+    "lab/l420_keyring.py": "ff66fe661fab465070e0e2800ea788a064368d8840cd16309c5c22daf04244c2",
+    "lab/l420_preflight.py": "871ab707cd30608f93b4db85a01ee6adb673d2e226b5c675c5ceca085dbe694e",
+    "lab/l420_seed.py": "c7581cc9fdcff7bcd54b38bccea82f08dd5f21da8674f73b7034ea1ccc7f529f",
+    "lab/l420_service.py": "887afc596c4ee5f616b9122b7a0561c94606fb47250c5f99ae9bc9ba2f530b58",
+    "lab/vm.py": "10f922d62420f21ba405c0faaace5e76b6f57a93cae463b8abe3eb836c3a8d46",
+    "scripts/gnome_client.py": "6f504d2f9fb37ae9752255b83fd828d96b32848138dc9114c29e642198c307c8",
+    "scripts/l420_host.py": "2d824ab0551024f509b5d83f886c8229b2a5e93f6e9ea65b57a7d1ff4c0071b6",
+    "scripts/l420_media.py": "ed3a08b52cbd8428f283e6eef43522f8c9781219e1ff7a9539a9f4565b04231a",
+    "scripts/l420_verify.py": "a55b5c093980e462f572a53c49df91c5a9e8f017c6028f93ef8e62c4e44ed89d",
+    "scripts/trial_host.py": "cb19223e27446f1345390516bcae4f9ed29492ea0523a4f8a12a5692183f17fb",
+    "tests/test_l420.py": "12ed51ac0679a21c86938e769d607df7b3bed47749944676f1456e97b8a4da71",
+    "trial/desk_debug.py": "bd21808a0f5dce2bf816b32967a684168ae8b37543e3b5a808cd19c5e3e3cc9b",
+    "trial/home_reserve.py": "15f5d293d13c0a1af130e2559042bace8a4245f51842602eb1d8020ab6dfdae3",
+    "trial/home_volume.py": "bacf72d835446fd70e6edb3fd30a917f79759c898f4812286b9b6fd32fd9f025",
+    "trial/l420_boot.py": "a576b8c818b48c15cb8951f88477cf881c2aec70af5f6d50ea28a38108039911",
+    "trial/l420_build.py": "6ef419316f7020e9b05fa22edd15f40a5c6e9c149dbd8b537ac3c7ff20bb7591",
+    "trial/l420_setup.py": "64e595f69c012c2f2c64f185d7429afbed16d19d0c5ac30d294af9855ab1e83b",
+    "trial/l420_wifi.py": "f83cc27c764a943f10702b686827a6e463e50437885b04e92c06e47112b16aa0",
+    "trial/network.py": "81a5bad78b82b2963e80531394455dd43f4aabd0593414eadc89cf42f8e320be",
+    "trial/panel_kms.conf": "0f17e856c3a17a553546726b0c4bf37862c82f06f9e6a63f96d72d9ecff84d03"
+  },
+  "simulation": {
+    "guest": "ARM64 QEMU, no NIC, synthetic 7 partitions, enrolled nested ext4",
+    "phases": [
+      "signed layer copy and closure",
+      "fresh installation through authenticated session",
+      "copy checkpoint through setup, two GDM logins and two poweroffs"
+    ],
+    "session": "ubuntu:GNOME, X11, Yaru",
+    "prior_document": true,
+    "readback": true,
+    "keyring_test": "mock only, stored on first login, automatically sent to fake socket on second login",
+    "protected_sectors_unchanged": true,
+    "lab_only": [
+      "virtual graphics and disk drivers",
+      "temporary password",
+      "fake socket",
+      "test unit",
+      "keyring canary"
+    ],
+    "recovery": "sync, simulated power cut, journal on clone and data readback passed",
+    "observer": "no NIC or disks, first oneshot reached and manual return verified"
+  },
+  "field": {
+    "staged_verified": [
+      "minimal.squashfs",
+      "minimal.zh.squashfs"
+    ],
+    "prior_exit": "UOS checked both enrolled volumes clean, allocated and e2fsck read-only exit 0",
+    "operations": [
+      {
+        "utc": "20261217T135657.383040Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "noble",
+        "image": {
+          "size": 14504,
+          "sha256": "b94316cb63459b5534b47c8de2e46c0f99f7625fa760b7a9e4a19decbe348125"
+        },
+        "menu": {
+          "size": 5809,
+          "sha256": "79b629ed3d6aba98fd14ce71b676dfc3f8c9386eb67e48cf49212384d972ff27"
+        }
+      },
+      {
+        "utc": "20261217T135701.017469Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "noble",
+        "image": {
+          "size": 14504,
+          "sha256": "b94316cb63459b5534b47c8de2e46c0f99f7625fa760b7a9e4a19decbe348125"
+        },
+        "menu": {
+          "size": 5809,
+          "sha256": "79b629ed3d6aba98fd14ce71b676dfc3f8c9386eb67e48cf49212384d972ff27"
+        }
+      }
+    ],
+    "desktop": "First installation reported complete, user photographed Ubuntu 24.04.5 welcome. No verified graphical login.",
+    "radio": "helper ready only. No verified connection.",
+    "last_visible_unit": "systemd-udevd-kernel.socket (OK)",
+    "diagnosis": "Unresolved. Console echoed Alt sequences. No confirmed SysRq sync or response to a single Ctrl-Alt-Del.",
+    "recovery": {
+      "reason": "Unresponsive early systemd startup. User confirmed forced power off, UOS accessible.",
+      "original_readonly": {
+        "home": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "system": [
+          1,
+          1,
+          0,
+          1,
+          4
+        ]
+      },
+      "generation": 4,
+      "method": "copy extents, journal only on copies, preallocation, readonly e2fsck and known markers on both before switching, preserved originals",
+      "switched_readonly": {
+        "home": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "system": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "outer_errors": 0,
+      "verified": [
+        "personal test markers and document",
+        "system enrollment",
+        "workstation, clock, eog, SVG component",
+        "native desktop installation ID and ubuntu-desktop-minimal"
+      ]
+    },
+    "quarantine": {
+      "operations": [
+        {
+          "utc": "20261217T141539.597375Z",
+          "mode": "install",
+          "stock_verified": true,
+          "profile": "noble-watch",
+          "image": {
+            "size": 2108,
+            "sha256": "10b88b25360a7209fed6caf37be7efa50cb71072b708edcbe3c5312d55141f67"
+          },
+          "menu": {
+            "size": 5758,
+            "sha256": "53c33dce079867c6af6b554e1c58e0f93223be5b1fbed66885e2f026a4d968db"
+          }
+        },
+        {
+          "utc": "20261217T141546.566789Z",
+          "mode": "verify",
+          "stock_verified": true,
+          "profile": "noble-watch",
+          "image": {
+            "size": 2108,
+            "sha256": "10b88b25360a7209fed6caf37be7efa50cb71072b708edcbe3c5312d55141f67"
+          },
+          "menu": {
+            "size": 5758,
+            "sha256": "53c33dce079867c6af6b554e1c58e0f93223be5b1fbed66885e2f026a4d968db"
+          }
+        }
+      ],
+      "previous_attachment_retained": true
+    },
+    "ram_observer": {
+      "samples": 2,
+      "interval_seconds": 25,
+      "child_marker": false,
+      "init_wait": "_do_fork",
+      "child_wait": "access_verify",
+      "returned_to_uos": true,
+      "source": "user photo and confirmation"
+    },
+    "vendor_service": {
+      "source": "read-only UOS SSH",
+      "systemd": "241",
+      "package": "deepin-elf-verify",
+      "version": "1.1.10-1",
+      "running": true,
+      "after": [
+        "basic.target",
+        "sysinit.target",
+        "systemd-sysusers.service",
+        "systemd-remount-fs.service"
+      ]
+    }
+  },
+  "recovery_source_sha256_lf": {
+    "trial/l420_watch.py": "96f1e4864e1f0779e0b386a3a99fa7dd981641ed4a3722aa0304e93343ec32b0",
+    "trial/l420_watch_build.py": "13ac78f956a4e5414e5d5bc3b2cb8939a7302960a816d8d986b53503b9cca0e0",
+    "scripts/l420_watch_host.py": "ed29f19256c26ae3ab89fa3be361e53f8631b0c0f8e03c8396df648ccae15df4",
+    "scripts/trial_host.py": "f5c9d4fd359ae19e95335f87cd80ca2cd9e36c72bfddd1a4d77f31c56febfb11",
+    "scripts/inspect_boot.py": "13a8a9ab88b6596b0de4142fc3d068c17c1354c1a925b9ed98be3a90166c25a9",
+    "trial/recover_copy.py": "9d99027ab65f519411f2c7dfa7e3dfa98a7b704154907fb1b70d8aa61a34ed98",
+    "scripts/l420_recover.py": "c105800fd3efab85684d8ade505c3a590dfc5cfba7ead735cd4987e620c6b2fe",
+    "lab/l420_watch_check.py": "9225a5988cfaf67eb8c8029bb7e5e879ac7bd7d2fa1519626f4f2eda17fe5b7c",
+    "lab/recovery_check.py": "91bfa6d65f5423e2cefa3eeb8696c3713c9a79a19c2682e42df8d2f1a415eaac",
+    "scripts/l420_service_info.py": "6441ed95a981f9ca436147a3ab48b99a10d6e506f63be305e1bf3109af579259",
+    "tests/test_l420.py": "1c3c1b8580f10c9fc1696bda28aec7d58c12f4c40b5676883ea8dba16dc14056"
+  }
+}

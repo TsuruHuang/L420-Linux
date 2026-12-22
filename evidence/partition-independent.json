@@ -1,0 +1,95 @@
+{
+  "date_pt": "2026-12-18",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "lab/partition_split.py": "dc1fd69f40ac40af7b39871760312064eac5d23e785088f128c7a58a44b0d42b",
+    "probes/partition-offline.py": "592f6bee147c5e574eaf9e9b1d3dbce23b8297f20983336dde8d726237de03fc",
+    "scripts/partition_backup.py": "bd7a03c4beaff34aa9cb2d4f03f55bcd1626e6b2e05abf1bc1a3e92160c4281b",
+    "scripts/partition_install.py": "63c2cfcc6457d2fff575d8b5722f9f9b7959f9f0aa3b9462a62f949e9678b36d",
+    "scripts/partition_plan.py": "e952209ef0702f76b23e26dc81e279b591ead741acc3e40f23db5b5e734a6a41",
+    "scripts/partition_stage.py": "f7ef9b44aa0efa2250d1b7098250849f8f378a443d932eb6591fb7ee9aaa5131",
+    "scripts/gnome_client.py": "4eb6dd19cf843409c5f68ce7e97a8b28f6f41ccb859b68303ca888360c209e86",
+    "trial/partition_boot.py": "d299507d96b2861a8201344560f0d41ab41748395766a6092ebc9356af001502",
+    "trial/partition_ram_build.py": "3ea47d1e43ddf334582f0daff35d6fa42df617a8349b30c32f5e55a153a5357f",
+    "trial/split_apply.py": "8b36c393bf4ebea028de7a372649ec462dbc61c2ba354839b9a29bc731c92a57",
+    "trial/split_build.py": "794f380f74d4c9eeffae5b7cf9c926313b201e8247068c798f689c542d5ec931",
+    "trial/split_check.py": "c85c421f6b1139faa8da69c53c732d8b3a719f93277ee0f525ea642afb3a3802",
+    "trial/split_table.py": "1deb6f467ee955ac29ed54ba0106ee6e422511b0177f852d90c38a8d7ad46c79",
+    "trial/stage_root.py": "96b36a21f5c1dc964aa4a671a3478a71188a7587e8c3c3cd753e2323aeb5c9f0",
+    "tests/test_partition_backup.py": "ece71781ce7937a5896b8d90f74a6c53a404ee99fc9e0a94bfedf4f31f32f03a",
+    "tests/test_partition_install.py": "52c996cb655af1c88b9310646b97f3b35d01287a943589d0f04090e9d1f11eff",
+    "tests/test_partition_ram.py": "6dd7e33ab9e6b17765b417e519e2724bb7057228212ceb525bb9ae40bbaa4f86"
+  },
+  "unit_tests": 189,
+  "lab": {
+    "arm64_4kn": [
+      "seed",
+      "shrink",
+      "jammy_sfdisk",
+      "split",
+      "early_root_without_radio_or_desktop",
+      "readback",
+      "byte_identical_restore"
+    ]
+  },
+  "field": {
+    "environment": "Maintenance RAM",
+    "backup": {
+      "verified": [
+        "Data_allocated_ext4",
+        "Boot_raw",
+        "EFI_raw",
+        "GPT_before",
+        "GPT_after"
+      ],
+      "restore_on_hardware": false
+    },
+    "original_offline_check": true,
+    "metadata_copy_check": true,
+    "preflight_write_count": 0,
+    "data_mib": 299899,
+    "independent_mib": 98304,
+    "available_mib": 91909,
+    "root_compared_bytes": 103079215104,
+    "partition_checks": [
+      "both_GPT_headers_and_arrays",
+      "all_protected_GPT_entries_identical",
+      "swap_idle",
+      "Data",
+      "Boot",
+      "both_Noble_images",
+      "Daily_paths",
+      "Independent"
+    ],
+    "protective_mbr": {
+      "chs_offsets_changed": [
+        448,
+        451
+      ],
+      "pad_bytes_changed": 3584,
+      "boot_code_unchanged": true
+    },
+    "factory_boot_hashes": true,
+    "grub_syntax": true,
+    "final_menu_readback": true,
+    "menu": [
+      "Ubuntu 22.04 Independent",
+      "Ubuntu 22.04 Daily",
+      "Ubuntu 24.04 GNOME Desktop",
+      "Ubuntu 22.04 Maintenance RAM"
+    ],
+    "read_only_unmounted_at_handoff": true,
+    "reboot_requested": false
+  },
+  "pending": [
+    "first boot",
+    "desktop login",
+    "radio and network",
+    "clock",
+    "Codex offline and online",
+    "software and file persistence",
+    "restart and poweroff",
+    "UOS and fallback boots",
+    "OEM recovery compatibility"
+  ]
+}

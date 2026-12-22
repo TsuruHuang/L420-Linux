@@ -1,0 +1,52 @@
+{
+  "base": "816a14c",
+  "system": "Ubuntu 22.04 Independent",
+  "sha256": {
+    "trial/partition_wifi.py": "8a5c1319bc10f1b3aa7fbb7f944a9fb6696858fe47ead41483c16700b9678d15",
+    "trial/nearby.py": "2154c2744368a64ddb67f89239747874787c9c105712a6dc8bd90cfb9d2577f6",
+    "trial/wifi_update.py": "e316d594bf689d90dc8795a3f378a01635a89e55bf256f0f400145ec00901508",
+    "tests/test_partition_wifi.py": "baa8937b64a81d7a2c1d7da4cb8d6209d8eb61e0ea26612b63b46e59a360c837",
+    "lab/jammy_radio_check.py": "ac2e1c1c775845bdbb2da945b7887877060ae4bbc0732cf096f3a226573c2dcc"
+  },
+  "unit_tests": 208,
+  "lab": {
+    "temporary_boot_bytes": 129188738,
+    "driver": "none",
+    "stage_select_remove": [
+      "psk",
+      "sae",
+      "open",
+      "owe",
+      "peap"
+    ],
+    "association": false
+  },
+  "field": {
+    "sae_in_key_mgmt": false,
+    "sae_in_auth_alg": true,
+    "gtk_cancelled_dialog_checks": 7,
+    "disabled_temporary_profiles_readback_and_removal": [
+      "SAE",
+      "NONE",
+      "OWE",
+      "WPA-EAP"
+    ],
+    "active_wpa2_and_profiles_unchanged": true,
+    "visible_selectable_rows": {
+      "wpa2": 13,
+      "open": 2,
+      "enterprise": 1
+    },
+    "unchanged_vendor_process": true,
+    "oom_kill_before_after": [
+      92,
+      92
+    ]
+  },
+  "pending": [
+    "association with non-WPA2 hotspot",
+    "PEAP TLS verification on real network",
+    "switch and rollback",
+    "relogin"
+  ]
+}

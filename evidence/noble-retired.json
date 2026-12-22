@@ -1,0 +1,47 @@
+{
+  "date_utc": "2026-12-19",
+  "machine": "L420D Ubuntu 22.04 Independent",
+  "scope": "remove inactive standard Desktop and its two installers inside the existing 24.04 images",
+  "pre_cleanup_windows_backup": {
+    "compressed_bytes": [2731318001, 2178997690],
+    "zero_filled_free_space": true,
+    "decoded_sha256_and_volume_identity_checked": true,
+    "decoded_bytes": [34359738368, 17179869184],
+    "restore_tested": false
+  },
+  "live": {
+    "block_bytes": 4096,
+    "unchanged_image_lengths": [34359738368, 17179869184],
+    "removed": [".noble-desktop-v1", ".kirin-noble-source/minimal.squashfs", ".kirin-noble-source/minimal.zh.squashfs"],
+    "signed_installer_digests_matched": true,
+    "retained_paths_verified": [53742, 524],
+    "blocks_used_before_counted": [1710424, 727317],
+    "blocks_free_after": [7763868, 3935821],
+    "blocks_reserved_after": [419430, 209715],
+    "inodes_used_after": [53747, 534],
+    "reclaimed_inside_images_bytes": [4446961664, 1920344064],
+    "read_only_fsck_no_discrepancies_after": true,
+    "data_available_bytes_before_and_after": 328444264448,
+    "boot_changed": false,
+    "boot_tested": false,
+    "images_resized": false
+  },
+  "isolated_copies": {
+    "candidate_blocks": [1572864, 524288],
+    "candidate_free_blocks": [1059160, 328513],
+    "candidate_reserved_blocks": [78643, 26214],
+    "candidate_directory_mtimes_changed": [4667, 215],
+    "minimum_blocks": [765097, 325303],
+    "next_estimate_blocks": [765097, 325303],
+    "minimum_free_blocks": [265734, 132612],
+    "minimum_reserved_blocks": [38253, 16263],
+    "minimum_directory_mtimes_changed": [5489, 215],
+    "retained_data_modes_owners_links_xattrs_match": true,
+    "zstd_level3_threads2_bytes": [516992908, 231740361],
+    "compressed_result_saved": false,
+    "startup_config_roundtrip_in_memory": true
+  },
+  "unit_tests": 295,
+  "synthetic_arm64_test": "lab.noble_retire",
+  "worker_sha256": "32480b8641f6879e52a6104664fd713e90af7f37a6b7fd681468b7f9b2da7a2d"
+}

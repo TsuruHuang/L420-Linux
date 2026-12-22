@@ -1,0 +1,104 @@
+{
+  "date_pt": "2026-12-18",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/partition_stage.py": "330cbc8bbb8282a53737202f66c7b38d143a1960512c359c83546a7db195d161",
+    "trial/partition_repair.py": "ebd33260bfae8c0db51046b73c51fb031849ce4da64c22574a31d17a3dea64af",
+    "trial/partition_sssd.py": "e9d03a0b41fb8470c0bd590628d043bbe175e09a717fc50b9cb9daf002e38d59",
+    "trial/partition_ssh.sh": "74a9379395e3bf7e4c83e1f479901c3118d21fd46fcddb5531eb0f47643e922e",
+    "trial/stage_root.py": "db9c522a628660b6d0751317544e09326dffd2035c57fa9071609653603b2429",
+    "tests/test_partition_install.py": "539e26f7ef537270c515be6fa94dd2b0f81afe2fc4e4061618079ffdf1ce8cbc",
+    "probes/partition-health.py": "1ba117ca9ebb5905272638b3865fe863aa6e7653a87cea77474dad7c1ac3166c",
+    "lab/partition_ram.py": "6248b39519b2e27b1cfbc5cc435dd33af6487eb8a5ea2cf8c2652c0bedc4e910"
+  },
+  "unit_tests": 192,
+  "lab": [
+    "policy and five masks",
+    "SSH check, key generation and reuse without listener",
+    "SSSD with and without configuration",
+    "offline checks",
+    "poweroff",
+    "synthetic disk unchanged"
+  ],
+  "field": {
+    "root_and_home": "Independent ext4 slot 8",
+    "protected_slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "root_errors": 0,
+    "first_boot": {
+      "total_seconds": 141.032,
+      "wait_online_seconds": 120.707,
+      "networkd_restarts": 90,
+      "oom_kill_count": 92,
+      "killed_comm": {
+        "systemd-network": 91,
+        "networkctl": 1
+      },
+      "last_kill_seconds": 780.208,
+      "sssd_dependency_messages": 7
+    },
+    "before": {
+      "user_masks_correct": 3,
+      "typo_mask": true,
+      "seconds": 60,
+      "oom_count_range": [
+        92,
+        92
+      ],
+      "available_mib": [
+        14110,
+        14129
+      ]
+    },
+    "after": {
+      "inactive_masked_network_units": 5,
+      "renderer_limit_on_next_login": 3,
+      "seconds": 60,
+      "available_mib": [
+        14125,
+        14126
+      ],
+      "oom_count_range": [
+        92,
+        92
+      ],
+      "last_check_uptime_s": 4324,
+      "final_oom_count": 92,
+      "failed_units": 0,
+      "unconfigured_sssd_autostart": false,
+      "sssd_socket_links_preserved": 7,
+      "active": [
+        "kirin-lease.service",
+        "kirin-lease.path",
+        "NetworkManager.service"
+      ]
+    },
+    "ssh": [
+      "verified current manual connection",
+      "kssh file hash and permissions",
+      "sshd configuration check only",
+      "stock ssh service masked"
+    ],
+    "codex": [
+      "CLI 0.178.0",
+      "sandbox 42",
+      "rg 16.0.0"
+    ],
+    "reboot_requested": false
+  },
+  "pending": [
+    "subsequent boot time and OOM",
+    "SSSD next boot",
+    "wifi reconnect",
+    "kssh foreground on a new boot",
+    "clock and internet",
+    "online model call"
+  ]
+}

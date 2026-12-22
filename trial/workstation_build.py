@@ -9,7 +9,7 @@ from pathlib import Path
 from lab.build import Cpio, check
 from scripts.boot_archive import members
 from scripts.collect import digest
-
+from scripts import workstation_stage as stage
 from trial import system_build as system
 
 HERE = system.HERE
@@ -77,3 +77,56 @@ def tar_bytes(files):
             member.size,member.mode=len(data),mode
             out.addfile(member,io.BytesIO(data))
     return buf.getvalue()
+
+
+def payload():
+    raw=(stage.CACHE/'packages.json').read_bytes()
+    check(digest(raw)==LOCK,'package lock')
+    records=json.loads(raw)
+    files={}
+    for name, rec in records.items():
+        data=(stage.POOL/(name+'.deb')).read_bytes()
+        check(digest(data)==rec['SHA256'],'package mismatch '+name)
+        files['panel/offline/'+name+'.deb']=(0o644,data)
+    names=sorted(set(records)-set(stage.EXTRA))
+    check(len(names)==380,'desktop set')
+    files['panel/packages.json']=(0o644,json.dumps(names).encode())
+    return files
+
+
+def addon(cfg, base, support):
+    fixture=cfg['disk']=='vda'
+    original=system.addon(cfg,base,managed=True,linked=True)
+    archive=members(original)[1]
+    files={}
+    with tarfile.open(fileobj=io.BytesIO(archive['system.tar'][1])) as tar:
+        for m in tar:
+            files[m.name]=(m.mode,tar.extractfile(m).read())
+    key='usr/local/sbin/kirin-system'
+    files[key]=(0o644,supervisor(files[key][1],fixture))
+    # Wi-Fi success does not authorize an SSH login. The local debug terminal controls that.
+    mode,code=files[key]
+    start=code.index(b'    for _ in range(80):',code.index(b'def request_login'))
+    code=code[:start]+b'    return True\n\n\n'+code[code.index(b'def bridge():',start):]
+    files[key]=(mode,code)
+    if not fixture:
+        check(system.home.PARTS==cfg['parts'] and cfg['disk']=='sdd' and
+              cfg['size']==system.home.SIZE and cfg['system_size']==system.SIZE,'enrollment')
+    files['panel/install.py']=(0o644,(HERE/'workstation_install.py').read_bytes())
+    files.update({'panel/'+name:(0o644,data) for name,data in support.items()})
+    entry=archive['system-init'][1].replace(b'1200M',b'2400M')
+    entry=system.replace(entry,b'test -x /newroot/sbin/init',
+        b'grep -qw kirin_station /proc/cmdline\ntar --numeric-owner -xpf /packages.tar -C /newroot\n'
+        b'cat /newroot/etc/kirin/authorized_keys > /newroot/panel/debug.pub\ntest -x /newroot/sbin/init')
+    c=Cpio()
+    c.add('system.tar',tar_bytes(files),stat.S_IFREG|0o600)
+    c.add('station-init',entry)
+    c.add('TRAILER!!!',mode=0)
+    return gzip.compress(bytes(c.raw),mtime=0)
+
+
+def package_layer():
+    c=Cpio()
+    c.add('packages.tar',tar_bytes(payload()),stat.S_IFREG|0o600)
+    c.add('TRAILER!!!',mode=0)
+    return gzip.compress(bytes(c.raw),compresslevel=1,mtime=0)

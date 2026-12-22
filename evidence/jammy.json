@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-17",
+  "base_commit": "816a14c",
+  "vm": {
+    "kernel": "6.8.0-155-generic",
+    "drives": 0,
+    "nics": 0,
+    "flags_image_sha256": "d56e6492dea1bd8b5881b401720ded8af22180b3bae5f7c78de1c50bd336737a",
+    "normal": "started by 12s",
+    "trace": [
+      "systemd",
+      "/usr/bin/touch"
+    ],
+    "waiting": "sleep child of PID 1 at 12s and 37s",
+    "failed": "reported failure, no marker at 12s and 37s",
+    "manual_return_count": 4
+  },
+  "uos": {
+    "operations": [
+      {
+        "utc": "20261218T041646.734604Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-watch",
+        "image": {
+          "size": 161553274,
+          "sha256": "d68fbab8ff616f17f0910a0e5986952de6ee3b25804e60c314dc30be65670be7"
+        },
+        "menu": {
+          "size": 7103,
+          "sha256": "50df1e05aafb7badeaf47d35947677e0b249943b02afddbc06f940d7da5e94a2"
+        }
+      },
+      {
+        "utc": "20261218T041650.433646Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-watch",
+        "image": {
+          "size": 161553274,
+          "sha256": "d68fbab8ff616f17f0910a0e5986952de6ee3b25804e60c314dc30be65670be7"
+        },
+        "menu": {
+          "size": 7103,
+          "sha256": "50df1e05aafb7badeaf47d35947677e0b249943b02afddbc06f940d7da5e94a2"
+        }
+      }
+    ],
+    "boot_available_after": 701452288,
+    "normal_reboot_accepted": true,
+    "returned": {
+      "ssh": true,
+      "roota": true,
+      "wlan0_up": true,
+      "verification_service": "active",
+      "uptime_seconds": 43
+    }
+  },
+  "hardware": {
+    "source": "user corrected screen reading",
+    "first_service_marker": "KIRIN CHILD STARTED",
+    "independent_return_prompt": "KIRIN RAM ONLY",
+    "desktop_tested": false,
+    "wifi_tested": false,
+    "persistent_boot_tested": false
+  },
+  "field_source_sha256_lf": {
+    "scripts/jammy_media.py": "99b189942e406be0abe1a543eb2eacc6354b077d30d1a957882fb4a60e418a31",
+    "scripts/jammy_host.py": "e480ab91994bda45b403e08b39daee1622e41ef1142dca9edaf64c19ef182265",
+    "trial/jammy_watch.py": "28cfbf59709bc7856f337b3dca942359fa079c2f23dc512ab41f34648212568f",
+    "lab/jammy_check.py": "1797b521100d654a30e395ad8584b8adaea186c048cf66314f79aa385c30055d",
+    "tests/test_jammy.py": "2b1e8ae1d3f72bf3c5a657b2d6f3fc08b0b61396ce9b8815e876981b2cb469ff",
+    "scripts/trial_host.py": "99ce68c175164b735c796ed1a63cda954e2403a10fd73e08ff9e664d77cc5970",
+    "trial/l420_watch.py": "96f1e4864e1f0779e0b386a3a99fa7dd981641ed4a3722aa0304e93343ec32b0",
+    "trial/l420_watch_build.py": "13ac78f956a4e5414e5d5bc3b2cb8939a7302960a816d8d986b53503b9cca0e0",
+    "lab/l420_spawn_check.py": "50ef85d6eb7151ac4feb1b1fc9c505f5c240c31834d1f0b573fb109cf726c603",
+    "trial/station_menu.py": "642b9cfe722055e5addac941f0cedfd6bb0e0c6301a58cd85c6e8b3134159ec0"
+  },
+  "desktop_vm_source_sha256_lf": {
+    "lab/jammy_desktop.py": "b5553d295a14ce99c5d0943e067b2c7a3553e1519d57bfa8f6f005b6b9a2229e",
+    "scripts/jammy_media.py": "6d968f1ae051bdde9a573a3ada7c5b9bc3be049d5758051747477e5666777bcd",
+    "lab/noble_init.sh": "9b3ac5d457254d3b24c299dde235845aec4fd328e09e6484183ea743772b6d4a",
+    "lab/noble_check.py": "c58df2c05c9eaac5f9206aa1bb522907a54d06de557c13a83b07df6c4addb63f",
+    "lab/noble_check.sh": "387b6e6e4473762d9e9dba12c9eaf3bc3048ff8097ed081aa9e3d4e1a3ac7880",
+    "tests/test_jammy.py": "40c240b52c81a845bf1f711150d2fa4a71cb53622ad47ef68f7b91b2a915ba52"
+  },
+  "desktop_vm": {
+    "read_only_pi_root": true,
+    "network": false,
+    "temporary_overlay": true,
+    "systemd": "249.11-0ubuntu3.12",
+    "gnome_shell": "42.9-0ubuntu2.2",
+    "session": "ubuntu:GNOME",
+    "type": "wayland",
+    "local_login": true,
+    "desktop_pixels": true,
+    "file_same_session": true,
+    "worker_active_after_guest_seconds": 55,
+    "poweroff_count": 2,
+    "warnings": [
+      "First run attempted swapfile activation and failed. Second run masked mkswap and swapfile, verified absent and inactive.",
+      "SSSD dependency messages, enterprise authentication untested."
+    ],
+    "persistence_tested": false
+  }
+}

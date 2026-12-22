@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JWM>
+  <RootMenu onroot="123" height="54">
+    <Program label="终端    Ctrl Alt T">/bin/bash /panel/desk_terminal</Program>
+    <Program label="记事本    Ctrl Alt N">python3 -ISB /panel/desk_app.py notes</Program>
+    <Program label="Wi-Fi    Ctrl Alt W">touch /run/desk/open</Program>
+    <Separator/>
+    <Program label="返回文字界面    Ctrl Alt Q">touch /run/desk/leave</Program>
+  </RootMenu>
+  <Desktops width="1" height="1">
+    <Background type="gradient">#16354C:#126761</Background>
+  </Desktops>
+  <Tray x="0" y="-1" height="76" autohide="off">
+    <TrayButton label="   Kirin   ">root:1</TrayButton>
+    <Spacer width="28"/>
+    <TrayButton label="   终端   ">exec:/bin/bash /panel/desk_terminal</TrayButton>
+    <Spacer width="28"/>
+    <TrayButton label="   记事本   ">exec:python3 -ISB /panel/desk_app.py notes</TrayButton>
+    <Spacer width="28"/>
+    <TrayButton label="   Wi-Fi   ">exec:touch /run/desk/open</TrayButton>
+    <Spacer width="20"/>
+    <TaskList maxwidth="320"/>
+    <Clock format="  %H:%M UTC  "/>
+    <Spacer width="28"/>
+    <TrayButton label="  返回文字  ">exec:touch /run/desk/leave</TrayButton>
+  </Tray>
+  <WindowStyle decorations="flat">
+    <Font>Sans-17</Font><Width>4</Width><Height>54</Height><Corner>8</Corner>
+    <Foreground>#C0CDDA</Foreground><Background>#243C50</Background>
+    <Active><Foreground>#FFFFFF</Foreground><Background>#126B69</Background></Active>
+  </WindowStyle>
+  <TrayStyle decorations="flat">
+    <Font>Sans-18</Font><Background>#102638</Background><Foreground>#F4FBFC</Foreground>
+    <Active><Background>#176760</Background><Foreground>#FFFFFF</Foreground></Active>
+  </TrayStyle>
+  <TaskListStyle list="all" group="false">
+    <Font>Sans-16</Font><Background>#193649</Background><Foreground>#CBDFE7</Foreground>
+    <Active><Foreground>#FFFFFF</Foreground><Background>#137568</Background></Active>
+  </TaskListStyle>
+  <MenuStyle decorations="flat">
+    <Font>Sans-18</Font><Background>#F3F9FB</Background><Foreground>#102638</Foreground>
+    <Active><Foreground>#FFFFFF</Foreground><Background>#126B69</Background></Active>
+  </MenuStyle>
+  <FocusModel>click</FocusModel>
+  <MoveMode>outline</MoveMode><ResizeMode>outline</ResizeMode>
+  <Key mask="A" key="Tab">next</Key>
+  <Key mask="A" key="F4">close</Key>
+  <Key mask="CA" key="t">exec:/bin/bash /panel/desk_terminal</Key>
+  <Key mask="CA" key="n">exec:python3 -ISB /panel/desk_app.py notes</Key>
+  <Key mask="CA" key="w">exec:touch /run/desk/open</Key>
+  <Key mask="CA" key="q">exec:touch /run/desk/leave</Key>
+  <Mouse context="title" button="1">move</Mouse>
+  <Mouse context="title" button="11">maximize</Mouse>
+  <Mouse context="border" button="1">resize</Mouse>
+  <Mouse context="close" button="-1">close</Mouse>
+  <Mouse context="maximize" button="-1">maximize</Mouse>
+  <Mouse context="minimize" button="-1">minimize</Mouse>
+</JWM>

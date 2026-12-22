@@ -1,0 +1,114 @@
+{
+  "date_utc": "2026-12-19",
+  "base": "816a14c",
+  "system": "Ubuntu 22.04 Independent",
+  "test_count": 215,
+  "field": {
+    "pre_change_boot": {
+      "user_reported_restart": true,
+      "systemd_seconds": 22.234,
+      "old_file_checksums_match": true,
+      "sqlite_ok": true
+    },
+    "bluetooth": {
+      "vendor_tool_sha256": "995afbebc2b336d2d5876035f7fa4fff7b50126230bc1e2b7952171609a19a16",
+      "powered": true,
+      "scan_started": true,
+      "discovery_reports": true,
+      "scan_ended": true,
+      "user_confirmed_device_connected": true,
+      "bluetooth_audio_registered": true,
+      "guard_skipped_duplicate_attach": true,
+      "boot_timer_enabled": true
+    },
+    "audio": {
+      "test": "User heard tones before and after restarting PulseAudio and switching to the installed amplifier service",
+      "profile": "output:analog-stereo",
+      "pcm": "S16_LE stereo 48000",
+      "period_frames": 960,
+      "buffer_frames": 1920,
+      "amp_count": 2,
+      "amp_model": "tfa9874",
+      "amp_unit_active": true,
+      "socket_watcher_enabled": true,
+      "firmware_file_verified": true,
+      "dsp_firmware_not_loaded_warnings_during_confirmed_playback": true,
+      "mic_tested": false
+    },
+    "fingerprint": {
+      "ubuntu_readers": 0,
+      "uos_vendor_and_teecd_isolated_loader_checks": true,
+      "temporary_dependencies_removed": true,
+      "live_tee_started": false,
+      "changed_login": false
+    },
+    "usb": {
+      "mount": "manual, vfat, noexec nodev nosuid",
+      "connection_mbps": 5000,
+      "verified_mib": 16,
+      "temporary_file_removed": true,
+      "unmounted": true,
+      "desktop_automount": false
+    },
+    "external_display": {
+      "user_confirmed": [
+        "1080p mirror",
+        "dual 1080p 60 Hz vertical",
+        "internal 2160x1440 60 Hz left, HDMI 1920x1080 120 Hz right"
+      ],
+      "failed": [
+        "4K extended",
+        "some initial horizontal attempts at 1080p60 and 720p60"
+      ],
+      "current_framebuffer": [
+        4080,
+        1440
+      ],
+      "limit": [
+        4096,
+        2160
+      ],
+      "cause_unknown": true
+    },
+    "after": {
+      "uptime_seconds": 2173,
+      "oom_kill": 0,
+      "failed_units": 0,
+      "ext4_errors": 0,
+      "wlan_up": true,
+      "first_seven_partitions_read_only": true
+    },
+    "post_change_full_boot_tested": true,
+    "post_change_boot": {
+      "systemd_seconds": 24.996,
+      "oom_kill": 0,
+      "ext4_errors": 0,
+      "failed_system_units_before_network_change": 0,
+      "first_seven_partitions_read_only": true,
+      "old_file_checksums_match": true,
+      "sqlite_ok": true,
+      "user_confirmed_auto_wifi": true,
+      "bluetooth_attach_seconds": 51.292,
+      "controller_powered": true,
+      "paired_device_count": 1,
+      "bluetooth_reconnect_verified": false,
+      "amp_start_seconds": 39.170,
+      "user_confirmed_sound": true,
+      "dsp_warning_persists": true,
+      "hdmi_initially_black": true,
+      "user_recovered_via_mirror_then_extend": true,
+      "observed_external_modes": ["3840x2160@30", "1920x1080@120", "1920x1080@60", "1920x1080@120"],
+      "framebuffer_history": [[4080, 1440], [1920, 1080], [4080, 2160]],
+      "edid_extension_parse_warning": true
+    }
+  },
+  "deployed_sha256": {
+    "amp.py": "7b874a01e0879c07b3392b39f4ddfb0a703f01544b22df221280c6cbd7d1e54c",
+    "default.pa": "9b3c7f517cbaa8eb768c37ab5c60b13c15c50826877336584e0fdd70f0555c9f",
+    "kdual": "5e3c96150ad20468bccdd6841554c5c0c299028d6b2f1312f5a10155ec63f4d6",
+    "kirin-bluetooth.service": "2477280958693a43b6112e9a6851c6034ce16d3958c6e2ce062cd0c57c41397e",
+    "kirin-bluetooth.timer": "61a80e06021f9b7c7418b4a0f8eb7372393246df89a021b64575a716661fefb3",
+    "kirin-speakers.path": "d808458c51b1f6eb4d31be61ceed7c1ea46aebe9bfd78a3c51181d6993d7062e",
+    "kirin-speakers.service": "608fa5f70b510564ec11ec9e3f16e34a8fcc7cfb4a1f492bc419f1e1812f87ae"
+  }
+}

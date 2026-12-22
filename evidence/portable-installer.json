@@ -1,0 +1,84 @@
+{
+  "date_utc": "2026-12-19",
+  "tests": 340,
+  "build": "CPython 3.12.10 x64 / PyInstaller 6.22.3, Windows 11",
+  "published": false,
+  "code_signed": false,
+  "release": {
+    "L420-Ubuntu-22.04.zip": {
+      "bytes": 1516387521,
+      "sha256": "579a332337b6e53d43930a14b8303c503cd18abda608b51dfcf32ba47c46533c"
+    },
+    "L420-Setup.exe": {
+      "bytes": 18707658,
+      "sha256": "8c2ce6e2a483e73ab81609103ca78ff204b2f6f67ad5c1f88d4d47e661e983aa"
+    }
+  },
+  "media": {
+    "jammy.squashfs": [
+      1375035392,
+      "2d01d53f1bbdab392e58fd3874a35029b728898e4f6722485785eded7d726621"
+    ],
+    "kirin-ubuntu-ram.gz": [
+      122359323,
+      "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1"
+    ],
+    "libnl-3-200_3.7.0-0.3build1.1_arm64.deb": [
+      57476,
+      "be2e96607e4c6e745b9ef1ec11d8192f5603721a7a5a9989524ea3d7a7f6db16"
+    ],
+    "libnl-genl-3-200_3.7.0-0.3build1.1_arm64.deb": [
+      12226,
+      "2670fb9316dbe34c688c06d5ebc737394ae65e5210a677ec08e58fd70a2c6d27"
+    ],
+    "libnl-route-3-200_3.7.0-0.3build1.1_arm64.deb": [
+      181950,
+      "cce89a1737de041f03f47f71a7b177c3c22b4bc8085a39d84158ce56a8d07032"
+    ],
+    "libpcsclite1_2.0.3-1build1_arm64.deb": [
+      21806,
+      "5b107b3dc85fa6f3b051c63b4cbbd064d13543e9881dd777653f0e48c3d85d51"
+    ],
+    "wireless-regdb_2026.05.30-0ubuntu1~24.04.1_all.deb": [
+      7714,
+      "e4ee541d99f009f1225100fead946907afe3ad9b614fd5707f7363d7a9c03d39"
+    ]
+  },
+  "isolated_build": [
+    "Fresh tree with 48 Python modules, resource allowlist, manifests and no previous references or logs",
+    "Clean temporary venv from 16 hash-locked Windows wheels and 7 pinned release media files",
+    "Automatic extraction of the 9-file archive into a separate temporary directory and packaged self-test",
+    "Repeated packaged test with PATH restricted to System32, with and without private driver ZIP",
+    "Six Tk pages, five navigation transitions with mocked actions, Windows user key protection and SSH key parsing",
+    "Compared 7 rebuilt package hashes and 6 network support files with validated release",
+    "Reassembled boot files with sealed stock fixture and synthetic disk, verified vendor wireless loader on diskless QEMU"
+  ],
+  "physical_read_only": [
+    "Portable transport on Windows verified known UOS host before authentication",
+    "Board, firmware, kernel, memory and UOS matched. Seven-partition layout did not match on existing development machine. All 30 driver pins matched."
+  ],
+  "not_tested": [
+    "Independent Windows user or second PC",
+    "Fresh seven-partition UOS staging and RAM session",
+    "Full backup, recovery, physical install and graphical first login",
+    "Rebuilding pinned desktop and bootstrap from upstream sources in the clean environment",
+    "Public download channel"
+  ],
+  "sha256_lf": {
+    "scripts/factory_client.py": "768e00200b801d333f62a860486f875b2f55f1c7419395b4eaa493db63c46911",
+    "scripts/factory_install.py": "6d4cb70b747bd3c3351ac75f9f4cde54d22108104af5d1ac67172956f9faaf1c",
+    "scripts/factory_prepare.py": "a4ff5e79f132a2d0c891eaec6175d2c834fa790f228899182cb59cd0350bead8",
+    "scripts/factory_media.py": "5f68253ccf56fa3a08a2baa399f1c71f99018609751037f850d79aab34dc39f9",
+    "scripts/factory_portable.py": "1b6c2e533a2980fb682652af450f386777549e2f7902727a0c5fd95c3a4f5120",
+    "scripts/factory_wizard.py": "0ee32bc91c6490e9f2aaaf1b6f52becd6b3e19675e0b4ffda4a372bd784325d3",
+    "scripts/factory-windows.txt": "fd222f60a06a1e8bcee3c4c7f7698ff9f3fccd270690e40f1bad93d52eb666a0",
+    "scripts/make_portable.py": "c307550e47c98f2143e08dffd21bfabcda3b8ad20a42b3ba346047dc9302c04b",
+    "scripts/partition_backup.py": "95465439356649d382c4342f38e161cbede7dec8a2ce961b6318cf7d4c5e4299",
+    "scripts/kirin_packages.py": "0f7a6b3d163bdcc32dd1069ef526873e44ceb5c513b607f4d83f9f4409845529",
+    "lab/build.py": "830a94b5e76da7848dab4975039f4748cdeacafbe48b5f2f54bced1b96f3ce37",
+    "trial/factory_boot.py": "75983f6a295cba60fbbc6441eca59b7dd690e6ce8f69b5558e41c45698907748",
+    "trial/network_build.py": "2f3b2978d6663023446c9ae04e85971b8d8ea9c945c028f4ffe4aebace9ad891",
+    "docs/portable-start.txt": "db3685dbb69330e36da0a6283be1bb0db04b69ac5d51a266a8557f0b4fd2b876",
+    "tests/test_factory_portable.py": "24983f37f0190b96e0a972d1a6c138382368b107d63f55ffb16c704f2283bb70"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-17",
+  "base_commit": "816a14c",
+  "scope": "Isolated Windows ARM64 QEMU only. No physical device operations.",
+  "base_sha256": "b502c448cfb804293652fd415499d0e70824a10f1c468d1b1739a3691e9d2c41",
+  "archive_signer": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "inrelease_sha256": {
+    "jammy": "c14060cd8c6d625874dfcb9523a35a395bf4865c28b6b6a82569ef326fe92dc6",
+    "jammy-updates": "9f5ff63b7718a4d69be0ac6cea5e1fc7338fc38ba21cb6367d06f22961f96eb8",
+    "jammy-security": "361fc5a16370c1401ba31475f66bd617bb8f6a1b21d87d2164a6ce045c4230cf"
+  },
+  "arm64_indexes": 12,
+  "matching_resolutions": 2,
+  "deb_count": 1145,
+  "deb_bytes": 682614718,
+  "deb_manifest_sha256": "a9afa854e046f39ded5f87038654dea16d984c1f89f22905c6703ae07f094d6c",
+  "manifest_format": "Sorted lines of SHA256, two spaces, APT cache basename, LF.",
+  "packages_tar_sha256": "036e634d2b5c2bee8e15e8ca408dd878e01408bb88cbc0902bad0fec0366be7d",
+  "base_tar_with_lists_sha256": "d0b290757935796635549ebfd5550a06c8520f856feae6b5710b8a2e75e80b22",
+  "staged_packages": 1144,
+  "post_install_package": "tree 2.0.2-1",
+  "installed_before_tree": 1726,
+  "versions": {
+    "ubuntu-desktop": "1.481.5",
+    "gnome-shell": "42.9-0ubuntu2.5",
+    "gdm3": "42.0-1ubuntu7.22.04.6",
+    "systemd": "249.11-0ubuntu3.23",
+    "libc6": "2.35-0ubuntu3.19",
+    "libreoffice-writer": "1:7.3.7-0ubuntu0.22.04.13"
+  },
+  "build_note": "APT completed. Installer could not unmount at first. Reopened a disposable copy; apt-get check, /usr/bin/dpkg --audit, clean unmount and all three read-only filesystem checks passed there. Full APT build not repeated after wrapper fixes.",
+  "rechecked_fixture_sha256": "2b2419688b6fb1db5cceb0e3b6cb416266983d79be0322f62717f008220bceed",
+  "vm_kernel": "6.8.0-155-generic",
+  "network_devices": 0,
+  "boot_media": "single 9 GiB disposable backing file, no base or apt drives; 7 GiB system and 512 MiB home",
+  "first_pair": "Both sessions passed, with two failed system units before adding the matching guest modules.",
+  "final_pair": {
+    "ordinary_gdm_logins": 2,
+    "session": "ubuntu:GNOME Wayland",
+    "render": "CPU requested",
+    "failed_system_units": [
+      0,
+      0
+    ],
+    "file_readback": true,
+    "tree_readback": true,
+    "worker": "User sleep service auto-started again on second login",
+    "codex": "0.178.0 CLI and sandbox Python 42 on both logins, no account or API",
+    "codex_package_sha256": "bff839b7a3e92e73b3258f3edf5c518ce2c14d25541430f1e74f8bbb2fcaeb5c",
+    "clean_shutdowns": 2,
+    "filesystems_checked_per_shutdown": 3,
+    "frames": {
+      "first": {
+        "greeter_sha256": "87b2b8f97f2b2bd79188925c2b9664ef9927633ccd63e2f390760143440a62a7",
+        "desktop_sha256": "bf9ffa7002b33901ad6d928c7d0ba1b45aeda522f6e1951fc2b2096d899bc8d1"
+      },
+      "second": {
+        "greeter_sha256": "90ca5d962e08271a79c26107e7f37453710f5ad61e71eb67e6d37d0bbfe24f5b",
+        "desktop_sha256": "f550bd681360d6a5f6d64faa44d671f02a37741db43fe48c5a01ec9d3ce40f68"
+      }
+    }
+  },
+  "excluded": [
+    "Firefox Snap",
+    "physical boot",
+    "real Wi-Fi",
+    "domain accounts",
+    "online software installs",
+    "long-running Agent",
+    "hardware acceleration"
+  ],
+  "source_sha256_lf": {
+    "scripts/jammy_archive.py": "675f1d651676e79a44bcbae5e6e37b85a4b73aec9f367721da0cb9023284adcb",
+    "scripts/jammy_media.py": "6d968f1ae051bdde9a573a3ada7c5b9bc3be049d5758051747477e5666777bcd",
+    "scripts/toolkit.py": "a42cf920eaff3da897af97a116b21735aa3e962f0c35d87cd27240db2cd8d5fe",
+    "lab/jammy_apt.py": "745869ffe24d977765cbf2c635f7d26cfc89da43c789d6b98c0e66cd06175cf8",
+    "lab/jammy_apt.sh": "c319906bc5e413b51eaa1025b176c3c2051c88aa4c6d0815dc9ce015f34d6946",
+    "lab/jammy_install.sh": "2966f34777d35eaab034c1517b314f3be959a83b7be6af02b0d90e06913dd62f",
+    "lab/jammy_recheck.sh": "956471cc7541a2b16d9929531ac4cb2ef0a643614a4377245a66e55874468528",
+    "lab/jammy_persistent.py": "96dd616eb15d0d2809b8aa558870c0608a1c6116c2f5e7390c12ccf6e8e23dda",
+    "lab/jammy_session.sh": "dbf8c82095e306c27c2fab9d02bcea963681dfb9fabec509313ad58addcac40e",
+    "lab/noble_init.sh": "9b3ac5d457254d3b24c299dde235845aec4fd328e09e6484183ea743772b6d4a",
+    "lab/noble_check.py": "c58df2c05c9eaac5f9206aa1bb522907a54d06de557c13a83b07df6c4addb63f",
+    "lab/noble_check.sh": "387b6e6e4473762d9e9dba12c9eaf3bc3048ff8097ed081aa9e3d4e1a3ac7880",
+    "lab/noble_install.sh": "55f41d1c113e320aa4067abb0f550c159b6e6eb0a67b60c02b13d383c3336e35",
+    "lab/noble_shutdown.sh": "97f72a5c6d31f0bdaa0480f1b433b431b8d51c9a1ca3f559136fc7699d36eeae",
+    "tests/test_jammy_apt.py": "98dc1831288472093e94a07a1794410d410257cbeb2c3ec65ca8a34a8716ad7c"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "date_utc": "2026-12-19",
+  "hardware": "L420D",
+  "running": "Ubuntu 22.04 Independent",
+  "rebooted": false,
+  "user_feedback": {
+    "microphone": "working",
+    "headphones": "working"
+  },
+  "daily": {
+    "menu_entries_before": 4,
+    "menu_entries_after": 3,
+    "removed_files": [
+      "kirin-daily.gz",
+      "kirin-daily8.gz",
+      "kirin-daily8-r1.gz"
+    ],
+    "removed_home_entries": 620,
+    "remaining_home_entries": 0,
+    "account_retained": true,
+    "ram_source_digest_verified": true,
+    "menu_bytes_before": 5844,
+    "menu_bytes_after": 4421,
+    "grub_syntax": true,
+    "stock_files_unchanged": true,
+    "boot_readonly_restored": true,
+    "post_apply_audit": true,
+    "partitions_changed": false
+  },
+  "bytes": {
+    "data_available_before": 327897997312,
+    "data_available_after": 328444264448,
+    "boot_available_before": 665436160,
+    "boot_available_after": 862904320,
+    "independent_partition": 51539607552,
+    "independent_used": 5103398912,
+    "independent_available": 43302064128,
+    "independent_current_boot": 8192,
+    "common_network_boot": 129183744,
+    "maintenance_data_source_directory": 1375043584,
+    "maintenance_account_tree": 12288,
+    "maintenance_current_boot": 20480,
+    "noble_image_directory": 51539619840,
+    "noble_system_allocated": 34359742464,
+    "noble_home_allocated": 17179873280,
+    "noble_system_internal_nonfree": 2558935040,
+    "noble_home_internal_nonfree": 2979090432,
+    "noble_current_boot": 240525312
+  },
+  "simulation": {
+    "unit_tests": 286,
+    "arm64": [
+      "lab.daily_retire"
+    ]
+  },
+  "sources_lf_sha256": {
+    "trial/daily_retire.py": "483d333ec4cf718dfc1f602b1f010d4bf869fa1559326859ca5e52da4f40ec4b",
+    "scripts/daily_retire.py": "8deaa0d962ab91b67314abdd1417dbdf0aa57fbef2413570cda885b9b42d0a77",
+    "scripts/independent_backup.py": "392fc120e13f2939f11b1ea80ddc3bcf207291bd949d4b5044b44734cb22810a",
+    "probes/independent_backup.py": "cd7d15b6f97c4974a6524f450938a4150e24aa0102e268aaee7cf597f1c85dfd"
+  }
+}

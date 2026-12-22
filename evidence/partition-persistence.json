@@ -1,0 +1,47 @@
+{
+  "date_utc": "2026-12-19",
+  "base": "816a14c",
+  "system": "Ubuntu 22.04 Independent",
+  "scope": "one user-initiated warm reboot on hardware",
+  "sha256": {
+    "probes/partition-health.py": "1ba117ca9ebb5905272638b3865fe863aa6e7653a87cea77474dad7c1ac3166c",
+    "probes/partition-apps.py": "cd3c93f1d5c1826f1eae2ee8b072333b86f099d4b7d5629d5ea03f7443193bc3",
+    "trial/partition_ssh.sh": "74a9379395e3bf7e4c83e1f479901c3118d21fd46fcddb5531eb0f47643e922e",
+    "trial/partition_wifi.py": "8a5c1319bc10f1b3aa7fbb7f944a9fb6696858fe47ead41483c16700b9678d15",
+    "trial/nearby.py": "2154c2744368a64ddb67f89239747874787c9c105712a6dc8bd90cfb9d2577f6"
+  },
+  "user_confirmed": ["Independent", "automatic Wi-Fi", "kssh", "new host fingerprint"],
+  "before": {"systemd_seconds": 141.032, "oom_kill": 92},
+  "both_boots": {
+    "root_and_home_on_eighth_ext4": true,
+    "first_seven_read_only": true,
+    "ext4_errors": 0,
+    "test_files_sha256": {
+      "readme.txt": "8ec71fd188cad0f2163cb7c241eff17f584f2dfdbf9917f436ae6695bc7ba5ae",
+      "test.sqlite": "6822abbe8474158140dd175e1979826a1d7696b820436d70f643f401cdf76f3b"
+    },
+    "sqlite_integrity": "ok",
+    "sqlite_sum": 42,
+    "installed": ["geany", "geany-common", "drawing", "gnome-clocks", "sqlite3"],
+    "removed": "gtk-3-examples",
+    "idle_delay_seconds": 0,
+    "idle_dim": false
+  },
+  "after": {
+    "boot_id_changed": true,
+    "systemd_seconds": 24.647,
+    "wait_online_units_started": 0,
+    "sssd_dependency_failure_messages": 0,
+    "hidepid_warnings": 3,
+    "failed_units": 0,
+    "health_sample_seconds": 60,
+    "available_mib_range": [14199, 14231],
+    "oom_kill_at_173_seconds": 0,
+    "networkd_restarts": 0,
+    "visible_new_windows": ["geany", "drawing", "gnome-clocks"],
+    "offline": ["codex 0.178.0", "sandbox 42", "rg 16.0.0"],
+    "konline": "Setup needed",
+    "clock_offset_hours_approx": 8
+  },
+  "not_tested": ["cold boot", "other boot entries", "online model call", "long-term stability"]
+}

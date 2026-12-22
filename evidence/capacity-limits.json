@@ -1,0 +1,158 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "field": {
+    "environment": "Ubuntu 22.04 Independent with Shared active",
+    "mode": "protected original volumes read only, ext4 metadata estimates on temporary RAM copies, rsync dry run",
+    "tmpfs_limit_mib": 768,
+    "ext4_block_bytes": 4096,
+    "ext4": {
+      "3": {
+        "allocated_blocks": 1804762,
+        "inodes_used": 201992,
+        "reserved": 327680,
+        "metadata_status": 0,
+        "metadata_allocated": 250511360,
+        "copy_check": 0,
+        "estimate_blocks": 1965714
+      },
+      "4": {
+        "allocated_blocks": 146893,
+        "inodes_used": 11,
+        "reserved": 327680,
+        "metadata_status": 0,
+        "metadata_allocated": 4308992,
+        "copy_check": 0,
+        "estimate_blocks": 48812
+      },
+      "6": {
+        "allocated_blocks": 2324121,
+        "inodes_used": 22,
+        "reserved": 249036,
+        "metadata_status": 0,
+        "metadata_allocated": 5120000,
+        "copy_check": 0,
+        "estimate_blocks": 2768161
+      }
+    },
+    "roota": {
+      "fstab_swaps": 1,
+      "fstab_matches": true,
+      "noauto": false,
+      "recovery_mount": true,
+      "resume_config_match": false,
+      "ab_config": true,
+      "dry_status": 0,
+      "rsync_bytes": 6924376988,
+      "rsync_items": 202042
+    },
+    "rootb": {
+      "backup_marker": false,
+      "top_entries_excluding_lost_found": 0
+    },
+    "recovery": {
+      "regular_files": 10,
+      "logical_bytes": 9019023415,
+      "backup_bytes": 9010535022,
+      "backup_files": 8,
+      "modification_days": 1,
+      "large_files_bytes": [
+        8861245089,
+        149289724
+      ],
+      "format_identified": false
+    },
+    "swap_header": {
+      "version": 1,
+      "page_bytes": 4096,
+      "partition_pages": 4194048,
+      "last_page": 4194047,
+      "bad_pages": 0,
+      "identity_matches": true,
+      "normal_signature": true
+    },
+    "after": {
+      "temporary_mounts_released": true,
+      "six_protected_volumes_read_only_and_unmounted": true,
+      "active_swap_count": 0,
+      "resume_disabled": true,
+      "shared_service_active": true,
+      "data_and_ubuntu_ext4_errors": [
+        0,
+        0
+      ]
+    }
+  },
+  "historical_uos_sample": {
+    "date_utc": "2026-12-16",
+    "source": "docs/01-target.md, initial swaps sample",
+    "disk": {
+      "size_kib": 16776188,
+      "used_kib": 0,
+      "priority": -2
+    },
+    "compressed_memory": {
+      "size_kib": 2047996,
+      "used_kib": 0,
+      "priority": 3
+    },
+    "meminfo_swap_total_kib": 2047996
+  },
+  "simulation": {
+    "environment": "network-disabled ARM64 QEMU, synthetic disks only",
+    "fixture_mib": 408,
+    "fixture_retained": false,
+    "passed": [
+      "reserve",
+      "ubuntu64",
+      "rootb16",
+      "pair16",
+      "combined",
+      "swap8",
+      "swap4"
+    ],
+    "swap_cases": [
+      {
+        "source_swap_mib": 16,
+        "target_swap_mib": 8,
+        "usable_swap_kib": 8188,
+        "changed_starts": [
+          8,
+          6,
+          7
+        ],
+        "target_data_mib": 229,
+        "identity_and_label_match": true,
+        "swap_on_off_verified": true
+      },
+      {
+        "source_swap_mib": 16,
+        "target_swap_mib": 4,
+        "usable_swap_kib": 4092,
+        "changed_starts": [
+          8,
+          6,
+          7
+        ],
+        "target_data_mib": 233,
+        "identity_and_label_match": true,
+        "swap_on_off_verified": true
+      }
+    ],
+    "not_tested": [
+      "real partition changes",
+      "UOS update or recovery",
+      "hibernation or load",
+      "real boot after geometry change"
+    ]
+  },
+  "working_tree_sha256": {
+    "probes/capacity_limits.py": "a19c31c81d53d7a2ce0f9c318ddd8d59bea5bba26a32faea6b414bd02dc403bf",
+    "lab/capacity.py": "802416b061da6ff0787f99b58fadfb3778fc6234b4bba84070f60d16df4137ed",
+    "tests/test_capacity.py": "11ba6c5e8821b7eb375edd971236bb23c1b632bd42272b82a59fd2c8bfa5a167",
+    "tests/test_capacity_limits.py": "6af34c3f648883eb1b645e8504cf9dc666dda9a0fa70f23beef5e6dffbfa1e5a",
+    "lab/partition_split.py": "dc1fd69f40ac40af7b39871760312064eac5d23e785088f128c7a58a44b0d42b",
+    "lab/vm.py": "10f922d62420f21ba405c0faaace5e76b6f57a93cae463b8abe3eb836c3a8d46",
+    "scripts/partition_plan.py": "e952209ef0702f76b23e26dc81e279b591ead741acc3e40f23db5b5e734a6a41"
+  }
+}

@@ -1,1 +1,111 @@
-{"manifest": {"packages": {"iw": {"Architecture": "arm64", "Filename": "pool/main/i/iw/iw_6.7-1build1_arm64.deb", "SHA256": "4e361ee34fb434db637ed1bbe039c1038d71e43a84ee377109fe01fb725f5297", "Size": "116446", "Version": "6.7-1build1", "suite": "noble"}, "libnl-3-200": {"Architecture": "arm64", "Filename": "pool/main/libn/libnl3/libnl-3-200_3.7.0-0.3build1.1_arm64.deb", "SHA256": "be2e96607e4c6e745b9ef1ec11d8192f5603721a7a5a9989524ea3d7a7f6db16", "Size": "57476", "Version": "3.7.0-0.3build1.1", "suite": "noble-updates"}, "libnl-genl-3-200": {"Architecture": "arm64", "Filename": "pool/main/libn/libnl3/libnl-genl-3-200_3.7.0-0.3build1.1_arm64.deb", "SHA256": "2670fb9316dbe34c688c06d5ebc737394ae65e5210a677ec08e58fd70a2c6d27", "Size": "12226", "Version": "3.7.0-0.3build1.1", "suite": "noble-updates"}, "libnl-route-3-200": {"Architecture": "arm64", "Filename": "pool/main/libn/libnl3/libnl-route-3-200_3.7.0-0.3build1.1_arm64.deb", "SHA256": "cce89a1737de041f03f47f71a7b177c3c22b4bc8085a39d84158ce56a8d07032", "Size": "181950", "Version": "3.7.0-0.3build1.1", "suite": "noble-updates"}, "libpcsclite1": {"Architecture": "arm64", "Filename": "pool/main/p/pcsc-lite/libpcsclite1_2.0.3-1build1_arm64.deb", "SHA256": "5b107b3dc85fa6f3b051c63b4cbbd064d13543e9881dd777653f0e48c3d85d51", "Size": "21806", "Version": "2.0.3-1build1", "suite": "noble"}, "rfkill": {"Architecture": "arm64", "Filename": "pool/main/u/util-linux/rfkill_2.39.3-9ubuntu6.7_arm64.deb", "SHA256": "9c4c5f9cbb0b1edbe1dd2c416fe1cb162ea206d868fac53c2e20a77f0ab5bcd2", "Size": "19816", "Version": "2.39.3-9ubuntu6.7", "suite": "noble-updates"}, "wireless-regdb": {"Architecture": "all", "Filename": "pool/main/w/wireless-regdb/wireless-regdb_2026.05.30-0ubuntu1~24.04.1_all.deb", "SHA256": "e4ee541d99f009f1225100fead946907afe3ad9b614fd5707f7363d7a9c03d39", "Size": "7714", "Version": "2026.05.30-0ubuntu1~24.04.1", "suite": "noble-updates"}, "wpasupplicant": {"Architecture": "arm64", "Filename": "pool/main/w/wpa/wpasupplicant_2.10-21ubuntu0.4_arm64.deb", "SHA256": "dbb661fe2e7e84bfc3c5d57aa81a558fbdb5f7b8a857221805791af35a7df117", "Size": "1457474", "Version": "2:2.10-21ubuntu0.4", "suite": "noble-updates"}}, "root_sha256": "5a13bd709bf2e17de4fc81da0c43f639b0fa9827a40aa8708f4f8e16c07c1c4e", "source": "https://ports.ubuntu.com/ubuntu-ports/", "ssh": {"openssh-client": "1:9.6p1-3ubuntu13.20", "openssh-server": "1:9.6p1-3ubuntu13.20", "openssh-sftp-server": "1:9.6p1-3ubuntu13.20"}}}
+{
+  "scope": "Windows host to ARM64 virtual guests only",
+  "deployed_to_l420": false,
+  "manifest": {
+    "source": "https://ports.ubuntu.com/ubuntu-ports/",
+    "root_sha256": "5a13bd709bf2e17de4fc81da0c43f639b0fa9827a40aa8708f4f8e16c07c1c4e",
+    "ssh": {
+      "openssh-client": "1:9.6p1-3ubuntu13.20",
+      "openssh-server": "1:9.6p1-3ubuntu13.20",
+      "openssh-sftp-server": "1:9.6p1-3ubuntu13.20"
+    },
+    "packages": {
+      "iw": {
+        "suite": "noble",
+        "Architecture": "arm64",
+        "Version": "6.7-1build1",
+        "SHA256": "4e361ee34fb434db637ed1bbe039c1038d71e43a84ee377109fe01fb725f5297",
+        "Size": "116446",
+        "Filename": "pool/main/i/iw/iw_6.7-1build1_arm64.deb"
+      },
+      "libnl-3-200": {
+        "suite": "noble-updates",
+        "Architecture": "arm64",
+        "Version": "3.7.0-0.3build1.1",
+        "SHA256": "be2e96607e4c6e745b9ef1ec11d8192f5603721a7a5a9989524ea3d7a7f6db16",
+        "Size": "57476",
+        "Filename": "pool/main/libn/libnl3/libnl-3-200_3.7.0-0.3build1.1_arm64.deb"
+      },
+      "libnl-genl-3-200": {
+        "suite": "noble-updates",
+        "Architecture": "arm64",
+        "Version": "3.7.0-0.3build1.1",
+        "SHA256": "2670fb9316dbe34c688c06d5ebc737394ae65e5210a677ec08e58fd70a2c6d27",
+        "Size": "12226",
+        "Filename": "pool/main/libn/libnl3/libnl-genl-3-200_3.7.0-0.3build1.1_arm64.deb"
+      },
+      "libnl-route-3-200": {
+        "suite": "noble-updates",
+        "Architecture": "arm64",
+        "Version": "3.7.0-0.3build1.1",
+        "SHA256": "cce89a1737de041f03f47f71a7b177c3c22b4bc8085a39d84158ce56a8d07032",
+        "Size": "181950",
+        "Filename": "pool/main/libn/libnl3/libnl-route-3-200_3.7.0-0.3build1.1_arm64.deb"
+      },
+      "libpcsclite1": {
+        "suite": "noble",
+        "Architecture": "arm64",
+        "Version": "2.0.3-1build1",
+        "SHA256": "5b107b3dc85fa6f3b051c63b4cbbd064d13543e9881dd777653f0e48c3d85d51",
+        "Size": "21806",
+        "Filename": "pool/main/p/pcsc-lite/libpcsclite1_2.0.3-1build1_arm64.deb"
+      },
+      "rfkill": {
+        "suite": "noble-updates",
+        "Architecture": "arm64",
+        "Version": "2.39.3-9ubuntu6.7",
+        "SHA256": "9c4c5f9cbb0b1edbe1dd2c416fe1cb162ea206d868fac53c2e20a77f0ab5bcd2",
+        "Size": "19816",
+        "Filename": "pool/main/u/util-linux/rfkill_2.39.3-9ubuntu6.7_arm64.deb"
+      },
+      "wireless-regdb": {
+        "suite": "noble-updates",
+        "Architecture": "all",
+        "Version": "2026.05.30-0ubuntu1~24.04.1",
+        "SHA256": "e4ee541d99f009f1225100fead946907afe3ad9b614fd5707f7363d7a9c03d39",
+        "Size": "7714",
+        "Filename": "pool/main/w/wireless-regdb/wireless-regdb_2026.05.30-0ubuntu1~24.04.1_all.deb"
+      },
+      "wpasupplicant": {
+        "suite": "noble-updates",
+        "Architecture": "arm64",
+        "Version": "2:2.10-21ubuntu0.4",
+        "SHA256": "dbb661fe2e7e84bfc3c5d57aa81a558fbdb5f7b8a857221805791af35a7df117",
+        "Size": "1457474",
+        "Filename": "pool/main/w/wpa/wpasupplicant_2.10-21ubuntu0.4_arm64.deb"
+      }
+    }
+  },
+  "runs": [
+    {
+      "kernel": "6.8.0-155-generic",
+      "guest": "Ubuntu 24.04 ARM64 QEMU",
+      "ssh_uid": 1000,
+      "loopback_only": true,
+      "external_network": false,
+      "bundle_sha256": "83c6f535aae911b5fff4f300656f4759cace2128d1a7310c6114aa5c30f77571",
+      "bytes": 1884160,
+      "offline_dpkg_audit_ok": true,
+      "tools_checked": [
+        "iw",
+        "rfkill",
+        "wpa_supplicant"
+      ]
+    },
+    {
+      "kernel": "7.0.0-1021-aws",
+      "guest": "Ubuntu 24.04 ARM64 QEMU",
+      "ssh_uid": 1000,
+      "loopback_only": true,
+      "external_network": false,
+      "bundle_sha256": "83c6f535aae911b5fff4f300656f4759cace2128d1a7310c6114aa5c30f77571",
+      "bytes": 1884160,
+      "offline_dpkg_audit_ok": true,
+      "tools_checked": [
+        "iw",
+        "rfkill",
+        "wpa_supplicant"
+      ]
+    }
+  ]
+}

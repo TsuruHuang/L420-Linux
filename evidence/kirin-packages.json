@@ -1,1 +1,78 @@
-{"package_sha256": {"bluetooth": "f71873d73f63cc1d8b39bc9caa729d2e4ef1d9ef3ba459f88e13fe0bc8d0ebe5", "clock": "a3d7f33027a494188f7114f17c4eaadcfebee2aaeebd9a699c970eaf35750cdd", "desktop": "53a8823042fb1214b8eee2da3d760478b1d89a232731e0f039d701348c67d688", "device": "48ccbec770d2e61d2d6708a31c14bb2a8be4df1d47d13ee4fdcad56f7c6d388b", "sound": "1ea9e746e39b8a93ea3c531c03749e56677d59f8a138bd7174855e965b4ee80d", "usb": "db6a43bf9ded8aefe3f8753a2af613aeb3fecce6b6496057bfb06ba116feaca7", "wifi": "854a02cf9060fbf156221579ba6f0ccb1cc3eb72f35d39d2077a72dbf75ae239"}}
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "target": "Jammy Independent",
+  "versions": {
+    "device": "1.0-1",
+    "desktop": "1.0-1",
+    "wifi": "1.1-1",
+    "sound": "1.0-2",
+    "bluetooth": "1.0-1",
+    "usb": "1.0-1",
+    "clock": "1.0-1"
+  },
+  "package_sha256": {
+    "device": "48ccbec770d2e61d2d6708a31c14bb2a8be4df1d47d13ee4fdcad56f7c6d388b",
+    "desktop": "53a8823042fb1214b8eee2da3d760478b1d89a232731e0f039d701348c67d688",
+    "wifi": "854a02cf9060fbf156221579ba6f0ccb1cc3eb72f35d39d2077a72dbf75ae239",
+    "sound": "1ea9e746e39b8a93ea3c531c03749e56677d59f8a138bd7174855e965b4ee80d",
+    "bluetooth": "f71873d73f63cc1d8b39bc9caa729d2e4ef1d9ef3ba459f88e13fe0bc8d0ebe5",
+    "usb": "db6a43bf9ded8aefe3f8753a2af613aeb3fecce6b6496057bfb06ba116feaca7",
+    "clock": "a3d7f33027a494188f7114f17c4eaadcfebee2aaeebd9a699c970eaf35750cdd"
+  },
+  "local_only": true,
+  "arm64_vm": {
+    "blank_volume_gib": 48,
+    "offline_install": true,
+    "desktop_update_test": "kdual test change 1.0-1 -> 1.0-2 -> 1.0-1",
+    "unchanged_user_fixture": true,
+    "verify_after_second_boot": true,
+    "graphical_login": false,
+    "final_manifest_smoke": true
+  },
+  "independent": {
+    "applied": false,
+    "reboot": false,
+    "files_in_tmpfs": 71,
+    "identical_same_path": 62,
+    "additional_paths": 7,
+    "guarded_online_service": 1,
+    "privileged_usb_policy_verified": true,
+    "reference_paths_checked_unprivileged": 69,
+    "masked_units": 38,
+    "boot_programs_and_radio_files_matched": 5,
+    "apt_simulation_only": 7,
+    "temporary_files_removed": true,
+    "failed_units_after": 0
+  },
+  "pending": [
+    "stock UOS driver extraction",
+    "first boot enrollment",
+    "hardware trial of packaged desktop",
+    "legacy file migration",
+    "GPU desktop acceleration"
+  ],
+  "source_sha256_lf": {
+    "scripts/kirin_packages.py": "beaf68873d7780e6b7b3f020d2aa66f8e5ed97ff2b65510d9f362561e360d39b",
+    "scripts/kirin_update.py": "79236d12a4613f16c0a801c62c45b126eb16da5412fdaa88429b3e39afebd664",
+    "scripts/gnome_client.py": "a893f7cf66af66f56ec73463e3b424650132c7cf659f15bd0cec0366d14b9bfb",
+    "trial/partition_apps.py": "1997ea30cf908337213c122cb011f4270dcbc1968d51edbbbeb10a5511de28c2",
+    "trial/independent/offline_install.py": "f340ce7668d4d778a01f75a4e0927ef70dda24b20ac858bc31c8a074a817e96c",
+    "trial/independent/package_guard.py": "63f8c1b1f9f41a49cdcf3c8b3b3daa0854ad35aaa3c25661a5ee90698a3d6be3",
+    "lab/kirin_packages.py": "304d19943e6d29fe088c1d405722bf1aa883e6177504bfdaec519eb66e712e98",
+    "lab/kirin_profile.py": "1f53081998dbe575141e204cf09b4d65bca34b63a26abfb5c0238099122c30f4",
+    "lab/factory_jammy.py": "2dd772926ff195dcaf49676b4c3ac58ec581d0ca7398473aefd678ee6a912dea",
+    "lab/factory_jammy.sh": "0d9e608aa79594840153d616ce0b1f6a44c0e1bd47230db7cdbbffb2140d2075",
+    "tests/test_kirin_packages.py": "eee793dc842a954cf8b9bb1511ca69cfc82732a9cc671ed2ca6d59c1b77cdab0",
+    "evidence/factory-drivers.json": "f30c5a64f02cd6b4568f8bd438d7351779658fedc619014720b59b7dc0022d9b"
+  },
+  "previous_sound": {
+    "version": "1.0-1",
+    "sha256": "502959f75d901f0bae5ded55beea8b3821031a71451050eb646b191a4c966a02",
+    "note": "Original seven-package VM and manual Independent comparisons above refer to this build. Test evidence tracks the newer version separately."
+  },
+  "previous_wifi": {
+    "version": "1.0-1",
+    "sha256": "8b8169676f9a7b7d41506b9d91d5f9002935596d2903c8a5feb494629f8224a8"
+  }
+}

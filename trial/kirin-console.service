@@ -1,0 +1,20 @@
+[Unit]
+Description=Local Ubuntu trial console
+DefaultDependencies=no
+SuccessAction=reboot-force
+FailureAction=reboot-force
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu
+Environment=TERM=linux
+StandardInput=tty-force
+StandardOutput=tty
+StandardError=tty
+TTYPath=/dev/@CONSOLE@
+TTYReset=yes
+TTYVHangup=yes
+NoNewPrivileges=yes
+ExecStart=/bin/bash /usr/local/bin/kirin-console

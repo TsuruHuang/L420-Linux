@@ -1,0 +1,51 @@
+{
+  "date_utc": "2026-12-19",
+  "environment": "L420D Independent 22.04, e2fsprogs 1.46.5, zstd 1.4.8",
+  "source_access": "read-only view, no loop mounts or source repairs",
+  "scratch": "one private bounded tmpfs per run, released",
+  "block_bytes": 4096,
+  "system": {
+    "source_blocks": 8388608,
+    "source_free_header": 7763868,
+    "source_free_counted": 6678184,
+    "source_inodes_free_header": 2043405,
+    "source_inodes_free_counted": 1927376,
+    "occupied_bytes": 7005896704,
+    "active_gnome_tree_bytes": 1299185664,
+    "inactive_desktop_tree_bytes": 4446961664,
+    "active_marker": true,
+    "inactive_marker": true,
+    "used_inodes_after_summary_correction": 169776,
+    "ram_min_blocks": [1974239,1959893,1959352,1959351],
+    "final_estimate": 1959351,
+    "zstd_level3_threads2_bytes": 2540695479,
+    "alternative_blocks": 2621440,
+    "alternative_free_blocks": 1004550,
+    "alternative_reserved_blocks": 131071
+  },
+  "home": {
+    "source_blocks": 4194304,
+    "source_free_header": 3466987,
+    "source_free_counted": 3466987,
+    "occupied_bytes": 2979090432,
+    "inactive_source_lengths": [1903902720,16433152],
+    "used_inodes": 537,
+    "ram_min_blocks": [1155480,1153568,1153565],
+    "final_estimate": 1153565,
+    "zstd_level3_threads2_bytes": 2149810544,
+    "alternative_blocks": 1572864,
+    "alternative_free_blocks": 889755,
+    "alternative_reserved_blocks": 78643
+  },
+  "checks": {
+    "copy_fsck_and_markers_after_shrink": true,
+    "paired_source_identity_and_timestamps_unchanged": true,
+    "both_candidate_boot_configs_roundtrip_in_memory": true,
+    "data_available_before_and_after_bytes": 328444264448,
+    "archive_saved": false,
+    "boot_tested": false,
+    "source_repaired": false,
+    "unit_tests": 290
+  },
+  "probe_sha256_lf": "4f73dea94979b048a2e6122508562a89db45704c19630e363cf6ef3807e394f7"
+}

@@ -1,0 +1,9 @@
+unset HISTFILE
+PS1='\[\e[1;36m\]ubuntu\[\e[0m\] \w \$ '
+wifi() { touch /run/desk/open; }
+notes() { python3 -ISB /panel/desk_app.py notes & }
+terminal() { /bin/bash /panel/desk_terminal & }
+deskexit() { touch /run/desk/leave; }
+printf '\n  \033[1;36mKIRIN   /   Ubuntu 24.04 LTS\033[0m\n\n'
+printf '  RAM desktop   |   Temporary files only\n'
+printf '  wifi    notes    terminal    deskexit\n\n'

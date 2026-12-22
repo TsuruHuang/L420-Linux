@@ -1,0 +1,141 @@
+{
+  "signature": "52badd4ff1f57ac7418b95f0515003d86d3a1361440dd4eba4f4fabe271d0b53",
+  "base_commit": "816a14c",
+  "menu": {
+    "size": 16931,
+    "sha256": "a3cda7e39751f8a323276e953d03fa7ec476cebb32e69956e8ae0c78c4bfcfb0"
+  },
+  "image": {
+    "size": 16853,
+    "sha256": "c6c627d72d0e103b747f5c82041fc1b811475d3b61497c1297283f105bc43bbd"
+  },
+  "passed": [
+    "normal",
+    "geometry",
+    "swap",
+    "anchor",
+    "digest",
+    "identity",
+    "capacity"
+  ],
+  "two_clean_shutdowns": true,
+  "saved_and_reconnected": true,
+  "guards_unchanged": true,
+  "blank_sha256": "6ace91a15066860a4f6c73a6f4d067665555830c8b17635becb371d0cf2a299e",
+  "unit_tests": 148,
+  "rollback_mock": true,
+  "scope": "Isolated ARM64 QEMU, simulated 8 GiB ext4 volume, fake credentials and virtual radio authentication, real local DHCP and GDM login twice. First setup password injected in lab. Hardware disk 32 GiB empty image built separately. Does not prove physical startup or poweroff.",
+  "source_sha256_lf": {
+    "lab/jammy_disk.py": "922a67c02ad1437d92544b95e0e97108c879c68fd0f1052b45838efcecb93eb9",
+    "lab/jammy_blank.py": "c2ff6194df27dcb770687532e821578ea6530719c87b2923949454fcd306087a",
+    "lab/jammy_shape.py": "ce80f8efe4bbf1e7fee211b7ebcef1eda09ec1f0a33eb9a215d8cc3748f0fe06",
+    "lab/jammy_l420.py": "970703ba28836a34006c72044fe0c0d71e2f2571cdc4caa49058aaba00f4e1f7",
+    "lab/jammy_login.sh": "2fcf1c0fe0a4b7eed6e10b831620bee791468522ab6d6f4c3bc445047f418d68",
+    "trial/jammy_disk_build.py": "6277ad18b9d293471b1415861acab3acd02accc6814ae30139e6ce396e9b484e",
+    "trial/jammy_disk.py": "eab0e5e084915df85fb0244ea447ffbb73c69832b1844a79fc3d009cfbf458fe",
+    "trial/jammy_enroll.py": "129c25d8e37b54c614f4f9c2fc2dfdbd69bbe0005fb06b81495531edc52842f2",
+    "tests/test_jammy_disk.py": "fd7ebc5e38087170422e83874d1804ca02986edabbfbe1b02ccce7b685e2cd37",
+    "scripts/jammy_disk_check.py": "7101ba3809185c6a49ccd38aacf1b63efa2d2f11728280a6b8460f02dd326229",
+    "scripts/jammy_disk_host.py": "0fa95c955d12d323d82ce539e584b3fdd5bb9f3122cdc652b2886f4887f46de4",
+    "scripts/trial_host.py": "14176aa5b7c9d484a955dfe03b01a17c612b2aa09b911379e81d1a0b5da1b023",
+    "scripts/jammy_disk_inspect.py": "aeeaa1f60c3e5d5a20a9cb30ef6686013e904ef1eb58cb3c1165d92459cb91cf",
+    "scripts/jammy_disk_copy.py": "07e2629f2511b354009e120d631aab915fa7fe76f909d563a4f62b8520358511",
+    "lab/recovery_check.py": "0fad6b15c032e97bfdea9d174f918f2b648175575f8ada69b861d0010b89597b",
+    "trial/recover_copy.py": "9d99027ab65f519411f2c7dfa7e3dfa98a7b704154907fb1b70d8aa61a34ed98"
+  },
+  "hardware": {
+    "operations": [
+      {
+        "utc": "20261218T085320.662014Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-disk",
+        "image": {
+          "size": 16853,
+          "sha256": "c6c627d72d0e103b747f5c82041fc1b811475d3b61497c1297283f105bc43bbd"
+        },
+        "menu": {
+          "size": 16931,
+          "sha256": "a3cda7e39751f8a323276e953d03fa7ec476cebb32e69956e8ae0c78c4bfcfb0"
+        }
+      },
+      {
+        "utc": "20261218T085324.448260Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-disk",
+        "image": {
+          "size": 16853,
+          "sha256": "c6c627d72d0e103b747f5c82041fc1b811475d3b61497c1297283f105bc43bbd"
+        },
+        "menu": {
+          "size": 16931,
+          "sha256": "a3cda7e39751f8a323276e953d03fa7ec476cebb32e69956e8ae0c78c4bfcfb0"
+        }
+      }
+    ],
+    "blank_gib": 32,
+    "blank_verified": true,
+    "previous_menu_backup_checked": true,
+    "previous_volumes_read_only_check": true,
+    "automatic_reboot": false,
+    "first_session": {
+      "user_report": "Wi-Fi working, gateway reachable. Windows to Ubuntu ping works.",
+      "windows_probe": {
+        "small_df": [
+          5,
+          5
+        ],
+        "large_1400_df": [
+          5,
+          5
+        ]
+      },
+      "windows_inbound_echo_rules_enabled": false,
+      "firewall_changed": false,
+      "root_report": "ext4",
+      "marker_report": true,
+      "exit": "User reported reboot stopped at Late shutdown reached: reboot. Forced restart. Unclean filesystem guard stopped boot."
+    },
+    "post_reboot": {
+      "state": 1,
+      "pending": 1,
+      "orphan": 0,
+      "allocated": 0,
+      "fsck": 0,
+      "installed": 1,
+      "marker": 1,
+      "jammy": 1,
+      "utc": "20261218T091151.300180Z"
+    },
+    "copy": {
+      "utc": "20261218T091600.961467Z",
+      "method": "Journal replay on separately created copy only, full allocation, offline fsck and marker checked before and after switch. Original retained.",
+      "verified_state": {
+        "state": 1,
+        "pending": 0,
+        "orphan": 0,
+        "allocated": 1,
+        "fsck": 0,
+        "installed": 1,
+        "marker": 1,
+        "jammy": 1
+      },
+      "simulation": "small synthetic image power cut after sync, clone replay, original preservation and marker readback passed"
+    },
+    "second_session": {
+      "after_verified_copy": true,
+      "user_confirmed": [
+        "existing password login",
+        "test file readback",
+        "automatic Wi-Fi reconnect"
+      ],
+      "windows_1400_df": [
+        5,
+        5
+      ],
+      "normal_restart_verified": false,
+      "physical_poweroff_tested": false
+    }
+  }
+}

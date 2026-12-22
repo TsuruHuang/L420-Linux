@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-17",
+  "source_base": "816a14c",
+  "profile": "ubuntu-desktop-minimal",
+  "media": "ubuntu-24.04.5-desktop-arm64.iso",
+  "verified": "Ubuntu CD Image signing key, casper/SHA256SUMS and individual SquashFS digests, not whole ISO",
+  "layers": {
+    "minimal.squashfs": {
+      "size": 1903902720,
+      "sha256": "a041643c7f4b33bde728d452cdc08dc039b90795e72b68b29fd018f8e5a996c4"
+    },
+    "minimal.zh.squashfs": {
+      "size": 16433152,
+      "sha256": "18c67fd2498251d6d1cdfde468854ad2b079406a1d3c7a2a465bf6e800885c8c"
+    }
+  },
+  "host": "Windows ARM64 guest simulation, no NIC",
+  "guest_kernel": "6.8.0-155-generic",
+  "source_sha256_lf": {
+    "lab/noble_check.py": "c58df2c05c9eaac5f9206aa1bb522907a54d06de557c13a83b07df6c4addb63f",
+    "lab/noble_check.sh": "387b6e6e4473762d9e9dba12c9eaf3bc3048ff8097ed081aa9e3d4e1a3ac7880",
+    "lab/noble_init.sh": "9b3ac5d457254d3b24c299dde235845aec4fd328e09e6484183ea743772b6d4a",
+    "lab/noble_install.sh": "55f41d1c113e320aa4067abb0f550c159b6e6eb0a67b60c02b13d383c3336e35",
+    "lab/noble_shutdown.sh": "97f72a5c6d31f0bdaa0480f1b433b431b8d51c9a1ca3f559136fc7699d36eeae",
+    "lab/noble_storage.py": "1c7b07ddd35b332cd7cd9644c8a88213aa06afd89cfa2f715851b76b0d1b3763",
+    "lab/noble_storage.sh": "92d60133db7d1c980127891aab00ae4903aef62c1cf0cf503a93871882ecb6ff",
+    "scripts/noble_media.py": "c7ed628c1207d78da19d453e92d52153fc29f63584fef6a469b496ebfb057885",
+    "tests/test_noble.py": "8fecb210b0f23d81969fc1697b5fe5ba0eb64f13398743d8d3ca82316c0cc567"
+  },
+  "installed_test_note": "Two-boot run predates additional session theme and apps checks. Desktop environment and theme verified separately in RAM.",
+  "runs": {
+    "ram": {
+      "passed_markers": [
+        "NOBLE-VIRTUAL-SEAT",
+        "NOBLE-HANDOFF",
+        "NOBLE-SYSTEMD",
+        "NOBLE-GREETER",
+        "Type=wayland",
+        "Class=user",
+        "Active=yes",
+        "NOBLE-USER",
+        "NOBLE-POWERDOWN",
+        "reboot: Power down",
+        "NOBLE-SESSION ubuntu:GNOME",
+        "'Yaru'",
+        "NOBLE-FILES",
+        "NOBLE-SETTINGS",
+        "NOBLE-LOCKED-WORKER-ACTIVE"
+      ],
+      "sssd_dependency_messages": false
+    },
+    "install": {
+      "passed_markers": [
+        "NOBLE-VIRTUAL-SEAT",
+        "NOBLE-HANDOFF",
+        "NOBLE-SYSTEMD",
+        "NOBLE-GREETER",
+        "Type=wayland",
+        "Class=user",
+        "Active=yes",
+        "NOBLE-USER",
+        "NOBLE-POWERDOWN",
+        "reboot: Power down",
+        "STORAGE-RETURN poweroff",
+        "STORAGE-CLEAN",
+        "NOBLE-COPIED"
+      ],
+      "sssd_dependency_messages": false
+    },
+    "readback": {
+      "passed_markers": [
+        "NOBLE-VIRTUAL-SEAT",
+        "NOBLE-HANDOFF",
+        "NOBLE-SYSTEMD",
+        "NOBLE-GREETER",
+        "Type=wayland",
+        "Class=user",
+        "Active=yes",
+        "NOBLE-USER",
+        "NOBLE-POWERDOWN",
+        "reboot: Power down",
+        "STORAGE-RETURN poweroff",
+        "STORAGE-CLEAN",
+        "NOBLE-READBACK"
+      ],
+      "sssd_dependency_messages": false
+    }
+  },
+  "unit_tests": 95,
+  "device_read_only": {
+    "kernel": "5.4.96-arm64-desktop",
+    "filesystems": [
+      "ext4",
+      "squashfs",
+      "overlay",
+      "cgroup",
+      "cgroup2"
+    ],
+    "squashfs_xz": true,
+    "active_swap": false,
+    "system_free_mib": 28674,
+    "home_free_mib": 14540,
+    "official_desktop_deployed": false
+  },
+  "packages": {
+    "ubuntu-desktop-minimal": "1.539.2",
+    "ubuntu-session": "46.0-1ubuntu4",
+    "gdm3": "46.2-1ubuntu1~24.04.9",
+    "gnome-shell": "46.0-0ubuntu6~24.04.14",
+    "ubuntu-settings": "24.04.6",
+    "gnome-control-center": "1:46.7-0ubuntu0.24.04.6",
+    "nautilus": "1:46.4-0ubuntu0.2",
+    "gnome-terminal": "3.52.0-1ubuntu2",
+    "gnome-keyring": "46.1-2ubuntu0.2",
+    "systemd": "255.4-1ubuntu8.17"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "date_utc": "2026-12-16",
+  "groups": [
+    "internal"
+  ],
+  "probe_sha256": "81968d65aad61e153275f22629a62c0fe15215bdafab4507de56f245f684ac76",
+  "os_release_sha256": "450dc7bf7ebefebc6227536e6da4d44517c6ccca7e86bb2bab2bc7983bc4eae5",
+  "ssh_scp_verified": true,
+  "internal": {
+    "current": "Roota",
+    "backup": "Rootb",
+    "boot_directory_readable": false,
+    "data_available_bytes": 386479722496,
+    "largest_gap_upper_bound_bytes": 1048576,
+    "kernel_loop_builtin_observed": true,
+    "template_hashes": {
+      "init": "d6103632251bbda18d7912c7d389d862752c1d19eb858c439bce8ad19a3d60e7",
+      "scripts/local": "edcd0ac40c2b558b74cf04070c570363f1c5507bf73a1b0beb11c54f3dc5d5f5"
+    }
+  },
+  "vendor_sha256": {}
+}

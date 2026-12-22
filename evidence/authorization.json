@@ -1,0 +1,15 @@
+{
+  "groups": [
+    "authorization",
+    "policy"
+  ],
+  "probe_sha256": "f340b7c112dd92ad29af32421b2a176ea7611bf467688f91c33489dc1144a9bc",
+  "os_release_sha256": "450dc7bf7ebefebc6227536e6da4d44517c6ccca7e86bb2bab2bc7983bc4eae5",
+  "ssh_scp_verified": true,
+  "public_note": "Per-device licensing information omitted.",
+  "authorization": {
+    "developer_mode": null,
+    "device_unlocked": null
+  },
+  "vendor_sha256": {}
+}

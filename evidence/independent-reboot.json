@@ -1,0 +1,63 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "boot": {
+    "user_report": "restart",
+    "startup_s": 25.251,
+    "connect_s": 43.255,
+    "clock_s": 46.403,
+    "correction_s": -28799.72,
+    "recheck_s": -0.23,
+    "oom_kill": 0,
+    "failed_system_units": 0,
+    "protected_read_only": 7
+  },
+  "codex": {
+    "login_preserved": true,
+    "rg_random_match": true
+  },
+  "usb": {
+    "temporary_listener": false,
+    "automount_s": 41.362,
+    "first_fat_issue_s": 56.555,
+    "read_only_s": 57.779,
+    "fsck_fat_no_changes_status": 1,
+    "issues": [
+      "FAT copies differ",
+      "invalid directory entries",
+      "invalid start cluster"
+    ],
+    "repair_attempted": false
+  },
+  "gpu": {
+    "home_inspect": "timeout",
+    "local_library_inspect": "pass",
+    "uid": 1000,
+    "opencl_buffer_bytes": 1024,
+    "gbm": true,
+    "egl": "1.4",
+    "mali_pixels": [
+      "red",
+      "cyan"
+    ],
+    "desktop": "software unchanged",
+    "temporary_files_removed": true
+  },
+  "lab": {
+    "arm64_4kn": true,
+    "synthetic_disk_mib": 408,
+    "ext4_restored_mib": 96,
+    "protected_bytes_match": true,
+    "physical_restore": false,
+    "independent_archive_created": false
+  },
+  "sha256_lf": {
+    "scripts/independent_backup.py": "368f3a2c28021fd51d7c03d635f0cf79506a7049fee4a0ec21993bd770374108",
+    "scripts/independent_gpu.py": "e241a152622f4baa64ec22a23c10a399ed0ff7c497d7fbbed8ae37ddf60fe0bd",
+    "probes/independent_mali.py": "7f248479f819c01b9911c36b25a0972a3c33db18a66e984bd4fc151a38b6d2b8",
+    "probes/independent_backup.py": "1147883615c1b68921b8116c75e48624ce10486c3d30d39e368e0815e5792728",
+    "lab/independent_backup.py": "18eee615cd5de35b27d9b2a4469b391013005ab6bbc02c26e52694625159f0a6",
+    "scripts/gnome_client.py": "72660af5e0483fa8cf2b67f515cc90a48b0366494e71f95558cc3cebb009c718",
+    "probes/gnome_mali.py": "50dc04457469553ba96c0b365177044f1adc57750794e1b3c3a2e38194c7f87d"
+  }
+}

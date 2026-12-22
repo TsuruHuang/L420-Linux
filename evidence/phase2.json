@@ -1,0 +1,859 @@
+{
+  "start_utc": "20261216T052938.038379Z",
+  "end_utc": "2026-12-16T05:30:26.734017+00:00",
+  "arm64_qemu_only": true,
+  "passed": 16,
+  "image_sha256": "d0827c4965c5cabb8c85844b2209372ffbd8b36e4904bfb403d18ec00de9bbba",
+  "inputs_sha256": "5dfbecc18edaa4d984e629ba8f31fcb562140d52d7ab07659257cc2408aac65f",
+  "payloads": {
+    "root.tar": "823ae63446a3888b14a23086e207c3d593d48438c46920c2ab3d6f002e805a15",
+    "aws.kernel": "097f7deb24d3bff241e4d2479c37de3ec3d12ad61a9e455bebb90fc9bb66fde9",
+    "generic.kernel": "1245bde3616020288f7ed6a823640c3207c58c67212287c139665141f95558aa",
+    "aws.cpio": "bb7624d0f1559380f230eeac46cc0639efb80243ea8122607184381a911ae0c2",
+    "generic.cpio": "8b685e4b134bdb8f02cf427bef6b96baba5faa19a245c7c950a8586f24547353",
+    "conflict.cpio": "fd4c0d10869c8885acbd411946a0ee766d6be25c694f9de98ef8b924a0604a4f"
+  },
+  "sources": {
+    "build.py": "73993d910dc7abf319bdbe1615f7bee22981e586fa147494c8a5f82da888a053",
+    "check.sh": "5b9f0ef17bd5c14b366d4460601e8a6ebae3af01fba5766fb7ae5479cb05e65f",
+    "init.sh": "67552ab0db37d06d14c58f8184f417d790c525c876c6b7d8a07db0209d40c871",
+    "run.py": "df25b8ba06626d9a42b91b383b36f6c96c5bd5f7e6b311b52b90851320bbece4",
+    "vm.py": "1f87619624044db3cb6daf4266e2e57ceeff98e13b9b69e403974b9e14388191"
+  },
+  "cases": [
+    {
+      "case": "reference",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "reference",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "check": "forced-repair",
+        "outer": "rw",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "io5_read": "6962",
+        "io5_written": "120",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "reference-missing"
+      },
+      "trace_sha256": "473fca0b52da7834c381bb5d9e7d556efbe86763a49bb2c0b5061e200227a2ff",
+      "log_sha256": "aa8f13e09997e87031fa63ee0b5e87ef94ee8759196dfa853993815c5474376a",
+      "sectors": {
+        "data_read": 6962,
+        "data_write": 120,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 7130,
+        "total_write": 120
+      },
+      "changed": [
+        "data"
+      ],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "b8a19337f624db5b2e0931701d66a3b7ec875270d931d8087fc8126133082250",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "389e475610db28ee4a576821611388611c32378dc5d8dbaf4994e9bd17101ca8"
+      }
+    },
+    {
+      "case": "observe",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "observe",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "io5_read": "4160",
+        "io5_written": "0",
+        "io7_read": "32",
+        "io7_written": "0",
+        "result": "marker-read"
+      },
+      "trace_sha256": "2bf872d70ae3a584f437de88f8d5438331451cd6a7b4c3bc4575db87a886eabe",
+      "log_sha256": "b311a9bf85109a5858f88c4663e6676ca19fcda5e9da24a72070797e0f5d793a",
+      "sectors": {
+        "data_read": 4160,
+        "data_write": 0,
+        "swap_read": 32,
+        "swap_write": 0,
+        "total_read": 4360,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "missing",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "missing",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "51910",
+        "data_available_kib": "180116",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "io5_read": "4378",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "missing"
+      },
+      "trace_sha256": "60f8de341ad05b02f8dbc6f064a8de7f43e5289166cfba698c717a424550a3a0",
+      "log_sha256": "1634a23cf2111a10849bfeb813585d8a971b96ae24defb80a1b5ccf036f482c8",
+      "sectors": {
+        "data_read": 4378,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4546,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "damaged",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "boot",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "51910",
+        "data_available_kib": "180116",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "io5_read": "268274",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "damaged"
+      },
+      "trace_sha256": "eab0a7cc755af5539abb0ebb1165817b1440b9b05c04639b461344854fbecf17",
+      "log_sha256": "9184ea7da41f5aca9b041cc148d1a39801a4a90e3c88d4435cd40a2f8ad84071",
+      "sectors": {
+        "data_read": 268274,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 268442,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "5116f6cfb450ed0bb33f3c8a431e763e58796b67710874e344802380663a69f7",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "a6c218a9ddfb9c8b144c928f9cf95929dd0657e08527469f3ca9130be9ef70d4"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "5116f6cfb450ed0bb33f3c8a431e763e58796b67710874e344802380663a69f7",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "a6c218a9ddfb9c8b144c928f9cf95929dd0657e08527469f3ca9130be9ef70d4"
+      },
+      "setup": "corrupt"
+    },
+    {
+      "case": "duplicate",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "duplicate",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "2",
+        "io5_read": "0",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ambiguous"
+      },
+      "trace_sha256": "b753353e3a620b24bff03410c1751a14fb1bf3706c03de1ec08e565fe2afefff",
+      "log_sha256": "dd8e22d564d5ea5443d92a6e9c6b5de4d2b1090129b45cd5c78b2bbdadcbb993",
+      "sectors": {
+        "data_read": 0,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 176,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "dirty",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "boot",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "io5_read": "4336",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "dirty"
+      },
+      "trace_sha256": "ce02662bb84f5f1c7a0af1880d439eca34692e7319623bfcb3fd6b5bbde5c62e",
+      "log_sha256": "44aef0d1755389be7a2e24796366777a7edaa49417f1b0888182095df972e067",
+      "sectors": {
+        "data_read": 4336,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4504,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "b38263d8cef9e2962239bbd4ca29ec5dbd6affb70419fa3d70af306b9dd33da3",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "64a1787803ff9610b921b61394ec9bb17e6539bcd63630ac697ccbd294377126"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "b38263d8cef9e2962239bbd4ca29ec5dbd6affb70419fa3d70af306b9dd33da3",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "64a1787803ff9610b921b61394ec9bb17e6539bcd63630ac697ccbd294377126"
+      },
+      "setup": "unclean"
+    },
+    {
+      "case": "full",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "boot",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "1966",
+        "data_available_kib": "0",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "inner": "ro",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "overlay",
+        "version": "255",
+        "swaps": "0",
+        "resume": "0:0",
+        "scratch_before": "absent",
+        "scratch_write": "ok",
+        "io5_read": "268274",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "e596af00f1ac4f63972813aed0148665fadc805e37c8e2798f09db36d6d3e5a0",
+      "log_sha256": "d9ef56e4fc8f236d7525f9affe7fcfb5703591365a2e69922a12e221bd286270",
+      "sectors": {
+        "data_read": 268274,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 268442,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "89e961db5c7550c07dc36aaf4550b3c374ede4ae54937edfa9645e909b8dbdc2",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "1e2579147e0b433ac5342916813d5b34ad673f25d992acd75ff0e62333edba83"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "89e961db5c7550c07dc36aaf4550b3c374ede4ae54937edfa9645e909b8dbdc2",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "1e2579147e0b433ac5342916813d5b34ad673f25d992acd75ff0e62333edba83"
+      },
+      "setup": "full",
+      "allocation_error": "ENOSPC"
+    },
+    {
+      "case": "boot",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "boot",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "51910",
+        "data_available_kib": "180116",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "inner": "ro",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "overlay",
+        "version": "255",
+        "swaps": "0",
+        "resume": "0:0",
+        "scratch_before": "absent",
+        "scratch_write": "ok",
+        "io5_read": "268274",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "06b0fd2867e11cf26cbe4317925cd6f09455e24e74490b79f7e184180b0078d1",
+      "log_sha256": "8cdad0b9bd6c0540bbeb18ed52873c6ab07f05b99780dea21fe83f6b439a54e8",
+      "sectors": {
+        "data_read": 268274,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 268442,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "reboot",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "boot",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "51910",
+        "data_available_kib": "180116",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "inner": "ro",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "overlay",
+        "version": "255",
+        "swaps": "0",
+        "resume": "0:0",
+        "scratch_before": "absent",
+        "scratch_write": "ok",
+        "io5_read": "268274",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "ded5a3ee3aba36f2a30d02661451c3b882a0799509331b9cd7450e60d72dfd3d",
+      "log_sha256": "215f195c9dcca8c3cc93f7f6173c08c7cf90e315b6935847ea38a80082c819f7",
+      "sectors": {
+        "data_read": 268274,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 268442,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "generic",
+      "qemu_read_only": true,
+      "guest": {
+        "case": "boot",
+        "kernel": "6.8.0-155-generic",
+        "resume_node": "unavailable",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "51910",
+        "data_available_kib": "180116",
+        "outer": "ro",
+        "notes": "2ef29d2929cab54597f8a5bc626c1f7602cec00832e183b620d8ca022253337a",
+        "inner": "ro",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "overlay",
+        "version": "255",
+        "swaps": "0",
+        "resume": "unavailable",
+        "scratch_before": "absent",
+        "scratch_write": "ok",
+        "io5_read": "268210",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "2882f30f625afd3e57bc3d203b51241feac47283f9d006e1a8db2aa2704f0d58",
+      "log_sha256": "95d99c0ba37f2f730ebad25ba11a8c4e75ca6618ccb444027b7235d487acf962",
+      "sectors": {
+        "data_read": 268210,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 268378,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "badflags",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "badflags",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "io5_read": "4160",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "unsafe-options"
+      },
+      "trace_sha256": "44fcbb415a41ad84d3313220da2ca48ac73a994681d1b8c54f818dddcda3249e",
+      "log_sha256": "075b54008107d96f847989816f3f1d830580800f95a6ab67a2f36f899cabafc3",
+      "sectors": {
+        "data_read": 4160,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4328,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "badconfig",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "badconfig",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "io5_read": "4160",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "resume-config"
+      },
+      "trace_sha256": "b9ff854a4442a552e3022d0ceeb943cad692ffeb7209d2464e4ce8661426d3b9",
+      "log_sha256": "ea7917ff300ec94c6e2f4cc0b11a9e582a7b5db63c834ced378c62b0abc2c721",
+      "sectors": {
+        "data_read": 4160,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4328,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "unguarded",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "unguarded",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "io5_read": "4160",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "no-resume-guard"
+      },
+      "trace_sha256": "dc57d9878a0dc0edea572400053a15b8ccc078f7f9cfb83d874b11c092554421",
+      "log_sha256": "301b3efeab3e943eaf4be541f1d6a36c577507c75f8f99c109ded02707aa897c",
+      "sectors": {
+        "data_read": 4160,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4328,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "repair",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "repair",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "io5_read": "4160",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "unsafe-options"
+      },
+      "trace_sha256": "da11d4d96783c3de67ef08f5ac755b751fbfaa7e11929fc17d91c63daf1070c7",
+      "log_sha256": "2315c2b5adb0f3445c6986141eba198b11fb2fba909fd64bfad2264d2c70169f",
+      "sectors": {
+        "data_read": 4160,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "total_read": 4328,
+        "total_write": 0
+      },
+      "changed": [],
+      "before": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      },
+      "after": {
+        "front": "6680cccdb18465475ddf416c874b2c26483434e7003de34e0b04f2364c19e99e",
+        "data": "f6ade149f0774c0aa3014190128cf8f1aaaab38ba0a9a67ea741eb92bb170264",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "end": "18efc4264af4a5fa775b47ea2a10b0ab20786758606d158a05545ef7975fc23d",
+        "whole": "5b1cf87ad258889e32421a036427a9b5db0a21e8e736369c2cf3b60605506aa3"
+      }
+    },
+    {
+      "case": "persistent",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "dedicated",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "33293",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "ext4",
+        "version": "255",
+        "swaps": "0",
+        "resume": "0:0",
+        "scratch_before": "absent",
+        "scratch_write": "ok",
+        "remount": "ro",
+        "io5_read": "0",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "33bfc45df4ff2051bd24714a41b782ee2bb432a83241ff86537966b6910c6350",
+      "log_sha256": "d490a41a43846e7248117c8d9ad8a2c6f5236ab74152d7662acbe3beea831374",
+      "sectors": {
+        "data_read": 0,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "ubuntu_read": 50706,
+        "ubuntu_write": 936,
+        "total_read": 50874,
+        "total_write": 936
+      },
+      "changed": [
+        "ubuntu"
+      ],
+      "before": {
+        "front": "9e8c4d8d9377292600b3271dd4c9c73ac7476f521ab201f0378e170ba96f1716",
+        "data": "779fc475909bc33a226eeb8a5a1c29e6fe92b8802c3b3c7c5d4fb4a8c457a27b",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "b32e0916c594ce09efc1da62be2ab5164cd2f646e1fd603c01650490e0bdff07",
+        "end": "8ea4980f01ffe91e293cea0574e2d57dd2a613b4c63885842288ae97d048ce5c",
+        "whole": "27baeca0c498aac94b0408b6733b4b4520dd4ab26ded2afbb6ef48b34c30013c"
+      },
+      "after": {
+        "front": "9e8c4d8d9377292600b3271dd4c9c73ac7476f521ab201f0378e170ba96f1716",
+        "data": "779fc475909bc33a226eeb8a5a1c29e6fe92b8802c3b3c7c5d4fb4a8c457a27b",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "0f8590d9d11648325081046a317efaf6c657d4478a3673a2185122d9bbb53a8a",
+        "end": "8ea4980f01ffe91e293cea0574e2d57dd2a613b4c63885842288ae97d048ce5c",
+        "whole": "ea31eebf1f1cbf014e2314b5fcf58b7d6bdf152117da5c6bb31031e6187e12fd"
+      }
+    },
+    {
+      "case": "persistent-again",
+      "qemu_read_only": false,
+      "guest": {
+        "case": "dedicated",
+        "kernel": "7.0.0-1021-aws",
+        "resume_node": "0:0",
+        "disks": "1",
+        "protected": "7",
+        "free_blocks": "33291",
+        "handoff": "systemd",
+        "host_visible": "no",
+        "pid1": "/usr/lib/systemd/systemd",
+        "os": "ubuntu",
+        "release": "24.04",
+        "arch": "aarch64",
+        "root": "ext4",
+        "version": "255",
+        "swaps": "0",
+        "resume": "0:0",
+        "scratch_before": "present",
+        "scratch_write": "ok",
+        "remount": "ro",
+        "io5_read": "0",
+        "io5_written": "0",
+        "io7_read": "0",
+        "io7_written": "0",
+        "result": "ubuntu"
+      },
+      "trace_sha256": "e502de8792324d82967af5a034b72e63721105a02f684c8bf36a89efd8166e19",
+      "log_sha256": "fcc9fe464e9c67932d881aa44989f31667fd48be2ad8d886654aa96f512b4440",
+      "sectors": {
+        "data_read": 0,
+        "data_write": 0,
+        "swap_read": 0,
+        "swap_write": 0,
+        "ubuntu_read": 50450,
+        "ubuntu_write": 144,
+        "total_read": 50618,
+        "total_write": 144
+      },
+      "changed": [
+        "ubuntu"
+      ],
+      "before": {
+        "front": "9e8c4d8d9377292600b3271dd4c9c73ac7476f521ab201f0378e170ba96f1716",
+        "data": "779fc475909bc33a226eeb8a5a1c29e6fe92b8802c3b3c7c5d4fb4a8c457a27b",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "0f8590d9d11648325081046a317efaf6c657d4478a3673a2185122d9bbb53a8a",
+        "end": "8ea4980f01ffe91e293cea0574e2d57dd2a613b4c63885842288ae97d048ce5c",
+        "whole": "ea31eebf1f1cbf014e2314b5fcf58b7d6bdf152117da5c6bb31031e6187e12fd"
+      },
+      "after": {
+        "front": "9e8c4d8d9377292600b3271dd4c9c73ac7476f521ab201f0378e170ba96f1716",
+        "data": "779fc475909bc33a226eeb8a5a1c29e6fe92b8802c3b3c7c5d4fb4a8c457a27b",
+        "recovery": "8b7f35d48015a83be9279e940957d8ef3fc7f65327f930fa36048a183fab1c7a",
+        "swap": "b595c8cbe5fe0290e97df9b34b52209d3456a6f5320c91ae78ca4afa380a4233",
+        "ubuntu": "1f3fd214d4bd28f639dcbca02aba0f885df10e7254998f544deb29957be2b8d4",
+        "end": "8ea4980f01ffe91e293cea0574e2d57dd2a613b4c63885842288ae97d048ce5c",
+        "whole": "19ed56c8f01db39d83a9c7d282bcf13a128e5afb85573e56358af16915ac7fb4"
+      }
+    }
+  ]
+}

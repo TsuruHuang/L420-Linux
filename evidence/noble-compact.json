@@ -1,0 +1,68 @@
+{
+  "date_utc": "2026-12-19",
+  "environment": "L420D 22.04 Independent",
+  "order": [
+    "system",
+    "home"
+  ],
+  "before_image_bytes": [
+    34359738368,
+    17179869184
+  ],
+  "after_image_bytes": [
+    6442450944,
+    2147483648
+  ],
+  "after_allocated_bytes": [
+    6442455040,
+    2147487744
+  ],
+  "clean_backup_compressed_bytes": [
+    571540981,
+    259320310
+  ],
+  "backup_decoded_and_verified": true,
+  "retained_paths": [
+    53742,
+    524
+  ],
+  "directory_timestamps_restored": [
+    4667,
+    215
+  ],
+  "before_available_bytes": 328444264448,
+  "after_available_bytes": 371393937408,
+  "data_reclaimed_bytes": 42949672960,
+  "after_free_4k": [
+    1059160,
+    328513
+  ],
+  "after_reserved_4k": [
+    78643,
+    26214
+  ],
+  "phases_passed": [
+    "check",
+    "stage",
+    "activate",
+    "audit",
+    "release"
+  ],
+  "boot_override_fields": [
+    "system_size",
+    "size"
+  ],
+  "default": "UOS",
+  "menu_unchanged": true,
+  "stock_files_unchanged": true,
+  "boot_volume_readonly": true,
+  "filesystem_errors": [
+    0,
+    0
+  ],
+  "boot_tested": false,
+  "restore_tested": false,
+  "unit_tests": 299,
+  "arm64_test": "lab.noble_compact",
+  "worker_sha256": "9f1fbd86e2c0e2eff19693441d963b23878f370981d02df807eb506bdc325d67"
+}

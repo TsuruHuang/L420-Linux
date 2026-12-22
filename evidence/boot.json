@@ -1,1 +1,578 @@
-{"verified_files": {"/boot/efi/EFI/BOOT/bootaa64.efi": {"bytes": 858736, "sha256": "5db969985cdf257095a8fdff8e0b3d3392eb4074dcb2ca8de7248a99c43b6154"}, "/boot/efi/EFI/BOOT/grub.cfg": {"bytes": 121, "sha256": "e8367027024ccff40145e74872803b62f98ca119b6eb0e3e53054e89110eeb5c"}, "/boot/efi/EFI/BOOT/grubaa64.efi": {"bytes": 1304456, "sha256": "fa78ccbcee5d218c25c19a71362cc45dd4ac5181c0f797e302768187537716d4"}, "/boot/grub/grub.cfg": {"bytes": 7409, "sha256": "c617002de33781e293a217177f473b8c959880d2f24e2cbdc416578353c4b6b6"}, "/boot/grub/grubenv": {"bytes": 1024, "sha256": "2e4234c851ddf251b0ffc935ee1db96b7befd4f2df869a5612e282de04c23fc0"}, "/boot/initrd.img-5.4.96-arm64-desktop": {"bytes": 24419458, "sha256": "44fd008fc4f8ea82f6c268e8035814cb17ac8dab69e26b927a2f39e6bb648b40"}, "/boot/vmlinuz-5.4.96-arm64-desktop": {"bytes": 13531462, "sha256": "0042ac98cd84b42001de21422677f96272e0dca894a99970b17012dc5f88f806"}}}
+{
+  "start_utc": "20261216T051350.600332Z",
+  "sudo_list_ok": true,
+  "all_rule_observed": true,
+  "release": "5.4.96-arm64-desktop",
+  "verified_files": {
+    "/boot/efi/EFI/BOOT/grub.cfg": {
+      "sha256": "e8367027024ccff40145e74872803b62f98ca119b6eb0e3e53054e89110eeb5c",
+      "bytes": 121
+    },
+    "/boot/grub/grub.cfg": {
+      "sha256": "c617002de33781e293a217177f473b8c959880d2f24e2cbdc416578353c4b6b6",
+      "bytes": 7409
+    },
+    "/boot/grub/grubenv": {
+      "sha256": "2e4234c851ddf251b0ffc935ee1db96b7befd4f2df869a5612e282de04c23fc0",
+      "bytes": 1024
+    },
+    "/boot/efi/EFI/BOOT/grubaa64.efi": {
+      "sha256": "fa78ccbcee5d218c25c19a71362cc45dd4ac5181c0f797e302768187537716d4",
+      "bytes": 1304456
+    },
+    "/boot/efi/EFI/BOOT/bootaa64.efi": {
+      "sha256": "5db969985cdf257095a8fdff8e0b3d3392eb4074dcb2ca8de7248a99c43b6154",
+      "bytes": 858736
+    },
+    "/boot/vmlinuz-5.4.96-arm64-desktop": {
+      "sha256": "0042ac98cd84b42001de21422677f96272e0dca894a99970b17012dc5f88f806",
+      "bytes": 13531462
+    },
+    "/boot/initrd.img-5.4.96-arm64-desktop": {
+      "sha256": "44fd008fc4f8ea82f6c268e8035814cb17ac8dab69e26b927a2f39e6bb648b40",
+      "bytes": 24419458
+    }
+  },
+  "pe": {
+    "/boot/efi/EFI/BOOT/grubaa64.efi": {
+      "arm64": true,
+      "has_certificate_table": true
+    },
+    "/boot/efi/EFI/BOOT/bootaa64.efi": {
+      "arm64": true,
+      "has_certificate_table": true
+    }
+  },
+  "kernel": {
+    "gzip": true,
+    "bytes_after_first_stream": 0,
+    "image_bytes": 33450376,
+    "arm64_magic": true,
+    "pe": {
+      "arm64": true,
+      "has_certificate_table": true
+    },
+    "contains_expected_release": true
+  },
+  "grub": {
+    "stub_lines": {
+      "search": [
+        1
+      ],
+      "prefix_grub": [
+        2
+      ],
+      "configfile": [
+        3
+      ]
+    },
+    "stub_mentions_boot_uuid": true,
+    "lines": {
+      "next_entry": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "save_env": [
+        16,
+        32,
+        34,
+        41
+      ],
+      "clear_next": [
+        15
+      ],
+      "save_next": [
+        16
+      ],
+      "source_custom": [
+        196,
+        198
+      ],
+      "set_default_next": [
+        14
+      ],
+      "load_env": [
+        11
+      ],
+      "saved_entry": [
+        31,
+        32,
+        40,
+        41
+      ],
+      "default_0": [
+        19
+      ],
+      "timeout_1": [
+        99,
+        103
+      ],
+      "superusers": [],
+      "password_directive": [],
+      "custom_cfg": [
+        195,
+        196,
+        197,
+        198
+      ],
+      "menuentry": [
+        123,
+        140,
+        164
+      ],
+      "submenu": [
+        139
+      ],
+      "devicetree": [],
+      "configfile": [],
+      "recovery": [
+        164
+      ]
+    },
+    "grubenv_nonempty": {
+      "next_entry": false,
+      "saved_entry": false,
+      "prev_saved_entry": false,
+      "recordfail": false,
+      "boot_success": false
+    },
+    "linux": [
+      {
+        "line": 135,
+        "running_kernel_name": true,
+        "volume": "Roota",
+        "matches_cmdline_excluding_boot_image": false,
+        "comparison": {
+          "menu_only": [
+            "DEEPIN_GFXMODE"
+          ],
+          "running_only": [
+            "last_bootup_keypoint",
+            "reboot_reason",
+            "exception_subtype",
+            "spec_info",
+            "mntn_switch",
+            "normal_reset_type",
+            "DEEPIN_GFXMODE"
+          ],
+          "gfxmode_uses_variable": true,
+          "matches_after_boot_image": false,
+          "matches_after_boot_image_except_gfxmode": true
+        },
+        "flags": [
+          "ro",
+          "fsck.mode=force",
+          "fsck.repair=yes",
+          "systemd.force-hibernate=1",
+          "resume=/dev/sdd7"
+        ],
+        "loop_arg": false
+      },
+      {
+        "line": 152,
+        "running_kernel_name": true,
+        "volume": "Roota",
+        "matches_cmdline_excluding_boot_image": false,
+        "comparison": {
+          "menu_only": [
+            "DEEPIN_GFXMODE"
+          ],
+          "running_only": [
+            "last_bootup_keypoint",
+            "reboot_reason",
+            "exception_subtype",
+            "spec_info",
+            "mntn_switch",
+            "normal_reset_type",
+            "DEEPIN_GFXMODE"
+          ],
+          "gfxmode_uses_variable": true,
+          "matches_after_boot_image": false,
+          "matches_after_boot_image_except_gfxmode": true
+        },
+        "flags": [
+          "ro",
+          "fsck.mode=force",
+          "fsck.repair=yes",
+          "systemd.force-hibernate=1",
+          "resume=/dev/sdd7"
+        ],
+        "loop_arg": false
+      },
+      {
+        "line": 174,
+        "running_kernel_name": true,
+        "volume": "Roota",
+        "matches_cmdline_excluding_boot_image": false,
+        "comparison": {
+          "menu_only": [
+            "other",
+            "other",
+            "other",
+            "console",
+            "other"
+          ],
+          "running_only": [
+            "last_bootup_keypoint",
+            "reboot_reason",
+            "exception_subtype",
+            "exception_subtype",
+            "spec_info",
+            "mntn_switch",
+            "normal_reset_type",
+            "resume",
+            "systemd.force-hibernate",
+            "earlycon",
+            "other",
+            "other",
+            "other",
+            "other",
+            "other",
+            "boardid",
+            "normal_reset_type",
+            "boot_slice",
+            "reboot_reason",
+            "last_bootup_keypoint",
+            "other",
+            "other",
+            "kce_status",
+            "efuse_status",
+            "other",
+            "other",
+            "other",
+            "console",
+            "other",
+            "other",
+            "other",
+            "other",
+            "other",
+            "DEEPIN_GFXMODE",
+            "ima_appraise",
+            "libahci.ignore_sss"
+          ],
+          "gfxmode_uses_variable": false,
+          "matches_after_boot_image": false,
+          "matches_after_boot_image_except_gfxmode": false
+        },
+        "flags": [
+          "ro"
+        ],
+        "loop_arg": false
+      }
+    ],
+    "initrd": [
+      {
+        "line": 136,
+        "paired_filename": true,
+        "argument_count": 1
+      },
+      {
+        "line": 153,
+        "paired_filename": true,
+        "argument_count": 1
+      },
+      {
+        "line": 175,
+        "paired_filename": true,
+        "argument_count": 1
+      }
+    ],
+    "cmdline_kernel_matches": true
+  },
+  "initrd": {
+    "formats": [
+      "lz4-legacy",
+      "newc"
+    ],
+    "files_or_links": 602,
+    "scripts": {
+      "init": {
+        "sha256": "d6103632251bbda18d7912c7d389d862752c1d19eb858c439bce8ad19a3d60e7",
+        "regular": true,
+        "executable": true,
+        "lines": {
+          "loop": [
+            129
+          ],
+          "live_local_switch": [
+            245,
+            340
+          ],
+          "mountroot": [
+            348,
+            382
+          ],
+          "uos_config_init": [
+            418,
+            447
+          ],
+          "boot_fstab": [
+            432,
+            442
+          ],
+          "default_init": [
+            59,
+            440
+          ],
+          "source_local": [
+            341,
+            375
+          ],
+          "run_init": [
+            464,
+            522
+          ],
+          "resume": [
+            66,
+            68,
+            163,
+            164,
+            174,
+            249,
+            251
+          ],
+          "noresume": [
+            68,
+            173,
+            174,
+            248,
+            249,
+            503,
+            509
+          ],
+          "fsck": [
+            228,
+            231,
+            234,
+            237
+          ],
+          "security": []
+        }
+      },
+      "scripts/local": {
+        "sha256": "edcd0ac40c2b558b74cf04070c570363f1c5507bf73a1b0beb11c54f3dc5d5f5",
+        "regular": true,
+        "executable": false,
+        "lines": {
+          "checkfs": [
+            205
+          ],
+          "no_loop": [
+            199
+          ],
+          "rw_flag": [
+            202,
+            245,
+            277
+          ],
+          "outer_mount": [
+            209
+          ],
+          "host_move": [
+            229,
+            259
+          ],
+          "missing": [
+            232
+          ],
+          "loop_find": [
+            253
+          ],
+          "loop_attach": [
+            254
+          ],
+          "image_mount": [
+            256
+          ],
+          "host_dir": [
+            258
+          ]
+        }
+      },
+      "scripts/functions": {
+        "sha256": "7d6369e3c9b43fa82c15f2abbfadf6db0597effacdd619b49b33eb1b4d94e693",
+        "regular": true,
+        "executable": false,
+        "lines": {
+          "checkfs": [
+            430
+          ],
+          "fsck_mode": [
+            368,
+            373
+          ],
+          "fsck_repair": [
+            380,
+            383
+          ],
+          "do_fsck": [
+            398,
+            403
+          ],
+          "force": [
+            375
+          ],
+          "fix_yes": [
+            382
+          ],
+          "fix_auto": [
+            387
+          ]
+        }
+      },
+      "scripts/local-premount/resume": {
+        "sha256": "a23a932e7b3fd60bfc65685c1ca5f487785be32f394d1cd553fc4e0f17abafc3",
+        "regular": true,
+        "executable": true,
+        "lines": {
+          "resume_var": [
+            18,
+            25
+          ],
+          "noresume": [],
+          "sys_resume": [
+            18
+          ],
+          "exit": [
+            14,
+            19,
+            26
+          ]
+        }
+      },
+      "scripts/init-bottom/ima.sh": {
+        "sha256": "1d83571200023e22cb0a9c3e2d05032fd528431c81f896e323cd29a4d00de089",
+        "regular": true,
+        "executable": true,
+        "lines": {
+          "ima_policy": [
+            23,
+            33
+          ],
+          "rootmnt": [],
+          "securityfs": [
+            21,
+            32
+          ],
+          "exit": [
+            24,
+            29
+          ]
+        }
+      },
+      "scripts/init-bottom/deepin-squashfs-verify.sh": {
+        "sha256": "55a5837daf7da9cd516a6966113575fdcb701c85c0e14f663838d04d47e70594",
+        "regular": true,
+        "executable": true,
+        "lines": {
+          "squashfs": [
+            28,
+            43
+          ],
+          "live": [
+            28,
+            39,
+            43,
+            44,
+            53,
+            56
+          ],
+          "rootmnt": [],
+          "check_grub": [
+            52,
+            55,
+            58,
+            61,
+            64
+          ],
+          "exit": [
+            14
+          ]
+        }
+      }
+    },
+    "tools": {
+      "usr/bin/losetup": "executable",
+      "usr/sbin/losetup": "executable",
+      "usr/sbin/blkid": "executable",
+      "usr/bin/mount": "executable",
+      "usr/sbin/modprobe": "link",
+      "usr/sbin/fsck": "executable",
+      "usr/sbin/fsck.ext4": "link",
+      "usr/bin/run-init": "executable",
+      "usr/sbin/run-init": "executable",
+      "usr/bin/busybox": "executable",
+      "usr/bin/resume": "executable",
+      "usr/bin/udevadm": "executable",
+      "usr/sbin/e2fsck": "executable",
+      "usr/sbin/switch_root": "executable"
+    },
+    "script_matches": {
+      "init": {
+        "grub": [
+          438
+        ]
+      },
+      "scripts/init-bottom/deepin-squashfs-verify.sh": {
+        "grub": [
+          52,
+          55,
+          58,
+          61,
+          64
+        ]
+      },
+      "scripts/init-bottom/ima.sh": {
+        "securityfs": [
+          21,
+          32
+        ]
+      },
+      "scripts/local": {
+        "loop": [
+          253,
+          254
+        ]
+      },
+      "scripts/local-premount/resume": {
+        "resume": [
+          18,
+          47,
+          49
+        ]
+      }
+    },
+    "resume_configured": true,
+    "resume_targets": [
+      "SWAP"
+    ],
+    "run_order": {
+      "scripts/init-bottom/ORDER": {
+        "resume": [],
+        "squashfs_check": [
+          1
+        ],
+        "ima": [
+          3
+        ]
+      },
+      "scripts/local-premount/ORDER": {
+        "resume": [
+          5
+        ],
+        "squashfs_check": [],
+        "ima": []
+      }
+    },
+    "tool_aliases": {
+      "usr/bin/mount": "busybox",
+      "usr/sbin/run-init": "busybox",
+      "usr/bin/busybox": "busybox",
+      "usr/bin/resume": "busybox",
+      "usr/sbin/switch_root": "busybox"
+    }
+  },
+  "end_utc": "20261216T051408.468025Z"
+}

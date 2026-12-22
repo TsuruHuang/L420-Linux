@@ -1,0 +1,44 @@
+{
+  "base_commit": "816a14c",
+  "date_utc": "2026-12-21",
+  "sources_sha256_lf": {
+    "scripts/return_ram.py": "a871076e2b00f0d684a36fe7535896545c328f0774d1bd533613a52f192da2de",
+    "scripts/return_seven.py": "29a505bad80d2ce307e7a5274128172d2c1bdc4b6f74aa275ab583b88922a247",
+    "scripts/gnome_client.py": "e3167d2b12df1b88198b662c82648b6447a094ffc2a1436c43c80d268c12ce26",
+    "trial/return_seven.py": "77eaea8a4e356a55dae4c329e35e05b085d82682a23f2f80a95115b7fc203883",
+    "trial/factory_boot.py": "b108fb015b2a4fa783ad51cc68a6ec774c43da6f124b75a62ad22b92107b4807",
+    "trial/factory_storage.py": "fe297cdad5fe16efa54939b7d1edb783f834d1b3ce052b96ede6bd368842f51f",
+    "trial/factory_session.py": "24664e934c3b171913a2ba0d5c5d029a31e01781a56a55f1ec17c91bc0ff0e1f",
+    "tests/test_return_seven.py": "88cc612c9e30412db7238b7c2809ca882952a730512570926137793c4c0fa797",
+    "lab/factory_flow.py": "0cedb7ee8b7865222768f98913992fcdb5690570243a8d20d70ac80b372f86f3"
+  },
+  "local_kit": {
+    "version": "4.2",
+    "bytes": 1516617249,
+    "sha256": "989dc46151b1215dc3504d9850deb7dcc60ed6059f81df4f5017324476bc9790",
+    "standalone_selfcheck": true,
+    "zip_crc": true
+  },
+  "unit_tests": 363,
+  "simulated": [
+    "synthetic eight-slot ARM64 disk with virtual power and protection checks",
+    "retire ext4 signature and merge 48 GiB back into Data",
+    "install and verify seven packages",
+    "preserved Data sentinel",
+    "two account boots"
+  ],
+  "physical": [
+    "UOS reset preserved 8 slots and removed previous boot entries",
+    "30 vendor files matched",
+    "temporary Return RAM entry read back",
+    "maintenance login confirmed",
+    "restored read-only after kernel rescan",
+    "second offline preview passed",
+    "merged slot 8 into Data",
+    "offline filesystem and read-only verification passed"
+  ],
+  "data_mib_before": 377722,
+  "data_mib_after": 426874,
+  "remaining_slots": 7,
+  "scope": "Through Return RAM consolidation only. Does not certify factory installation or recovery."
+}

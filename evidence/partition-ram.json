@@ -1,0 +1,61 @@
+{
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "lab/partition_ram.py": "5e9120c06a1002f7817f39cca19acdda7911957b0fdfbd28b716b43739f1f2aa",
+    "lab/partition_split.py": "cfe2700451e36d0a1658fc134c487f49ca629e38a55d541c6e0698e5de29c12c",
+    "scripts/partition_ram.py": "25f97964d4725d52613b8dffc6fa69fb75de8eecdccbb14c11d56cf4bd2ec9ec",
+    "scripts/partition_plan.py": "e952209ef0702f76b23e26dc81e279b591ead741acc3e40f23db5b5e734a6a41",
+    "trial/partition_menu.py": "7b81f7e81ecf938548a329f44ddb2873e38ca6a88e5ff8198ea6014384ff6dc0",
+    "trial/partition_ram_build.py": "3ea47d1e43ddf334582f0daff35d6fa42df617a8349b30c32f5e55a153a5357f",
+    "tests/test_partition_ram.py": "6dd7e33ab9e6b17765b417e519e2724bb7057228212ceb525bb9ae40bbaa4f86",
+    "probes/partition-offline.py": "592f6bee147c5e574eaf9e9b1d3dbce23b8297f20983336dde8d726237de03fc",
+    "scripts/trial_host.py": "2bacdc06a176cf11071fc95a571f69f8ee7875b790b213350f121d068738073f",
+    "scripts/gnome_client.py": "1ac7507ad1177877614d6b05d8755121fec11109f9839d9768ad28bae5e05e76"
+  },
+  "unit_tests": 183,
+  "lab": {
+    "disk_4kn": [
+      "seed",
+      "shrink",
+      "split",
+      "readback",
+      "byte_identical_restore"
+    ],
+    "ram": [
+      "read_only",
+      "e2fsck_fn",
+      "sshd_config_only",
+      "poweroff",
+      "unchanged_disk"
+    ],
+    "warning": "loop0 still busy at poweroff",
+    "estimate_on_ro": "denied"
+  },
+  "real": {
+    "gpt_bytes_sealed": 45056,
+    "dual_gpt_crc": true,
+    "uos_matches_daily": true,
+    "block_size": 4096,
+    "initial_partitions": 7,
+    "planned_root_gib": 96,
+    "menu_entries": 3,
+    "maintenance_bytes": 16437,
+    "menu_bytes": 4378,
+    "operations": [
+      {
+        "mode": "install",
+        "utc": "20261218T130329.960460Z",
+        "stock_verified": true
+      },
+      {
+        "mode": "verify",
+        "utc": "20261218T130333.538801Z",
+        "stock_verified": true
+      }
+    ],
+    "data_backup_verified": false,
+    "maintenance_boot_tested": false,
+    "partition_changed": false,
+    "ubuntu_partition_installed": false
+  }
+}

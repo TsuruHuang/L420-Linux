@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-18",
+  "base": "816a14c + working tree",
+  "source_sha256_lf": {
+    "scripts/daily_storage.py": "4d87da638d87a699811b5add6775edc8b7e6e3aa53d031d2879416efcec865b8",
+    "scripts/daily_codex.py": "90f8ea86eda2ab33b70adbf29fad49a5c0873d2ad7ea54314c3a60a09c610a34",
+    "trial/daily_kc.py": "34afe528b5169d1427d3d39a75a17fd22dfc2a81e21e322efebe97825fe91948",
+    "lab/daily_kc.py": "bae88dc90fc1b30a045a8a571c69709f7598ed91a057c5e6db2cc2eb7debdbb4",
+    "lab/daily_kc_ram.py": "fb1a22470fddc8ab3d7f7917f6462c5854546b0b1c05dd66081af564e59e51d6",
+    "tests/test_daily_codex.py": "f98f6cf5e5c3dbf011786d94bfadaa9b5eca3678013b03d6c50cd901ff189dcc",
+    "tests/test_daily_storage.py": "911f14dd8eba9570bdcc064ed70fcf5a30cf79d54639c8cb52528d75ccc7c2a3",
+    "lab/daily_local.py": "40b25fdd4ada8448713645be6977630b1a9450c6e5a7d0495394c246577f101a",
+    "trial/daily_local.py": "29cdf46b61a666317dd05373df80f80622849b96228e44db594046d00ee05dc4",
+    "scripts/jammy_daily_tools.py": "b1835ae11df92da6b1215a800eb0597da52745a47cf2ef19b310ca844d13ca77",
+    "tests/test_daily_local.py": "58553823b6c03358b4b2e91342f2e6bf296515c276f4a71da0492a72c52e930d",
+    "scripts/gnome_client.py": "5684ddfd57f088002f40b29bcb612da95b1ce5ff36b14394b8788e12d55b151e",
+    "trial/daily_online.py": "7590e143ac00320aecc8f088f88db6dcafc92a7e2ec479da947b644abb4e2970",
+    "tests/test_daily_online.py": "984ce73004b0474631ce0037c8e0c10c53cc8b9e27027a52f239f702516fe694"
+  },
+  "uos": {
+    "data_bytes": 409919160320,
+    "available_bytes_before": 22924996608,
+    "available_bytes_after": 332162535424,
+    "explicit_discard_without_backup": true,
+    "retired": [
+      "system.before-recovery-01",
+      "home.before-recovery-01",
+      "system.before-recovery-02",
+      "home.before-recovery-02",
+      "system.before-recovery-03",
+      "home.before-recovery-03",
+      "system.before-recovery-04",
+      "home.before-recovery-04",
+      "desktop.before-recovery-01",
+      "desktop.img",
+      "desktop.recovered-02"
+    ],
+    "remaining": [
+      "system.img",
+      "home.img"
+    ],
+    "live_image_metadata_unchanged": true,
+    "live_readonly_check_before_after": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "data_error_count": 0,
+    "profile_and_boot_verified": true
+  },
+  "comparison": {
+    "legacy": "24.04 System linked LAN",
+    "daily": "22.04 Daily",
+    "executables_identical_to_pinned_package": true,
+    "sha256": {
+      "codex": "fc56ff3620a5b77ec2514f989311e9fcfd5ecef297d2bd8586fa88fa39ee3511",
+      "rg": "f27e3e91d65cb9c31bbc607444a9d315ad5657ac4f2794991832d5d1f9e8b2f7"
+    },
+    "bytes": {
+      "codex": 303571488,
+      "rg": 4400648
+    },
+    "daily_existing_tools_verified": 46,
+    "kc_independent_readback": true
+  },
+  "tests": {
+    "unit": 165,
+    "ram_arm64": [
+      "exec timeout",
+      "app timeout",
+      "version",
+      "help",
+      "home sandbox 42",
+      "ram sandbox 42"
+    ],
+    "daily_arm64": [
+      "login",
+      "saved LAN",
+      "timeout",
+      "version",
+      "help",
+      "home sandbox 42",
+      "ram sandbox 42",
+      "home closed",
+      "reboot",
+      "second home ready",
+      "second login",
+      "automatic simulated LAN",
+      "document",
+      "timeout",
+      "version",
+      "help",
+      "home sandbox 42",
+      "ram sandbox 42",
+      "home closed",
+      "poweroff"
+    ],
+    "loop_warning_after_home_closed": true,
+    "daily_signature": "be663740f68c53dd53e97f48ab819c096128c1deeabe03ba4d484146d1290958"
+  },
+  "hardware": {
+    "new_cli_user_report": {
+      "rg": "exec-verify",
+      "home": "exec-verify",
+      "ram": "exec-verify"
+    },
+    "ssh_service_user_report": "masked",
+    "temporary_ssh": "project key, ordinary Ubuntu user, verified",
+    "ssh_contrast": {
+      "system_git": "ok",
+      "opt_rg": "exec-verify",
+      "opt_codex": "exec-verify",
+      "home_codex": "exec-verify",
+      "noninteractive_separate_home_8s_exit": 124,
+      "system_true": "ok",
+      "identical_true_bytes_in_home": "exec-verify",
+      "temporary_copy_removed": true,
+      "vendor_verifier_service_active": false
+    },
+    "login_or_model_request_tested": false,
+    "uos_reboot_request": "accepted once",
+    "lan_first_watch": "one response, then 0/5 small and 0/10 large",
+    "lan_repeat_watch": {
+      "small_received_of_5": 5,
+      "large_received_of_10": 10
+    }
+  },
+  "local_install": {
+    "unit": 170,
+    "earlier_ram_harness_sha256_lf": "cf4c3f51f10f364a6657fbc44dfb5aaca3ad54bf35d47c3f716e0e57b723f5a0",
+    "source": "/opt/kirin-codex",
+    "destination": "/usr/local/lib/kirin-codex",
+    "same_44_file_manifest_sha256": "8738f28d7737c9b49ed462dc07de238ad423191061159980af87a01abc4d5fe9",
+    "matching_executable_metadata": [
+      "mode",
+      "uid",
+      "gid",
+      "dev",
+      "mtime_ns"
+    ],
+    "inode_changed": true,
+    "user_bin_49_file_manifest_sha256": "841a0b69d3508a0b817275c16bd99d81e728fb3cfa4940980a73b617921a5918",
+    "manifest_format": "sorted relative paths, SHA256 of sha256sum lines with LF",
+    "old_codex_launcher_sha256": "3117b81b4c39634a3294d7f98fd93cc79f600505e2d796e29352eaeff20ec20b",
+    "codex_rg_launcher_sha256": "5960ab5b4570c2139f46511e4d799282627059d0fa65dfed43759b1635d0c693",
+    "hardware": [
+      "manual local install by user",
+      "SSH independent readback",
+      "codex-cli 0.178.0",
+      "ripgrep 16.0.0",
+      "exec help",
+      "kcheck CLI and sandbox pass",
+      "sandbox python 42",
+      "sandbox rg found line 1",
+      "no remaining codex or rg process"
+    ],
+    "ram_arm64": [
+      "synthetic admin copy",
+      "manifest checks",
+      "unprivileged version, help, search and sandbox"
+    ],
+    "not_tested": [
+      "actual automatic copy prompt after reboot",
+      "login to Codex",
+      "model call"
+    ],
+    "boot_or_security_changes": false,
+    "before_network_lf": {
+      "trial/daily_local.py": "5960ab5b4570c2139f46511e4d799282627059d0fa65dfed43759b1635d0c693",
+      "tests/test_daily_local.py": "20232322ccf519d880b93ae3ecda9f2e9f97113c0d14cee164b7082de49925e5"
+    }
+  },
+  "external_session": {
+    "unit": 176,
+    "qemu_arm64_offline": "prepare and checks passed",
+    "native": [
+      "manual route and DNS",
+      "konline readback and --check",
+      "Ubuntu HTTPS 200",
+      "direct ChatGPT and API timeout",
+      "CLI and sandbox pass",
+      "Git, Python, curl, Bash, rg versions",
+      "no visible access_verify waiter at sample"
+    ],
+    "time": {
+      "initial_error_seconds_approx": 28800,
+      "clock_corrected_in_session": true,
+      "rtc_changed": false
+    },
+    "boot_or_wifi_service_changes": false,
+    "cli_and_rg_sha256": "29cdf46b61a666317dd05373df80f80622849b96228e44db594046d00ee05dc4",
+    "live_exec": {
+      "first_default_math": 47,
+      "explicit_model_math": 69,
+      "default_rg_random_match": true,
+      "read_only_synthetic_workspaces": true,
+      "ephemeral": true,
+      "post_reboot_tested": false
+    }
+  }
+}

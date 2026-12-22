@@ -1,0 +1,114 @@
+{
+  "signature": "52e5c71276abce5a06e449f636389e850f9b4b25dabaf1429f981e5b9a8779ba",
+  "menu": {
+    "size": 11325,
+    "sha256": "8ccf28138f2629bb98bb78a28fba5a98354aab2f27119ab41df432874713ab27"
+  },
+  "image": {
+    "size": 13516,
+    "sha256": "52893035b94796e74da05e7b8cd74c9bfbacc883b74e185a4d8c4db81843d843"
+  },
+  "base_commit": "816a14c",
+  "previous": "jammy-response.json",
+  "vm": {
+    "passed": [
+      "normal",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "audio": true,
+    "protocol": true,
+    "frame_ppm_sha256": "5ace81e0e9d300b75fcdbfc1a818c6c523e53ea5b7baf53f8947b2bfe5b8589d",
+    "scope": "Isolated ARM64 2160x1440 X11. Original request handler and UI. Simulated vendor peer and IPv4. No NIC or real sound card.",
+    "checks": [
+      "Authentication before lease request",
+      "Radio W8",
+      "Audio ready and virtual output",
+      "Missing card refusal and audio restart",
+      "No failed units",
+      "RAM shutdown"
+    ],
+    "restart_frame_sha256": "f986a71a9121d3f469b0479a1ecf6dee4fd3cf76215c976f3d622f2e5adf3e06",
+    "restart_enter": true,
+    "exit_scope": "QEMU poweroff and separate reboot to tty1. Wait for prompt then QEMU keyboard Enter. Vendor shutdown not verified."
+  },
+  "unit_tests": 128,
+  "hardware": {
+    "installed": true,
+    "operations": [
+      {
+        "utc": "20261218T065535.663675Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-fix",
+        "image": {
+          "size": 13516,
+          "sha256": "52893035b94796e74da05e7b8cd74c9bfbacc883b74e185a4d8c4db81843d843"
+        },
+        "menu": {
+          "size": 11325,
+          "sha256": "8ccf28138f2629bb98bb78a28fba5a98354aab2f27119ab41df432874713ab27"
+        }
+      },
+      {
+        "utc": "20261218T065539.378069Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-fix",
+        "image": {
+          "size": 13516,
+          "sha256": "52893035b94796e74da05e7b8cd74c9bfbacc883b74e185a4d8c4db81843d843"
+        },
+        "menu": {
+          "size": 11325,
+          "sha256": "8ccf28138f2629bb98bb78a28fba5a98354aab2f27119ab41df432874713ab27"
+        }
+      }
+    ],
+    "media_verified_before_and_after": true,
+    "previous_menu_backup_verified": true,
+    "reboot_request_accepted_once": true,
+    "requested_utc": "20261218T065620.954019Z",
+    "screen": {
+      "source": "User report, system monitor and kc after failed connection",
+      "desktop": "Normal application launch and navigation with virtual audio",
+      "used_gb": 3.2,
+      "min_available_mib": 12787,
+      "oom_kill": 0,
+      "d_tasks": 7,
+      "d_label": "kernel/kthread",
+      "pulseaudio_ps_percent": 0.0,
+      "audio_ready": true,
+      "visible_cards": 2,
+      "wifi": "W3 no client status response. No address attempt or password verdict."
+    },
+    "followup": {
+      "wifi": "User transcription during attempt. Client Ss, CPU 0.0, RSS 4 KiB. Query socket visible, no vendor control path in supplied lines. Exact wait unknown.",
+      "sound": "User reports smooth after ksound on but no audible output or virtual only. No card profile result available.",
+      "exit": "Confirmed normal reboot. Photo shows completed service shutdown, radio bind and snap unmounts, Reached target System Reboot, then watchdog did not stop. No KIRIN RAM ONLY or RAM desktop closed. Exact hang unknown."
+    },
+    "return_to_uos": {
+      "user_reported": true,
+      "method": "unknown",
+      "verified": [
+        "Roota",
+        "wlan0",
+        "factory files",
+        "eight entries and attachments",
+        "RAM media digest"
+      ]
+    }
+  },
+  "source_sha256_lf": {
+    "trial/jammy_radio.py": "6a5467981ee75852e9b09a7b19a5e41e62692347378f690198dc8821aaaaf5cc",
+    "trial/jammy_fix_build.py": "d4075a0caf373fb16835920263f3a726e30b51e1d5793f47e220a04ce4d40233",
+    "lab/jammy_l420.py": "f9408edb43514942306199dbd188105a86a7c4bae122c19ccdeaa515f1352ff5",
+    "lab/jammy_fix.py": "6fa30d8edf583f7bde96f6e15a01d4f71c6cf1342977995bb8f7dc598f98e7ac",
+    "scripts/trial_host.py": "6273a6c1d3e7d01e1dfbe28d555c2f3732d7b6e6bd150c5c16b27b934985bb52",
+    "scripts/jammy_fix_host.py": "4020090b470d30d58c145d24c2ffa6b27838a93057ba6470d34707d2d4af8fe2",
+    "tests/test_jammy_fix.py": "3cc4e499f3f8a3f762a6cd980b696c36bd080c8b0bb90ebfe6da8f915dba8bb8"
+  }
+}

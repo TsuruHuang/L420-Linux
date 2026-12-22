@@ -1,84 +1,60 @@
-# L420 Setup
+# L420 Linux
 
-在华为擎云 L420D 上保留原厂 UOS，并安装独立的 Ubuntu 22.04 ARM64 桌面。社区项目，预发布测试。适用于愿意备份、能自行恢复系统的测试者。
+在华为擎云 L420D（麒麟 9006C）内置盘上安装可独立启动的 Ubuntu 22.04 ARM64 桌面，保留原厂 UOS 作为默认启动项。当前安装包为社区预发布版 **v4.6.1-rc.1**。
 
-> **[下载 Windows 离线安装包和 UOS 检查工具](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)**。建议先在 UOS 检查兼容性。已有第八分区的机器请勿运行安装向导。
+**[下载 Windows 安装包和 UOS 检查工具](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)** · [安装说明](INSTALL.md) · [下载完整开发源码](https://github.com/TsuruHuang/L420-Linux/archive/refs/heads/main.zip) · [从源码重建](REBUILD.md)
 
-## 先选对下载项
+> [!WARNING]
+> 新装会缩小 Data 并创建第八分区。请先独立备份重要文件，确认可以恢复 UOS。**已有第八分区或已安装独立 Ubuntu 的设备请勿运行新装向导。** 同为麒麟 9006C 的其他机型也需单独验证。
 
-从本仓库的 **Releases** 进入版本页，展开 **Assets**。
+## 我要安装 Ubuntu
 
-| 文件 | 用途 |
+先在 UOS 检查兼容性。检查通过后，读完[适用条件](INSTALL.md#适用条件)及[安装顺序](INSTALL.md#安装顺序)，再在 Windows 电脑上运行向导。普通安装无需 Python、Git 或构建原料包。
+
+| 在[版本页](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)展开 Assets | 用途 |
 | --- | --- |
-| L420-Check-…zip | 在 UOS 本机先做兼容性初筛，纯文本脚本，不联网、不改盘 |
-| L420-Setup-…win-x64.zip | 在 Windows 完整解压后运行 L420-Setup.exe。含桌面和维护介质 |
-| [kirin-l420d-uos1050-v1.zip](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/kirin-l420d-uos1050-v1.zip) | 可选的 L420D 原厂驱动补充包（9.82 MiB），含无线、蓝牙和声音组件 |
-| SHA256SUMS-full.txt | 核对完整包和检查包，SHA256SUMS.txt 仅列出检查包 |
+| `L420-Check-…zip` | 解压后在 UOS 终端运行 `python3 -ISB factory_readiness.py`。初筛不联网、不改盘 |
+| `L420-Setup-…-win-x64.zip` | 在 Windows x64 上完整解压，打开 `L420-Setup.exe`。内含 Ubuntu 桌面和维护介质 |
+| [kirin-l420d-uos1050-v1.zip](https://github.com/TsuruHuang/L420-Linux/releases/download/v4.6.1-rc.1/kirin-l420d-uos1050-v1.zip) | 可选的 UOS 1050 驱动补充包。向导通常直接从目标机读取驱动。见[校验值及放置方法](INSTALL.md#如何使用原厂驱动补充包) |
+| `SHA256SUMS-full.txt` | 核对完整安装包与检查包。旧的 `SHA256SUMS.txt` 只列出检查包 |
 
-GitHub 自动生成的 Source code 只含代码。用 PowerShell 运行 `Get-FileHash .\L420-Setup-*.zip -Algorithm SHA256`，逐字核对对应版本的摘要。程序尚未签名，请勿关闭系统保护。
+在下载目录用 PowerShell 运行 `Get-FileHash .\L420-Setup-*.zip -Algorithm SHA256`，与对应版本的校验表逐字核对。Windows 程序尚未签名，请勿关闭系统保护。
 
-## 如何使用原厂驱动补充包
+安装保留原厂内核，桌面使用软件渲染。休眠、交换区和全系统自动升级未启用。浏览器、Codex、代理和指纹登录不在基础安装范围。文件共享初始关闭，详见[可选文件共享](INSTALL.md#可选文件共享)。
 
-**通常无需下载。** 向导默认从这台 L420D 的 UOS 读取驱动。若要使用上表中的 UOS 1050 补充包，请按以下步骤操作。
+## 我要继续开发
 
-1. 在 Windows 上解压完整安装包，找到 `L420-Setup.exe`。
-2. 将 `kirin-l420d-uos1050-v1.zip` 放在与 `L420-Setup.exe` 相同的文件夹中。**补充包不要解压或改名。**
-3. 启动向导，它会自动识别并校验补充包。若文件放在其他位置，点击「选择补充包…」手动指定。仍需连接目标机的 UOS 完成兼容性检查。
+`main` 分支包含完整开发工程。可通过本页顶部的**下载完整开发源码**获取 ZIP，或选择 **Code → Download ZIP**。不需要本地 Git 历史。**旧版 `v4.6.1-rc.1` 的 Source code 附件仍对应当时的精简安装器源码。**
 
-若提示补充包不完整或版本不匹配，可将它移出安装目录，重新启动向导，改用本机 UOS 的驱动。
+| 目标 | 从哪里开始 |
+| --- | --- |
+| 修改代码、运行单元测试 | [开发指南](DEVELOPMENT.md)介绍项目结构和固定版本依赖。单元测试无需设备、旧镜像或配对资料 |
+| 重建两个基础镜像和模拟环境 | [从源码重建](REBUILD.md)覆盖原料校验、QEMU 模拟 ARM64 电脑、制作镜像、生成安装器和自检 |
+| 复用已有完整安装包或七份介质 | [快速构建](BUILD.md)与[原版介质清单](MEDIA.json) |
+| 了解硬件适配和安装流程 | [七个适配包](docs/52-kirin-packages.md) · [安装流程](docs/53-factory-flow.md) · [共享目录](docs/43-shared-data.md) |
 
-补充包的校验值单独列在下方。在补充包所在文件夹打开 PowerShell，运行 `Get-FileHash .\kirin-l420d-uos1050-v1.zip -Algorithm SHA256`，核对结果（不区分大小写）。
+在 Windows x64 安装 Python 3.12 x64（含 Tk 和 pip），进入解压后的源码根目录。以下命令允许 Windows 下载缺少的开发依赖，在临时环境中运行测试。
 
-```text
-3a13fa9b7d13cf9191cc6770fdfd30a66b0e8252e66c2a0d1e659db4a9527447
+```powershell
+py -3.12 -B -m scripts.rebuild test --fetch
 ```
+
+重建整个项目还需要 Windows 自带的 tar、验签工具 gpgv 和本地 NTFS 空间，建议预留 80 GiB。先阅读[重建指南](REBUILD.md)，再执行下方命令。它只使用项目内的模拟盘，不连接真实 L420D。
+
+```powershell
+py -3.12 -B -m scripts.rebuild all --fetch
+```
+
+构建会复用通过校验的原料。旧版上游文件可能下架，无法取得相同内容时会停止。**离线构建原料包 `L420-build-inputs-rc1.zip` 尚未在 Release 上提供。** 它与 Windows 安装包用途不同。已有原料包的开发者可按[离线步骤](REBUILD.md#已有原料包)操作。
+
+## 验证范围
+
+- 开发工程使用本地原料，在 Windows 上通过 380 项单元测试和 16 项 ARM64 隔离模拟。另行验证了两次 GNOME 登录、文件读回、新桌面镜像的模拟安装和 Windows 向导自检。
+- 内存启动镜像与发布版逐字节一致。重新组装的桌面镜像受文件时间、缓存和自动生成的标识影响，使用独立的本地版本号和校验清单。
+- 一台 L420D 曾分阶段完成实装。第二台原厂机的完整新装和实机整盘恢复仍待验证。见[发布说明](RELEASE.md)。历史实验文档中的启动编号、迁移和恢复命令仅作研究记录。
 
 ## 遇到问题
 
-完整安装包和检查包都能离线查看[故障案例手册](AI-HELP.md)。先按第 0 节判断当前阶段，再按症状找编号。求助时复制[提问模板](AI-REPORT.txt)，只附对应案例和去掉个人信息的报错。写盘状态不明时请保持供电和连接，停止操作，参看 S05。
+先看[故障排查](TROUBLESHOOTING.md)和[案例手册](AI-HELP.md)。写盘结果不明时请保持供电和连接，停止操作，参看 S05。求助时可使用[提问模板](AI-REPORT.txt)，只提供机型、版本、操作阶段和脱敏报错。
 
-## 适用条件
-
-- Windows 10/11 x64 电脑与 L420D 同一可信局域网。需要 UOS 管理员账号、原厂内核和匹配的驱动。**同为麒麟 9006C 不代表一定兼容**。
-- 只面向匹配的 UOS 七分区设备。需要 4 KiB 扇区，Data 总容量大于 144 GiB，可用超过 68 GiB。已有独立 Ubuntu、改过启动菜单、分区有空洞或用途不明时请停止，切勿删除分区来通过检查。
-- 提前把重要文件另存一份，确认能恢复 UOS。Windows 另备可写空间，向导按实测容量提示，保留至少 8 GiB 余量。自动备份覆盖 Data、启动分区、EFI、原启动文件和分区表，不覆盖整个硬盘。备份绑定当前 Windows 用户，未提供一键还原。
-- 两台机器全程接电，避免睡眠或切换网络，L420 电量至少 65%。缩容中断可能丢失数据。第一次在未经验证的机器上使用，建议只做前两项检查。
-
-## 安装顺序
-
-1. 可先在 UOS 终端进入检查工具的解压目录，以普通用户运行 `python3 -ISB factory_readiness.py`。所有项目为 match 才通过初筛。无需给脚本管理员权限。
-2. 在 Windows 完整解压安装包，运行向导。原厂文件默认从你的 UOS 读取。按向导在 UOS 开启 SSH，核实完整主机指纹后输入密码。检查阶段不会改动目标盘。
-3. 确认兼容性和备份位置。输入 `STAGE` 会将镜像放入 Data 并添加两个启动项。保存工作后手动重启，**先选 Ubuntu 22.04 Install RAM**。用临时密码登录，在右上角连回原 Wi-Fi，按 Ctrl+Alt+T 输入 `kmaint`，保持窗口打开。
-4. 回 Windows 核对新的主机指纹，输入维护环境临时密码。向导在内存试装并备份、解密读回。确认备份后输入 `INSTALL` 才会缩小 Data 并创建 48 GiB 的第八分区。等待向导确认写盘和读回成功。
-5. 保存工作、保持接电，手动重启选 **Ubuntu 22.04 Independent**，为 ubuntu 账户设正式密码。登录后连接 Wi-Fi，等约一分钟，在终端运行 `kcheck`。试播声音，打开网页，保存文件，正常关机再开机检查。
-6. 保留整个 L420-Data 目录，勿分享。向导不自动重启。启动菜单超时仍进 UOS。
-
-## 可选文件共享
-
-从 **v4.6.1-rc.1** 安装 Ubuntu 后，打开 Ubuntu 的终端，按需选择以下命令。两项功能初始关闭，开启时可能提示输入 Ubuntu 登录密码。
-
-| 命令 | 效果 |
-| --- | --- |
-| `kshare on` | 在 Ubuntu 主目录打开 `Shared`，同时启用开机挂载。在 UOS 可打开 `/data/Shared` |
-| `kuos on` | 开启 `Shared` 和 Ubuntu 主目录下的 `UOS Home`，同时启用开机挂载 |
-| `kuos off` | 关闭 `UOS Home`，保留 `Shared` |
-| `kshare off` | 关闭两个入口和开机挂载，保留文件 |
-| `kshare status` / `kuos status` | 查看当前状态和开机设置 |
-
-两个系统访问的是 Data 分区上的同一份文件，修改和删除都会直接生效。`UOS Home` 还可以读写原厂账户的其他个人文件，开启前请确认需要这一权限。UOS 和 Ubuntu 的账户需使用相同的用户及组编号 `1000`。若有重名文件或目录，请先保留原有文件并核对提示。若提示目录仍在使用，请关闭其中的文件和终端后再试。
-
-## 已知范围
-
-需要一次内存维护启动以便离线缩小 Data。系统保留原厂内核，桌面用软件渲染。休眠、交换区和全系统自动升级未启用。浏览器、Codex、代理和指纹登录不在基础安装范围。请勿自行替换原厂内核或无线客户端。
-
-详见[测试范围](RELEASE.md)、[故障处理](TROUBLESHOOTING.md)和[随包说明](docs/portable-start.txt)。
-
-## 构建
-
-Windows x64、Python 3.12（含 Tk 和 pip），将核验过的七份介质放在同一目录。可使用已解压完整包内的 media，文件名、字节数、SHA-256 见 [MEDIA.json](MEDIA.json)。介质不在 Git 仓库中，源码本身不能生成这两份基础镜像。
-
-```powershell
-py -3.12 -I scripts/make_portable.py --source "D:\L420\media" --output references\new-kit
-```
-
-脚本按锁定版本及哈希安装 Windows 构建依赖，自动解压自检，输出目录必须全新。可用 --wheels 指定已准备的依赖目录。请勿把本地介质或备份提交到 Git。
+请勿提交 `references/`、原始日志、主机地址、设备标识、账户凭据、原厂二进制文件或用户备份。[项目许可](LICENSE)适用于本项目源码，第三方介质、固件与工具需按各自的分发条件核对。

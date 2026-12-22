@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+test "$(id -u)" = 1000
+test "$HOME" = /home/ubuntu
+grep -qw kirin_daily /proc/cmdline
+umask 077
+export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+mkdir -p -- "$CODEX_HOME"
+kit="$HOME/bin/kirin-tools-v1"
+export PATH="$kit/bin:$kit/codex-path:$PATH"
+exec "$kit/bin/codex" "$@"

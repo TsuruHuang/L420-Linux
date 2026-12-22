@@ -1,0 +1,50 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "lab/asymmetric.py": "58f2f0a6f36952f5ed3d7cfb6ff69a4618f3baa60fa459dd4c406c6192c4e7d9",
+    "tests/test_asymmetric.py": "fde1a03a2fffc7ef5dea36aa81fd4176e6d1aff710642ef861b576e90f7d4191",
+    "lab/oem_compat.py": "c06bea660ca1bc62c8c1757932026d8bc853012437cccd05f7db81bb8588b6ad",
+    "lab/partition_split.py": "dc1fd69f40ac40af7b39871760312064eac5d23e785088f128c7a58a44b0d42b"
+  },
+  "block_bytes": 4096,
+  "field": {
+    "source": "Independent, ordinary statfs, read-only",
+    "data_total": 75307090,
+    "data_free": 61421322,
+    "data_available": 57578520,
+    "ubuntu_total": 24919357,
+    "ubuntu_free": 23687964,
+    "ubuntu_available": 23432210
+  },
+  "lab": {
+    "fixture": "disposable sparse file, ARM64 VM with networking disabled",
+    "target_mib_by_slot": [
+      300,
+      1536,
+      25600,
+      12288,
+      377722,
+      12288,
+      8192,
+      49152
+    ],
+    "old_total": 75290706,
+    "new_total": 94899820,
+    "new_free": 94899813,
+    "available_by_reserve_percent": {
+      "1": 93928749,
+      "2": 92961781,
+      "5": 90060876
+    },
+    "standby_available": 1217818,
+    "delta_files_copied_and_reversed": true,
+    "preallocated_bulk_both_sides": true,
+    "additional_6_gib_fits_primary_only": true,
+    "not_tested": [
+      "vendor backup and switching",
+      "recovery after role swap",
+      "real layout or reserve change"
+    ]
+  }
+}

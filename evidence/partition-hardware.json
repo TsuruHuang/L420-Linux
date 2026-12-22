@@ -1,0 +1,118 @@
+{
+  "date_utc": "2026-12-19",
+  "base": "816a14c",
+  "scope": "L420D, Ubuntu 22.04 Independent, same boot as partition-persistence.json after restart",
+  "sha256": {
+    "probes/partition-peripherals.py": "088ab9f5192f8f38415a9811c415ec37c399581468ef4f24218ff62dcb4aa000",
+    "tests/test_partition_peripherals.py": "acc5ddaa7a9d29adb9c3d048c4b9d21809fb5b0fcf02fb35b18a187fd7c28895"
+  },
+  "unit_tests": 211,
+  "field": {
+    "fingerprint": {
+      "kernel_init_ok": true,
+      "ubuntu_devices": 0,
+      "default_device": "NoSuchDevice",
+      "uos_programs_read_only": [
+        "hwfp_init",
+        "fingerprint_daemon",
+        "teecd",
+        "libhwFingerprint",
+        "libfingerprint",
+        "libteec"
+      ],
+      "active_biometric_tests": false
+    },
+    "bluetooth": {
+      "hwbt": true,
+      "controllers": 0,
+      "stock_lists_hisi": false,
+      "verified_uos_tool_lists_hisi": true,
+      "temporary_tool_removed": true,
+      "attached": false
+    },
+    "wired": {
+      "r8168_registered": true,
+      "rtl8168_pci_present": false,
+      "ethernet_interfaces": 0,
+      "pcie0_endpoint_error": true,
+      "root_cause_unknown": true
+    },
+    "usb": {
+      "hub_speeds_mbps": [
+        480,
+        5000
+      ],
+      "hid_receiver": true,
+      "uvc_driver": true,
+      "video_nodes": 2,
+      "streaming_tested": false,
+      "per_port_tests": false
+    },
+    "display": {
+      "mode": "2160x1440 60Hz",
+      "gnome_maps": [
+        "swrast",
+        "libLLVM"
+      ],
+      "hdmi": "disconnected"
+    },
+    "audio": {
+      "desktop_sink": "auto_null",
+      "alsa_playback_open_close": true,
+      "in_memory_constraints": "S16_LE stereo 48000 Hz 960 frames x 2",
+      "committed": false,
+      "recorded": false
+    },
+    "network": {
+      "ssh_roundtrip_bytes": 1024,
+      "ssh_bytes_verified": 8388608,
+      "lan_icmp_1400_no_fragment": {
+        "sent": 15,
+        "received": 15,
+        "min_ms": 14,
+        "avg_ms": 137,
+        "max_ms": 314
+      }
+    },
+    "workloads": {
+      "temporary_directory_removed": true,
+      "readback_mib": 64,
+      "memory_mib_one_byte_per_4k": 256,
+      "sqlite_wal_rollback_rows": 10000,
+      "git_index_roundtrip": true,
+      "utf8_zip": true,
+      "writer_pdf_content": true,
+      "calc_xlsx_value": true,
+      "apt_simulate_check_exit": 0,
+      "dpkg_audit_lines": 0,
+      "default_browser": "firefox.desktop",
+      "firefox_deb_installed": false
+    },
+    "media": {
+      "synthetic_only": true,
+      "jpeg_frames": 60,
+      "opus_silence": true,
+      "vp8_720p_frames": 900,
+      "vp8_elapsed_seconds": 30.1,
+      "vp8_sampled_peak_soc_c": 53.917,
+      "vp8_sampled_min_available_mib": 14142
+    },
+    "stability": {
+      "uptime_range_s": [
+        272,
+        839
+      ],
+      "samples": 35,
+      "mem_available_mib": [
+        14143,
+        14212
+      ],
+      "oom_kill": 0,
+      "ext4_errors": 0,
+      "failed_system_units": 0,
+      "lease_active_all": true,
+      "display_on_all": true,
+      "observed_idle_s": 679
+    }
+  }
+}

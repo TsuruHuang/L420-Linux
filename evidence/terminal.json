@@ -1,0 +1,84 @@
+{
+  "cloud_archive": "ubuntu-24.04-minimal-cloudimg-arm64-root.tar.xz",
+  "signer": "D2EB44626FDDC30B513D5BB71A5D6C4C7DB87C81",
+  "archive_sha256": "5a13bd709bf2e17de4fc81da0c43f639b0fa9827a40aa8708f4f8e16c07c1c4e",
+  "image_sha256": "6c49ffa5067c1f9b9f8e84ba267225f227cbf8e7d32cc5eaaf3b12ddecf5ef7f",
+  "size": 122357186,
+  "simulations": [
+    {
+      "kernel": "7.0.0-1021-aws",
+      "serial_console": true,
+      "python_as_uid": 1000,
+      "returncode": 0,
+      "log_sha256": "2c44171d67bba92012d7e20b601adb1b6838badcfd24b9f8d7c2fb2f8b2f2494"
+    },
+    {
+      "kernel": "6.8.0-155-generic",
+      "serial_console": true,
+      "python_as_uid": 1000,
+      "returncode": 0,
+      "log_sha256": "ca7ea370e44928bd9ed9c484f5450cf6540f63fa4a12c89ac058107a033217b8"
+    }
+  ],
+  "timeout_check": {
+    "kernel": "6.8.0-155-generic",
+    "no_input_reboot": true,
+    "log_sha256": "6d9f8d44f33a300cef7c2c3859b63fec290399e8256838256840335934d73833"
+  },
+  "target": {
+    "model": "L420D",
+    "kernel": "5.4.96-arm64-desktop",
+    "stock_baseline": "evidence/boot.json",
+    "stock_files_verified": 7,
+    "custom_menu": {
+      "size": 1409,
+      "sha256": "c847bf6471268e890ca4a5e0ec66e81f7deb8dcba0515cfb11ea9df6344418ca"
+    },
+    "operations": [
+      {
+        "mode": "install",
+        "utc": "20261216T060354.886529Z"
+      },
+      {
+        "mode": "verify",
+        "utc": "20261216T060423.646953Z"
+      },
+      {
+        "mode": "post-return verify",
+        "utc": "20261216T061242.179250Z"
+      }
+    ],
+    "normal_reboot_requested_utc": "20261216T060425.560630Z",
+    "ssh_disconnected": true,
+    "screen_result": "user photo shows KIRIN READY and completed commands",
+    "displayed_system": "Ubuntu 24.04.5 LTS aarch64",
+    "commands": {
+      "python3 --version": "Python 3.12.3",
+      "uname -r": "5.4.96-arm64-desktop",
+      "id -u": "1000"
+    },
+    "pid_1": "python3",
+    "root_type": "tmpfs",
+    "reported_keyboard_handlers": 0,
+    "keyboard_input_worked": true,
+    "user_reported_devices": {
+      "display": [
+        "/dev/fb0",
+        "/dev/dri/card0",
+        "/dev/dri/renderD128"
+      ],
+      "network": "loopback and tunnel names only; wlan0 absent"
+    },
+    "kernel_message": "bbox_bootcheck: dfx partition lookup failed at 55 s, after Python printed version; subsequent commands completed",
+    "persistence": false,
+    "network_services": false,
+    "desktop": false,
+    "exit_return": {
+      "utc": "20261216T061237.179702Z",
+      "system": "UOS",
+      "roota": true,
+      "wlan0_up": true,
+      "uptime_seconds": 42
+    }
+  }
+}

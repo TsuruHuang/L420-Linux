@@ -1,0 +1,45 @@
+{
+  "date_utc": "2026-12-19",
+  "base": "816a14c",
+  "system": "Ubuntu 22.04 Independent",
+  "prior": {
+    "wifi_wpa2_bound": true,
+    "default_routes": 0,
+    "upstream_dns_configured": false
+  },
+  "deployed_sha256": {
+    "online.py": "fd1698fee8d4e057da99cf84e21397fba26256c381b4f0c4c10f073dd6bbf2bd",
+    "kirin-online.path": "f465188991ea74fac00cbfa89fe625ec6a83d1561802e934ce9f023cf595d119",
+    "kirin-online.service": "0d3b1c57261d74f8f0d96e5957bb2e3c436892b2cd8da9e984177d179bad49ab"
+  },
+  "field": {
+    "name_lookup_in_restricted_service": "failed; rolled back, used current interface index",
+    "unit_verify": true,
+    "watcher_enabled": true,
+    "simulated_lease_file_close_triggered": true,
+    "lease_contents_and_mtime_unchanged": true,
+    "route_and_dns_ready": true,
+    "baidu_ping_replies_of_two": 2,
+    "direct_https_head": {"www.baidu.com": 200, "ubuntu.com": 200},
+    "reboot_after_online_install": true,
+    "real_renew_or_switch_tested": false,
+    "desktop_menu_deployed": true
+  },
+  "post_login": {
+    "user_confirmed_system_menu": true,
+    "gnome_extension_enabled": true,
+    "extension_errors": 0,
+    "standalone_indicator_running": false,
+    "fallback_installed": true,
+    "fallback_on_extension_failure_tested": false,
+    "systemd_seconds": 18.417,
+    "watcher_started_seconds": 18.195,
+    "lease_started_seconds": 42.552,
+    "online_finished_seconds": 43.009,
+    "route_and_dns_ready": true,
+    "baidu_dns": true,
+    "baidu_direct_https_head": 200,
+    "oom_kill": 0,
+    "failed_system_units": 0
+  }
+}

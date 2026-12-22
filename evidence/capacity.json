@@ -1,0 +1,228 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "field": {
+    "environment": "Ubuntu 22.04 Independent with Shared active",
+    "mode": "read only",
+    "metadata_bytes_per_filesystem": 4096,
+    "physical_slot_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      6,
+      7
+    ],
+    "capacity_mib": [
+      300,
+      1536,
+      25600,
+      25600,
+      299899,
+      19456,
+      16383,
+      98304
+    ],
+    "headers_and_mounted_stats": {
+      "1": {
+        "sector": 4096,
+        "sectors_per_cluster": 1,
+        "sectors": 76800,
+        "reserved_sectors": 32,
+        "tables": 2,
+        "sectors_per_table": 75,
+        "clusters": 76618
+      },
+      "2": {
+        "block": 4096,
+        "blocks": 393216,
+        "reserved": 19660,
+        "inodes": 98304,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true
+      },
+      "3": {
+        "block": 4096,
+        "blocks": 6553600,
+        "reserved": 327680,
+        "inodes": 1638400,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true
+      },
+      "4": {
+        "block": 4096,
+        "blocks": 6553600,
+        "reserved": 327680,
+        "inodes": 1638400,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true
+      },
+      "5": {
+        "block": 4096,
+        "blocks": 76774144,
+        "reserved": 3838706,
+        "inodes": 19193856,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true,
+        "available": 57578520,
+        "free": 61421322,
+        "usable": 75307090,
+        "kernel_reserved": 4096
+      },
+      "6": {
+        "block": 4096,
+        "blocks": 4980736,
+        "reserved": 249036,
+        "inodes": 1245184,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true
+      },
+      "8": {
+        "block": 4096,
+        "blocks": 25165824,
+        "reserved": 251658,
+        "inodes": 3145728,
+        "errors": 0,
+        "resize_inode": true,
+        "bigalloc": false,
+        "self_consistent_size": true,
+        "available": 23432347,
+        "free": 23688101,
+        "usable": 24919357,
+        "kernel_reserved": 4096
+      }
+    },
+    "swap_inactive": true,
+    "hardware_resize_or_adjustment": false
+  },
+  "estimates": {
+    "unit": "4096-byte blocks",
+    "data_reserve_options": [
+      {
+        "percent": 3,
+        "reserved": 2303224,
+        "gained": 1535482,
+        "available": 59114002
+      },
+      {
+        "percent": 2,
+        "reserved": 1535482,
+        "gained": 2303224,
+        "available": 59881744
+      },
+      {
+        "percent": 1,
+        "reserved": 767741,
+        "gained": 3070965,
+        "available": 60649485
+      }
+    ]
+  },
+  "lab": {
+    "synthetic_disk_mib": 408,
+    "arch": "ARM64",
+    "sector_bytes": 4096,
+    "seed_mib": [
+      2,
+      2,
+      25,
+      25,
+      221,
+      19,
+      16,
+      96
+    ],
+    "reserve_free_available_blocks": [
+      [
+        36586,
+        32627
+      ],
+      [
+        36586,
+        34324
+      ],
+      [
+        36586,
+        32627
+      ]
+    ],
+    "results": [
+      {
+        "name": "reserve",
+        "data_mib": 221,
+        "changed_starts": [],
+        "passed": true
+      },
+      {
+        "name": "ubuntu64",
+        "data_mib": 253,
+        "changed_starts": [
+          8
+        ],
+        "passed": true
+      },
+      {
+        "name": "rootb16",
+        "data_mib": 230,
+        "changed_starts": [
+          5
+        ],
+        "passed": true
+      },
+      {
+        "name": "pair16",
+        "data_mib": 239,
+        "changed_starts": [
+          4,
+          5
+        ],
+        "passed": true
+      },
+      {
+        "name": "combined",
+        "data_mib": 276,
+        "changed_starts": [
+          4,
+          5,
+          8,
+          6
+        ],
+        "passed": true
+      }
+    ],
+    "checked": [
+      "GPT geometry and checksums",
+      "sample files on slots 3 4 5 6 8",
+      "offline ext4 checks",
+      "byte comparison of unmodified partitions"
+    ],
+    "not_tested": [
+      "UOS update, rollback or factory recovery",
+      "real boot chain after geometry change",
+      "power loss or interruption",
+      "real device shrinking or restoration"
+    ],
+    "fixture_retained": false
+  },
+  "unit_tests": 262,
+  "working_tree_sha256": {
+    "lab/capacity.py": "e43228ce8cf62d591f3b5df22151efbbdb90673d1809c48ca4b2204135654fc0",
+    "probes/capacity.py": "81e3d94905d68382640512e1752af5f0293e14c4dd1e8fdba9cb8076723de0bb",
+    "tests/test_capacity.py": "3dac1876a34ae2109185d390f1dcc296f844f464bebe03cccdb6ccbd07d65604",
+    "scripts/partition_plan.py": "e952209ef0702f76b23e26dc81e279b591ead741acc3e40f23db5b5e734a6a41",
+    "lab/partition_split.py": "dc1fd69f40ac40af7b39871760312064eac5d23e785088f128c7a58a44b0d42b",
+    "lab/vm.py": "10f922d62420f21ba405c0faaace5e76b6f57a93cae463b8abe3eb836c3a8d46"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "target": "22.04 Independent",
+  "hardware_changes": false,
+  "verified_from_cache": {
+    "base_signature_and_digest": true,
+    "signed_suites": 3,
+    "arm64_indexes": 12,
+    "deb_count": 1145,
+    "deb_bytes": 682614718,
+    "sorted_digest_lines_match_jammy_apt": true,
+    "desktop_squashfs_bytes": 1375035392,
+    "desktop_squashfs_sha256": "2d01d53f1bbdab392e58fd3874a35029b728898e4f6722485785eded7d726621"
+  },
+  "original_gpt_in_memory": {
+    "checked_both_headers_and_arrays": true,
+    "data_before_mib": 398203,
+    "data_after_mib": 349051,
+    "new_root_mib": 49152,
+    "other_six_extents_unchanged": true
+  },
+  "separate_small_disk_qemu": {
+    "command": "python -B -m lab.partition_split --jammy-tools",
+    "passed": ["seed", "shrink", "table", "split", "early root guard", "readback", "restore"]
+  },
+  "blank_volume_qemu": {
+    "capacity_gib": 48,
+    "create": "pass",
+    "verify_without_source_readonly": "pass",
+    "locked_new_user": true,
+    "filesystem_and_dpkg_audit": "pass",
+    "desktop_login_tested": false
+  },
+  "not_tested": ["empty cache build", "new UOS machine", "hardware boot", "end-to-end installation"],
+  "source_sha256_lf": {
+    "lab/factory_jammy.py": "fd47a776f1098a12d933145ad0d3dfa7b68ccbdd92889902c39f753d79ce976b",
+    "lab/factory_jammy.sh": "0d9e608aa79594840153d616ce0b1f6a44c0e1bd47230db7cdbbffb2140d2075",
+    "probes/factory_readiness.py": "4cc7a49addd0d5500c0c08f8d0f2b8d76a3ccfb9501f12b8479e0c7c9e4af250",
+    "tests/test_factory_readiness.py": "638a8d024fd1a2f7720b8f7602bd00b56b2b2c69726a1ff9b9a657997d84d67f"
+  }
+}

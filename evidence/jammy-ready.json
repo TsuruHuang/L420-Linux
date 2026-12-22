@@ -1,0 +1,103 @@
+{
+  "signature": "d02d1c8f9f16ffcd348d959abe78a0fc06526811ddb8e14e390f24b2c0809655",
+  "menu": {
+    "size": 12736,
+    "sha256": "a2d52cd1bfc76c806416cf6f9b494de83ca4718f619db7d4cf777b2344b93473"
+  },
+  "image": {
+    "size": 13408,
+    "sha256": "5433fe031f0996d26f2c5440b9661ec260c24378ea99056b29fb15f0888d9442"
+  },
+  "base_commit": "816a14c",
+  "previous": "jammy-fix.json",
+  "unit_tests": 131,
+  "hardware": {
+    "installed": true,
+    "operations": [
+      {
+        "utc": "20261218T072506.605776Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-ready",
+        "image": {
+          "size": 13408,
+          "sha256": "5433fe031f0996d26f2c5440b9661ec260c24378ea99056b29fb15f0888d9442"
+        },
+        "menu": {
+          "size": 12736,
+          "sha256": "a2d52cd1bfc76c806416cf6f9b494de83ca4718f619db7d4cf777b2344b93473"
+        }
+      },
+      {
+        "utc": "20261218T072510.346416Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-ready",
+        "image": {
+          "size": 13408,
+          "sha256": "5433fe031f0996d26f2c5440b9661ec260c24378ea99056b29fb15f0888d9442"
+        },
+        "menu": {
+          "size": 12736,
+          "sha256": "a2d52cd1bfc76c806416cf6f9b494de83ca4718f619db7d4cf777b2344b93473"
+        }
+      }
+    ],
+    "media_verified_before_and_after": true,
+    "previous_menu_backup_verified": true,
+    "reboot_request_accepted_once": true,
+    "requested_utc": "20261218T072554.439213Z",
+    "user_report": {
+      "desktop": true,
+      "radio": "W6: Linked, no matching local network address.",
+      "attempts_with_w6": 2,
+      "dhcpcd_tasks": 3,
+      "rx_packets": [276, 283, 350],
+      "tx_packets": [4, 6, 6],
+      "assessment": "Vendor client reported COMPLETED. No matching LAN address within the deadline. Counters do not identify DHCP packets.",
+      "return": "User reported the same shutdown symptom and a forced restart to UOS. Attached screen has the same timestamp as the eighth trial, not an independent trace."
+    },
+    "return_checks": {
+      "uos_roota_and_wlan": true,
+      "menu_and_boot_verified": true,
+      "ram_media_verified": true
+    }
+  },
+  "vm": {
+    "passed": [
+      "normal",
+      "restart",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "vendor_protocol": true,
+    "scope": "ARM64 VM, no NIC. Verified vendor binary on none driver before GNOME and reloaded synthetic configuration after GNOME. Mock authentication and address. Real network, sound and vendor kernel untested.",
+    "protocol": [
+      "PING",
+      "STATUS",
+      "RECONFIGURE",
+      "STATUS"
+    ],
+    "prior_check": "A separate build with the previous custom exit hook passed both shutdown paths, with a virtio_gpu warning at poweroff. Final variant uses systemd native shutdown.",
+    "restart_frame_sha256": "e31665ef3a48ee01249454df4e872af285c363d3d2c84803385b9d959ba7d3d3",
+    "restart_loop_warning": true,
+    "restart_late_warning": false,
+    "poweroff_frame_sha256": "5c1f2b76e5583eccf3e49a49cb95edb5e70bdc90ddbb69ee986e30f2aaf0b065",
+    "poweroff_loop_warning": true,
+    "poweroff_late_warning": false,
+    "followup": "lab.jammy_lease early used the same signature with a restricted virtual NIC and actual DHCP. Lease obtained, no default route, normal poweroff, whole disk unchanged. No hardware radio emulation."
+  },
+  "source_sha256_lf": {
+    "trial/jammy_ready.py": "e0e751d7fbdd3dabc732cbcf467a546c526f68dcb6e016c511eb2625ac53e14f",
+    "trial/jammy_ready_build.py": "c5c769362c5671c03c5119ff0c1a26feb03153f83b7269fd9b44130cd1032896",
+    "scripts/jammy_ready_host.py": "378225cd61097a6511a138a3cf5f0bfa5e4e9b78446ee0aea2d9424f4c466d94",
+    "scripts/trial_host.py": "9920a82fa9dc6279668a0f7983d32d82a2a88dd95dcac7a412fc4208011b6b0a",
+    "lab/jammy_ready.py": "bab5ac58648a8635803d055b1a52f1d5e7cf05f210756e6b2faf2c7842ba028b",
+    "lab/jammy_radio_check.py": "d28536ec6fd3540e5dc4e95775586f06b5c3f929ab3d153dbdf869bf10731549",
+    "lab/jammy_l420.py": "a0e670f7e341a46a20f8e9957dfa64e366ee3624b0fb9c1c587c931efbb38cb6",
+    "tests/test_jammy_ready.py": "648c9c3c28e44c66b4ace58a127962888b8fe2f35ff28a75119e3285f4976373"
+  }
+}

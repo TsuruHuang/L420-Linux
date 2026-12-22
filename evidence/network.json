@@ -1,0 +1,237 @@
+{
+  "base": "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1",
+  "image": {
+    "size": 126674035,
+    "sha256": "b417d4814bb84e9a53199ad0b782477b385698b1f6c2e518a90941b952ed9dc5"
+  },
+  "menu": {
+    "size": 2769,
+    "sha256": "351e0fcbd0e9c2b9585fffe1f622686c6feb7edb7e51f91d615ce69214cb24ea"
+  },
+  "simulation": [
+    {
+      "kernel": "6.8.0-155-generic",
+      "ssh_uid": 1000,
+      "scp_roundtrip": true,
+      "wireless_tools": true,
+      "exit_reboot": true,
+      "image_sha256": "b417d4814bb84e9a53199ad0b782477b385698b1f6c2e518a90941b952ed9dc5"
+    },
+    {
+      "kernel": "7.0.0-1021-aws",
+      "ssh_uid": 1000,
+      "scp_roundtrip": true,
+      "wireless_tools": true,
+      "exit_reboot": true,
+      "image_sha256": "b417d4814bb84e9a53199ad0b782477b385698b1f6c2e518a90941b952ed9dc5"
+    }
+  ],
+  "operations": [
+    {
+      "mode": "install",
+      "utc": "20261216T081610.156198Z",
+      "stock_verified": true
+    },
+    {
+      "mode": "verify",
+      "utc": "20261216T081651.683699Z",
+      "stock_verified": true
+    }
+  ],
+  "reboot_request_utc": "20261216T081653.613635Z",
+  "vendor_files_checked": 8,
+  "first_boot": {
+    "source": "L420D console photo, user readback and Windows client",
+    "kirin_ready": true,
+    "os": "Ubuntu 24.04.5 LTS aarch64",
+    "kernel": "5.4.96-arm64-desktop",
+    "ethernet": {
+      "matching_ipv4_at_login_check": false,
+      "later_ipv4_seen": true,
+      "ssh_2222": "connection refused"
+    },
+    "radio": {
+      "plat": "running",
+      "wifi": "running",
+      "wlan0": "up",
+      "local_wifi_command_ready": true,
+      "client": "Ubuntu wpasupplicant 2:2.10-21ubuntu0.4",
+      "observation": "RCU stall at ~389 and ~453 s; P395 identified as wpa_supplicant (Rs) by user; local wifi prompt timed out",
+      "wireless_login_verified": false
+    },
+    "return_to_uos": {
+      "utc": "20261216T082751.845384Z",
+      "roota": true,
+      "wlan0_up": true,
+      "boot_verified_utc": "20261216T082757.043824Z"
+    }
+  },
+  "factory_status_in_uos": {
+    "plat": "running",
+    "wifi": "running"
+  },
+  "network2": {
+    "source": "Windows local build, UOS stock files and checks, isolated ARM64 simulation",
+    "image": {
+      "sha256": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "size": 129181040
+    },
+    "menu_unchanged": true,
+    "factory_software": {
+      "wpasupplicant": "2:2.9.22.8-1+hisi",
+      "libssl1.1": "1.1.1d.21-deepin1",
+      "bytes": 5583072,
+      "sha256": {
+        "sbin/wpa_supplicant": "861fd8848769dfdc092fb2924bf9a202fdc55bd51278840c50e3a990ecc2c037",
+        "usr/lib/aarch64-linux-gnu/libssl.so.1.1": "3aa08d28281cf354e73cb7e43866b1ebc4ebddcd8bfdb04df2ea241520e33c95",
+        "usr/lib/aarch64-linux-gnu/libcrypto.so.1.1": "8dafbdfaa89c50815edeccc8fcc37cd90824ef2191142022b44267030a86f5bd"
+      }
+    },
+    "simulation": [
+      {
+        "kernel": "6.8.0-155-generic",
+        "ssh_uid": 1000,
+        "scp_roundtrip": true,
+        "wireless_tools": true,
+        "exit_reboot": true,
+        "image_sha256": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+        "delayed_ipv4": true,
+        "hisi_loaded": true
+      },
+      {
+        "kernel": "7.0.0-1021-aws",
+        "ssh_uid": 1000,
+        "scp_roundtrip": true,
+        "wireless_tools": true,
+        "exit_reboot": true,
+        "image_sha256": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+        "delayed_ipv4": true,
+        "hisi_loaded": true
+      }
+    ],
+    "operations": [
+      {
+        "mode": "install",
+        "utc": "20261216T083117.138695Z",
+        "stock_verified": true
+      },
+      {
+        "mode": "verify",
+        "utc": "20261216T083146.476902Z",
+        "stock_verified": true
+      }
+    ],
+    "battery_before_percent": 95,
+    "power": "discharging",
+    "reboot_request_utc": "20261216T083148.609974Z",
+    "hardware": {
+      "sources": [
+        "L420D physical fingerprint readback",
+        "scripts.network_client pair, path, tools, check, radio, battery, transfer",
+        "scripts.open_ubuntu interactive SSH",
+        "user confirmed Wi-Fi connected and unplugged Type-C Ethernet"
+      ],
+      "ubuntu": "24.04.5 LTS aarch64",
+      "glibc": "2.39",
+      "kernel": "5.4.96-arm64-desktop",
+      "python": "3.12.3",
+      "root": "tmpfs",
+      "swap_active": false,
+      "disk_partitions_mounted": false,
+      "wired": {
+        "host_key_matched": true,
+        "ssh_uid": 1000,
+        "return_route": "eth0",
+        "scp_roundtrip": true
+      },
+      "dual_link": {
+        "client": "UOS wpa_supplicant v2.9",
+        "wireless_ipv4": true,
+        "ssh_endpoint": "wlan0",
+        "host_key_matched_same_boot": true,
+        "return_route": "eth0"
+      },
+      "wireless_only": {
+        "eth0_present": false,
+        "ssh_uid": 1000,
+        "ssh_endpoint": "wlan0",
+        "return_route": "wlan0",
+        "battery": "Charging",
+        "scp_roundtrip": true,
+        "additional_consecutive_roundtrips": 5,
+        "repeat_start_utc": "2026-12-16T08:39:43Z",
+        "repeat_end_utc": "2026-12-16T08:40:20Z",
+        "interactive_terminal": "remote pty, Python calculation and clean exit",
+        "python_ssl": "OpenSSL 3.0.13",
+        "sqlite_memory": true
+      },
+      "payload": {
+        "bytes": 1884160,
+        "sha256": "83c6f535aae911b5fff4f300656f4759cace2128d1a7310c6114aa5c30f77571",
+        "remote_digest_checked": true,
+        "readback_byte_comparison": true
+      },
+      "tools_missing": [
+        "git",
+        "node",
+        "npm",
+        "codex",
+        "gcc",
+        "make"
+      ],
+      "unverified": [
+        "power-off cold boot without hub",
+        "Wi-Fi reconnection",
+        "suspend/resume",
+        "public internet",
+        "persistent storage",
+        "desktop",
+        "long-term stability"
+      ]
+    },
+    "hub_free_boot": {
+      "sources": [
+        "user selected Network on local reboot while on charger",
+        "different boot_id SHA-256 checked in memory",
+        "new host key checked against physical display",
+        "authenticated radio, path, transfer, battery checks"
+      ],
+      "method": "restart using local exit, no dock; not a power-off test",
+      "boot_id_changed": true,
+      "first_attempt": "wireless link, no matching IPv4 by deadline",
+      "second_attempt": "connected",
+      "ssh_endpoint": "wlan0",
+      "reply_route": "wlan0",
+      "eth0_present": false,
+      "battery_percent": 100,
+      "transfer_bytes": 1884160,
+      "scp_roundtrip": true,
+      "stock_uos_return_utc": "20261216T085830.024660Z"
+    }
+  },
+  "dhcp_candidate": {
+    "deployed": false,
+    "simulations": [
+      {
+        "kernel": "6.8.0-155-generic",
+        "ssh_uid": 1000,
+        "scp_roundtrip": true,
+        "wireless_tools": true,
+        "exit_reboot": true,
+        "image_sha256": "43de25c74e2c8724034b376ca7389f8036ff5f248a12462ac98f4d382b40fd2b",
+        "single_interface_dhcp": true,
+        "hisi_loaded": true
+      },
+      {
+        "kernel": "7.0.0-1021-aws",
+        "ssh_uid": 1000,
+        "scp_roundtrip": true,
+        "wireless_tools": true,
+        "exit_reboot": true,
+        "image_sha256": "43de25c74e2c8724034b376ca7389f8036ff5f248a12462ac98f4d382b40fd2b",
+        "single_interface_dhcp": true,
+        "hisi_loaded": true
+      }
+    ]
+  }
+}

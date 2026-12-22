@@ -1,0 +1,96 @@
+{
+  "source": "e9ab7a8",
+  "type": "L420 GNOME Desktop hardware",
+  "resolution": "2160x1440",
+  "hz": 60,
+  "cores": 8,
+  "mem_total_kib": 16212320,
+  "workload": "compile synthetic Python source in memory",
+  "seconds": 2.4,
+  "idle_seconds": 6,
+  "timer_period_ms": 20,
+  "restored_desktop": {
+    "seconds": 6.002,
+    "busy": 0.79,
+    "available_kib": 14865560,
+    "gnome_pss_kib": 260715,
+    "idle_gui_cores": 0.0417
+  },
+  "preliminary_stop": {
+    "workers": 2,
+    "scene": "scroll",
+    "observed_c": 82,
+    "excluded": true
+  },
+  "columns": [
+    "scene",
+    "workers",
+    "busy",
+    "gui_cores",
+    "rate",
+    "wake95",
+    "peak_c",
+    "requests"
+  ],
+  "gui": [
+    {
+      "available_kib": 14802796,
+      "after_kib": 14794200,
+      "idle_pct": 0.65,
+      "gnome_pss_kib": 303314,
+      "idle_gui_cores": 0.0283,
+      "samples": [
+        ["still",0,0.68,0.0333,0,0.299,52,0],
+        ["scroll",0,3.55,0.2459,0,0.279,53,24],
+        ["move",0,14.37,1.0542,0,0.243,58,144],
+        ["still",1,13.36,0.0416,1461.7,0.269,72,0],
+        ["scroll",1,15.42,0.246,1454.2,0.27,73,24],
+        ["move",1,28.55,1.2375,1425,0.231,78,144]
+      ]
+    },
+    {
+      "available_kib": 14801832,
+      "after_kib": 14790028,
+      "idle_pct": 0.77,
+      "gnome_pss_kib": 304458,
+      "idle_gui_cores": 0.03,
+      "samples": [
+        ["scroll",1,16.74,0.2667,1439.2,0.266,73,24],
+        ["move",1,28.31,1.2249,1429.6,0.097,79,144],
+        ["still",1,13.31,0.0417,1426.7,0.245,72,0],
+        ["scroll",0,3.03,0.225,0,0.322,53,24],
+        ["move",0,13.97,1.0375,0,0.27,59,144],
+        ["still",0,0.73,0.0292,0,0.085,59,0]
+      ]
+    },
+    {
+      "available_kib": 14801644,
+      "after_kib": 14790272,
+      "idle_pct": 0.61,
+      "gnome_pss_kib": 304370,
+      "idle_gui_cores": 0.03,
+      "samples": [
+        ["move",0,13.75,1.0206,0,0.301,57,144],
+        ["still",0,0.73,0.0333,0,0.244,57,0],
+        ["scroll",0,3.24,0.2375,0,0.244,52,24],
+        ["move",1,28.53,1.2546,1436.7,0.261,78,144],
+        ["still",1,13.08,0.0333,1430.8,0.27,72,0],
+        ["scroll",1,15.97,0.2333,1430.8,0.27,73,24]
+      ]
+    }
+  ],
+  "console": {
+    "available_kib": 15183640,
+    "after_kib": 15183916,
+    "idle_pct": 0.25,
+    "idle_gui_cores": 0,
+    "samples": [
+      ["console",0,0.21,0,0,0.086,49,0],
+      ["console",1,12.83,0,1423.8,0.246,69,0],
+      ["console",1,12.88,0,1421.2,0.475,69,0],
+      ["console",0,0.1,0,0,0.087,49,0],
+      ["console",0,0.21,0,0,0.23,49,0],
+      ["console",1,13.28,0,1422.9,0.482,69,0]
+    ]
+  }
+}

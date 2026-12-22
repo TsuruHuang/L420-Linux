@@ -1,0 +1,44 @@
+{
+  "base": "816a14c",
+  "target": "Ubuntu 22.04 Independent",
+  "sha256": {
+    "trial/partition_wifi.py": "7db38d20ad99153e6ab48b6c11984704d11899143a8d7df5843c5338cc85c4dc",
+    "trial/nearby.py": "3e72d204819a6e91a104ab7a29d83d2b8504bc1d59561e23fd2af0ee06a78f78",
+    "trial/wifi_update.py": "496957fd9864eccf91be70ff3df5bf1cfb1a34bcaee19f0021e0d1156cfe0f54",
+    "scripts/partition_wifi.py": "b59baa389655d5866d74d3e8d987daf9ff17866ded2b521819b22449a5b03c48",
+    "old_form_and_backup": "0c703e63d800503739e1a482a3d7a20733ac7cafeedfdb75c92e09711c482f95"
+  },
+  "hardware": {
+    "initial_scan_records": 40,
+    "installed_scan": {
+      "grouped": 15,
+      "wpa2": 12,
+      "with_signal": 15,
+      "active_present": true,
+      "lease_bound": true
+    },
+    "desktop_launcher": true,
+    "connected_label": true,
+    "rows_before_refresh": 18,
+    "rows_after_refresh": 13,
+    "service_idle_then_activated": true,
+    "vendor_pid_unchanged": true,
+    "ssh_reachable": true,
+    "oom_kill_before_after": [
+      92,
+      92
+    ]
+  },
+  "lab": {
+    "protocol": "PASS",
+    "driver": "none",
+    "temporary_bytes": 129187610,
+    "physical_nic": false
+  },
+  "unverified_hardware": [
+    "cold login",
+    "switch",
+    "failed switch recovery",
+    "restore"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "date_utc": "2026-12-19",
+  "target": "Independent 22.04",
+  "policy_sha256_lf": {
+    "99-kirin-usb.pkla": "e85c61e2b7f1ffedcf2ba062626ac2d9a543f4d2b62d93341907d27dd4b1ac96",
+    "99-z-kirin-usb.rules": "b07498f5005040f39e64bc9ac9a54acd3b7caa612b0b1b69cb816380b58e65d3",
+    "mount_options.conf": "79d43920d30c88dca58eb48c5d4faec53e13c8388a9884f22fe68e0035636ac2"
+  },
+  "user_confirmed": ["volume visible", "desktop eject and reinsert"],
+  "hardware": {
+    "filesystem": "vfat",
+    "reinsert_mounted_with_temporary_listener": true,
+    "mount_flags": ["rw", "nodev", "nosuid", "noexec"],
+    "write_fsync_read_hash_cleanup_bytes_per_test": 1048576,
+    "tests_passed": 2,
+    "internal_objects_ignored_and_system": 44,
+    "protected_partitions_read_only": 7,
+    "failed_services": 0,
+    "oom_kill": 0
+  },
+  "pending": ["new GNOME session without temporary listener", "exFAT", "NTFS", "other ports"]
+}

@@ -1,0 +1,97 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/gnome_client.py": "fa80f26f5ff758a8bb49f0b6aad9a4adbb85ca2bfd4c206e9882f02e37f16948",
+    "scripts/independent_home.py": "96626955fec71b4b280f6975250adcac744cd15ad85e4c1722d3d5f80ac41c6d",
+    "trial/independent/shared.py": "d1c40c1bc795014e45826fcf31c89e738bd364a2e612b34ce2ae89d3206be919",
+    "trial/independent/uos_home.py": "dc42c280f22784030aa5dd426d3650b9644079d2f4721dd90b1dd07c5c70eae9",
+    "trial/independent/storage/kirin-uos-home.service": "aebafe6a980b8d6396b06e4a559ec0508f5dda7904c533b83075ba570e95f554",
+    "trial/independent/uos_home_setup.py": "2043ad5aae372048086265e5bec009bc4e9783018bfb210e30850e4e8bad20df",
+    "tests/test_independent_home.py": "1fb64dd29e256b6427875dbc402a8ac5c14887c9a14aa7505571e801efa62959",
+    "lab/independent_shared.py": "914ec10811b42187e4a235aadbbb570ed5e0655dd5ab4159e2d5a01baf53f534"
+  },
+  "unit_tests": 280,
+  "isolated_lab": {
+    "arm64": true,
+    "fixture_mib": 408,
+    "wrong_home_rejected": true,
+    "wrong_parent_rejected": true,
+    "outside_data_intact": true,
+    "busy_refusal_and_reopen": true,
+    "filesystem_check_passed": true
+  },
+  "field": {
+    "host_key_pinned_for_session": true,
+    "ubuntu_keyboard_fingerprint_check": false,
+    "matched_before_elevation": [
+      "Independent",
+      "three filesystem identities",
+      "eight partition boundaries",
+      "Shared and Ubuntu home directory identities"
+    ],
+    "ordinary_user_round_trips": [
+      {
+        "booted": "UOS",
+        "from": 5,
+        "to": 8,
+        "copied_bytes": 1048576,
+        "modified_bytes": 4096,
+        "offset": 524288,
+        "full_original_and_edited_copy_back_verified": true,
+        "temporary_files_cleaned": 3,
+        "ext4_errors_after": {
+          "5": 0,
+          "8": 0
+        }
+      },
+      {
+        "booted": "Ubuntu 22.04 Independent",
+        "from": 8,
+        "to": 5,
+        "copied_bytes": 1048576,
+        "modified_bytes": 4096,
+        "offset": 524288,
+        "full_original_and_edited_copy_back_verified": true,
+        "temporary_files_cleaned": 3,
+        "ext4_errors_after": {
+          "5": 0,
+          "8": 0
+        }
+      }
+    ],
+    "ubuntu": {
+      "existing_shared_service_preserved": true,
+      "files_read_back": [
+        "kuos",
+        "kirin-uos-home.service",
+        "shared.py"
+      ],
+      "data_views": [
+        "/mnt/Shared",
+        "/mnt/UOS-Home"
+      ],
+      "shared_links_same_directory": true,
+      "gio_reports_read_write_both": true,
+      "read_only_slots": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "swap_active": false,
+      "resume_selected": false,
+      "busy_off_refused": true,
+      "off_user_access_blocked": true,
+      "off_shared_writable": true,
+      "off_autostart_disabled": true,
+      "reopened_and_enabled": true,
+      "startup_dependency_verified": true,
+      "post_install_reboot": "pending natural boot",
+      "failed_units": 0
+    },
+    "uos_mount_settings_changed": false
+  }
+}

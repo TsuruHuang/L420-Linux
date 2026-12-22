@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-17",
+  "base_commit": "816a14c",
+  "preview_sha256": "35587842431ef2b9313d0c179868a8580d969843f7e9ade5ab502a647ff8ea89",
+  "media": {
+    "bytes": 1375035392,
+    "sha256": "2d01d53f1bbdab392e58fd3874a35029b728898e4f6722485785eded7d726621",
+    "source": "jammy-apt.json rechecked_fixture_sha256, before user setup"
+  },
+  "vm": {
+    "panel_pass": true,
+    "frames_sha256": {
+      "1280 800": "2c1bb2e1a48a97e894358754d0e010ca7c7dc0bdfadec693c5403db664057b6a",
+      "2160 1440": "2080f57273d647f68be6ad124a6443a334230942b058f3de18f7c18eab242b76"
+    },
+    "kernel": "6.8.0-155-generic",
+    "nics": 0,
+    "synthetic_partitions": 7,
+    "rejections": [
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "tests": "Whole disk compared before and after all six runs. X11 software rendering, GDM automatic local user, Wi-Fi UI with simulated isolated Unix socket, clean poweroff. No real radio or driver test. SSSD dependency messages present."
+  },
+  "plan": {
+    "menu_bytes": 8509,
+    "addon_bytes": 9968
+  },
+  "uos_readonly": {
+    "geometry": true,
+    "panel": "2160x1440",
+    "overlay": true,
+    "squashfs": true,
+    "menu_entries": 5,
+    "previous_menu_bytes": 7103,
+    "network_archive_verified": true
+  },
+  "source_sha256_lf": {
+    "scripts/jammy_ram_host.py": "ce27e32d1a31255aa287b82f8c119b7e146700b11ac77de7b4b003ea8fdbe2cb",
+    "scripts/jammy_ram_plan.py": "d0a091ddd5efb6e8a746f57431f5916e1a942c21eba5d493c49873cc602ac9d0",
+    "lab/jammy_export.py": "a22a420b42cc5d957ebe9c1e86d40431352edb581442929430a78f455514b0ce",
+    "lab/jammy_export.sh": "b149dcf649be218aea30473b5ce04b9076a6b028c7e49c056fa8cde124518571",
+    "lab/jammy_shape.py": "c90358a23397a56e9f9b586251968c4a37c9a9fb5f85540164d5ace7d6d3a070",
+    "lab/jammy_l420.py": "8ee8f1ef12ab8254b8a657a3ebf6d8ed98c830d3ffa5350868b3bfaaeb3bd9d8",
+    "lab/jammy_l420.sh": "3686422df428ba4f4cbb93a568518c4da1a0285934e7c2c699ea0a5ed9575812",
+    "trial/jammy_ram.py": "5b04307dd74eadb03711e8005d6d4f5aaf77d55901ba3a61b5a658ee300cc47f",
+    "trial/jammy_ram_build.py": "0916c8ff8c36fec0b288cbd8bef2144dd0c8fea95ded99266712317565956489",
+    "trial/l420_build.py": "6ef419316f7020e9b05fa22edd15f40a5c6e9c149dbd8b537ac3c7ff20bb7591",
+    "trial/home_volume.py": "bacf72d835446fd70e6edb3fd30a917f79759c898f4812286b9b6fd32fd9f025",
+    "trial/l420_wifi.py": "f83cc27c764a943f10702b686827a6e463e50437885b04e92c06e47112b16aa0",
+    "trial/panel_kms.conf": "0f17e856c3a17a553546726b0c4bf37862c82f06f9e6a63f96d72d9ecff84d03",
+    "trial/network.py": "81a5bad78b82b2963e80531394455dd43f4aabd0593414eadc89cf42f8e320be",
+    "tests/test_jammy_ram.py": "80ef51990560d18fb89bc8aeb54ec8e08b83c58b72680c2225125ad521a3dc54"
+  },
+  "field_preview": {
+    "source": "user observation on first hardware boot",
+    "gnome_reached": true,
+    "accepted": false,
+    "observations": [
+      "Approximate message: sedv or buffer is NULL. Long start job near Network Configuration. Exact unit unknown.",
+      "Welcome to Ubuntu and standalone Kirin Wi-Fi not responding. Intermittent pointer stalls and slow application starts.",
+      "Repeating memory peaks near full on two photos, separated by about four minutes. No swap.",
+      "Kirin Wi-Fi shows Connected to local network, fields disabled. User could not type. V1 uses carrier alone when opening the window. No verified LAN traffic."
+    ],
+    "photos": {
+      "minutes_since_boot": [9,14],
+      "failed_services": ["networkd-dispatcher.service","systemd-networkd-wait-online.service"],
+      "process_truncated": "systemd-netwo+",
+      "same_process_resident_gib": [9.5,9.7,9.8,10.1],
+      "same_process_mem_percent": [61.4,62.5,63.1,65.3],
+      "peak_displayed_memory_percent": 95.1,
+      "pulseaudio_cpu_percent_examples": [100,114.3,125],
+      "gnome_shell_resident_kib_approx": 340000,
+      "inference": "Strong suspicion of systemd-networkd. Full executable name, restart count, cause and OOM kills not verified."
+    },
+    "wireless_verified": false,
+    "return_verified": true,
+    "return": {
+      "utc": "20261218T061751.643288Z",
+      "system": "UOS",
+      "roota": true,
+      "wlan0_up": true,
+      "ssh": true,
+      "uptime_seconds": 183,
+      "shutdown_method": "unconfirmed",
+      "stock_six_entries_and_archive_match_utc": "20261218T061832.550809Z",
+      "media_sha256_readback": true
+    }
+  },
+  "uos_stage": {
+    "size_sha256_match": true,
+    "private_owner_mode_verified": true,
+    "partial_files": 0,
+    "source": "separate SSH readback",
+    "operations": [
+      {
+        "utc": "20261218T055417.086531Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-ram",
+        "image": {
+          "size": 9968,
+          "sha256": "02d29da8624bb5ac059bae5edd804a1f4cc600a2eaa26b96723bdc4779b18ac0"
+        },
+        "menu": {
+          "size": 8509,
+          "sha256": "fe57c9533e529eedcb0ec0be84b54e38adcf316f4bbcb9bfcc461e99ff82aa9b"
+        }
+      },
+      {
+        "utc": "20261218T055420.827982Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-ram",
+        "image": {
+          "size": 9968,
+          "sha256": "02d29da8624bb5ac059bae5edd804a1f4cc600a2eaa26b96723bdc4779b18ac0"
+        },
+        "menu": {
+          "size": 8509,
+          "sha256": "fe57c9533e529eedcb0ec0be84b54e38adcf316f4bbcb9bfcc461e99ff82aa9b"
+        }
+      }
+    ]
+  }
+}

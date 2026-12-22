@@ -1,0 +1,167 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "probes/oem_compat.py": "1b7f7ac591e2c0eeaf6851795748825b96e9f1e4f9506a3a9d39939d72378369",
+    "lab/oem_compat.py": "c06bea660ca1bc62c8c1757932026d8bc853012437cccd05f7db81bb8588b6ad",
+    "tests/test_oem_compat.py": "5ea7ba1bae0dc7d97059a87fd9d0bd721567fa3de660bed7ac8e044c8cab37f8",
+    "lab/build.py": "73993d910dc7abf319bdbe1615f7bee22981e586fa147494c8a5f82da888a053",
+    "lab/vm.py": "10f922d62420f21ba405c0faaace5e76b6f57a93cae463b8abe3eb836c3a8d46",
+    "scripts/partition_plan.py": "e952209ef0702f76b23e26dc81e279b591ead741acc3e40f23db5b5e734a6a41"
+  },
+  "field": {
+    "mode": "read-only on Ubuntu 22.04 Independent, no UOS processes invoked",
+    "factory": {
+      "system": {
+        "offset": 24600,
+        "v2": true,
+        "le": true,
+        "extfs": true,
+        "bytes": 26843545600,
+        "blocks": 6553600,
+        "used": 2163167,
+        "sb_used": 2163167,
+        "block": 4096,
+        "options": [
+          18,
+          2,
+          64,
+          32,
+          4,
+          256,
+          1,
+          1
+        ],
+        "head_crc": true,
+        "raw_count": 2163167,
+        "raw_map_crc": true,
+        "width": 0,
+        "padding": 0,
+        "last_byte_exclusive": 25786646528,
+        "beyond_12g": 627209,
+        "map_verified": true,
+        "md5_match": true,
+        "file_bytes": 8861245089,
+        "slot": 3
+      },
+      "boot": {
+        "offset": 24600,
+        "v2": true,
+        "le": true,
+        "extfs": true,
+        "bytes": 1610612736,
+        "blocks": 393216,
+        "used": 36429,
+        "sb_used": 36429,
+        "block": 4096,
+        "options": [
+          18,
+          2,
+          64,
+          32,
+          4,
+          256,
+          1,
+          1
+        ],
+        "head_crc": true,
+        "raw_count": 36429,
+        "raw_map_crc": true,
+        "width": 0,
+        "padding": 0,
+        "last_byte_exclusive": 1208750080,
+        "beyond_12g": 0,
+        "map_verified": true,
+        "md5_match": true,
+        "file_bytes": 149289724,
+        "slot": 2
+      },
+      "recovery_runtime_on_slot": 3,
+      "recovery_runtime_bytes": 316665856,
+      "observed_programs": [
+        "deepin-recovery-gui",
+        "deepin-clone",
+        "partclone.restore",
+        "resize2fs"
+      ],
+      "auto_shrink_before_restore": "unverified"
+    },
+    "ab": {
+      "current": 3,
+      "backup": 4,
+      "rsync_and_restore_symbols": true,
+      "roota_dry_run_bytes": 6924376988
+    },
+    "sleep": {
+      "resume_slot": 7,
+      "oem_entries_matching": 2,
+      "resume_id_matches_packed_early_boot": true,
+      "independent_image_size_setting_bytes": 6533656576,
+      "uos_peak_saved_bytes": null
+    },
+    "independent_used_bytes": 5043712000,
+    "postcheck": {
+      "protected_unmounted_read_only": true,
+      "shared_active": true,
+      "data_and_ubuntu_ext4_errors": [
+        0,
+        0
+      ],
+      "swap_active": false,
+      "resume_enabled": false
+    }
+  },
+  "lab": {
+    "target_mib_by_slot": [
+      300,
+      1536,
+      12288,
+      12288,
+      391034,
+      12288,
+      8192,
+      49152
+    ],
+    "synthetic_disk_logical_bytes": 510740398080,
+    "guest_ram_mib": 1024,
+    "network": false,
+    "fixtures_retained": false,
+    "copy": {
+      "kernel": "6.8.0-155-generic",
+      "rsync": "3.2.7-1ubuntu1",
+      "source_logical_bytes": 6924376988,
+      "recovery_placeholder_bytes": 9019023415,
+      "update_placeholder_mib": 3072,
+      "block_bytes": 4096,
+      "ordinary_available_blocks": {
+        "recovery": 706430,
+        "post_copy": 1217816,
+        "after_update": 431383
+      },
+      "old_marker_and_sample_verified": true,
+      "new_marker_verified": true,
+      "filesystem_checks_passed": [
+        3,
+        4,
+        6
+      ]
+    },
+    "hibernate": {
+      "kernel": "7.0.0-1021-aws",
+      "guest_swap_kib": 8388604,
+      "synthetic_random_mib": 48,
+      "test_resume_returned": true,
+      "shutdown_image_signature": true,
+      "resumed_in_new_vm_process": true,
+      "ram_digest_matched": true,
+      "swap_header_restored": true
+    },
+    "out_of_scope": [
+      "UOS factory restore or resizing before restore",
+      "vendor update, boot switch and rollback",
+      "Kirin firmware, suspend drivers, 16 GiB pressure and real resume",
+      "boot following real GPT changes"
+    ]
+  },
+  "unit_tests": 269
+}

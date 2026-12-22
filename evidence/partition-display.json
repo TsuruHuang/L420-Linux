@@ -1,0 +1,66 @@
+{
+  "date_pt": "2026-12-18",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "trial/stage_root.py": "79044ad32815631d452d11daf813fbec431b325c454c13af084b171f5dc6ecce",
+    "lab/partition_apps.py": "2de4d3c3858070a50a4f5803e4771e2d9066bf4bcd367e3ca3cfe15f0b5a2b4c",
+    "tests/test_partition_install.py": "d5b44cc614819442b59399c27a773be13b9789f8e2031dd4cb025b95216490b0"
+  },
+  "unit_tests": 195,
+  "lab": {
+    "arm64_jammy_ram": true,
+    "compiled_default_seconds_before": 300,
+    "compiled_default_seconds_after": 0,
+    "stock_unchanged": true,
+    "app_test_pass": true,
+    "temporary_boot_bytes": 25558884
+  },
+  "field": {
+    "system": "22.04 Independent, X11, AC",
+    "before": {
+      "brightness_to_panel_off_seconds": [
+        150.22,
+        150.19,
+        150.18
+      ],
+      "explicit_idle_delay": null,
+      "old_schema_mapping_in_session": true,
+      "new_schema_mapping_in_settings": true
+    },
+    "after": {
+      "idle_delay": 0,
+      "idle_dim": false,
+      "lock_enabled": true,
+      "continuous_idle_ms": [
+        94720,
+        151393,
+        207889,
+        264356,
+        315528,
+        320584
+      ],
+      "brightness_percent": 49,
+      "panel_on": true,
+      "idle_inhibited_at_end": false,
+      "new_panel_off_events": 0
+    }
+  },
+  "settings_panel_check": {
+    "system": "22.04 Independent, X11, AC",
+    "writable": ["idle-delay", "idle-dim"],
+    "screen_blank_selection_seconds": [0, 60, 0],
+    "gnome_idle_watch_ms": 60000,
+    "watch_removal_observed": true,
+    "dim_screen_selection": [false, true, false],
+    "backlight_raw_at_idle_12_24_32_36_seconds": [59412, 59412, 36840, 36840],
+    "backlight_raw_after_input": 59412,
+    "restored_brightness_percent": 49,
+    "screen_blank_deadline_reached_during_check": false,
+    "lock_enabled": true,
+    "session_locked_at_end": false
+  },
+  "pending": [
+    "fresh login",
+    "battery behavior"
+  ]
+}

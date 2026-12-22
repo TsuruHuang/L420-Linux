@@ -1,0 +1,37 @@
+{
+  "tests": 343,
+  "version": "portable-v2",
+  "physical_writes": false,
+  "reserve_gib": 8,
+  "tests_passed": [
+    "budget and three-volume size-only pipeline with simulated subprocesses",
+    "insufficient disk space before and during backup",
+    "Windows build from pinned offline wheels, isolated EXE with and without supplement",
+    "six pages, destination selection and five transitions with mocked transport"
+  ],
+  "historical_compressed_gib": 8.31,
+  "historical_budget_gib_rounded_up": 17,
+  "unverified": [
+    "real offline measurement pass",
+    "full physical installation and recovery",
+    "external SSD boot on this device"
+  ],
+  "source_sha256_lf": {
+    "scripts/factory_install.py": "991d1a43f805c5152e388828dc28fc628e6a4440a46d9c155c8a7d9bb0841f0e",
+    "scripts/factory_client.py": "e9d81d854cab82b57301629b353bf14f69a0d9901c89c1ca02a0dd3aca83a0e6",
+    "scripts/factory_wizard.py": "84c4ee663d96d2ceac4c8249f8f247f963444bfe2f3102299f245b05861d3112",
+    "scripts/partition_backup.py": "70486cc93ac1941d307629afc1ecf7a657e23907881f1a5dcc3342d54233021c",
+    "tests/test_partition_backup.py": "ae59f7e681ea5725d6d74e566da010d5598d08d3a0eb638e708dd2e64301c6a7",
+    "docs/portable-start.txt": "8d9da37dd36c2feb16390b1901481b0ce259768028deda01d2d6dd6c8046aa2a"
+  },
+  "release": {
+    "L420-Ubuntu-22.04.zip": {
+      "bytes": 1516612218,
+      "sha256": "9a6f4b839f08dc0bf7fb38ca5df4a4999eefce19ec775622469f9cfe219acab3"
+    },
+    "L420-Setup.exe": {
+      "bytes": 18932089,
+      "sha256": "9501ea0663b1c76c5e035309aa9e6cda8b27eb9ee7473298f414b502fadde6b0"
+    }
+  }
+}

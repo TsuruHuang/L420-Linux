@@ -1,0 +1,107 @@
+{
+  "signature": "47163a6df3b804a704798b967efd4a1e99d0c2a5bb83d860717f4319f7a079f0",
+  "menu": {
+    "size": 9914,
+    "sha256": "60cdc06d5f65a1d3d496a1a168f8f8e5c45562c0296676f551a9cf1c74488896"
+  },
+  "image": {
+    "size": 12103,
+    "sha256": "50d999f552130666604ccaf42a6080eb8c667ab88669c219ad5ec121f002d3fe"
+  },
+  "base_commit": "816a14c",
+  "previous": "jammy-ram.json",
+  "vm": {
+    "passed": [
+      "normal",
+      "geometry",
+      "swap",
+      "anchor",
+      "digest"
+    ],
+    "unchanged": true,
+    "scope": "QEMU ARM64 isolated 7-partition fixture. No NIC. Simulated radio. No real driver, PulseAudio or L420 response measurement.",
+    "frame_ppm_sha256": "951a4dd07629487869dc661a74f2661441065b10febf423a200a957a1c4fca8b",
+    "checks": [
+      "2160x1440 Ubuntu GNOME X11",
+      "networkd family masked and inactive",
+      "NetworkManager active",
+      "GL software llvmpipe 3 threads",
+      "animation off",
+      "mock radio request and UI",
+      "ordinary user GNOME Terminal kc",
+      "temporary samples read-only to user",
+      "RAM shutdown"
+    ],
+    "sample": {
+      "oom_kill": 0,
+      "min_available_mib_at_check": 4161,
+      "summary_bytes": 576
+    },
+    "form_recheck": "Repeat normal, unchanged disk. GTK name and masked password fields accepted insert-at-cursor events with simulated carrier=1. Saving disabled. No actual radio."
+  },
+  "source_sha256_lf": {
+    "trial/jammy_check_build.py": "e04bc76cda9e6c6d2d9d8bf372133800d2615da36caddbfdd94b3beafe0be567",
+    "trial/jammy_stats.py": "e024e7392667374959c29824f00e8380af8c8faf02f4de5f7337656609a2a0ee",
+    "lab/jammy_l420.py": "57d1da025a41955869d5989e23d23686927407b9753607259ba049ccd4b84efc",
+    "lab/jammy_response.py": "b6494cd44d02d405ec6c954cfff628eccb4292f8d17344aa1628bf2d51cfa2b3",
+    "scripts/jammy_response_host.py": "16ac1112683694df8093cd3336c1bf5009ef60e04c8e9449b7d4295455342cbc",
+    "tests/test_jammy_response.py": "bd04f463fecc2abdafa85849bce4b0d0345a223a5d17ad600a7ccc331b5039cd",
+    "scripts/trial_host.py": "24ad4b142885a405bd86060c2c9228f214bba8e42c6c2d5c07215381c00911e9"
+  },
+  "hardware": {
+    "operations": [
+      {
+        "utc": "20261218T062336.974279Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-response",
+        "image": {
+          "size": 12103,
+          "sha256": "50d999f552130666604ccaf42a6080eb8c667ab88669c219ad5ec121f002d3fe"
+        },
+        "menu": {
+          "size": 9914,
+          "sha256": "60cdc06d5f65a1d3d496a1a168f8f8e5c45562c0296676f551a9cf1c74488896"
+        }
+      },
+      {
+        "utc": "20261218T062340.736581Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-response",
+        "image": {
+          "size": 12103,
+          "sha256": "50d999f552130666604ccaf42a6080eb8c667ab88669c219ad5ec121f002d3fe"
+        },
+        "menu": {
+          "size": 9914,
+          "sha256": "60cdc06d5f65a1d3d496a1a168f8f8e5c45562c0296676f551a9cf1c74488896"
+        }
+      }
+    ],
+    "verified_before_and_after": true,
+    "media_readback_sha256_match": true,
+    "reboot_request_accepted_once": true,
+    "screen": {
+      "source": "User report and photo of GNOME System Monitor and kc",
+      "sample_uptime_seconds": [309, 311, 313],
+      "memory_used_percent": 20.3,
+      "available_mib": [12635, 12636, 12635],
+      "sampled_min_available_mib": 12618,
+      "oom_kill": 0,
+      "d_state_counts": [7, 7, 7],
+      "waiters": "Displayed labels other/unknown. Identities and causes unconfirmed.",
+      "pulseaudio_ps_cpu_percent": 99.9,
+      "wifi": "Input works. Connection unsuccessful. Wi-Fi service unavailable.",
+      "desktop": "Slow application launch and in-app navigation persist."
+    },
+    "followup": {
+      "audio": "User reported markedly better response after being asked to stop the user PulseAudio socket and service. No post-stop CPU measurement or module attribution.",
+      "wifi": "User estimates tens of seconds to the error. Subsequent photo shows listening helper socket and expected user and group. No authentication or address evidence.",
+      "waiters": "Photo after audio comparison shows seven D tasks in bbox, iova, long_powerkey, clear_dfx and modem categories. Wait channels hidden. No desktop application in this snapshot.",
+      "exit": "User selected Power Off, only saw Ubuntu text or logo with ineffective keystrokes, no KIRIN RAM ONLY, and reported a forced restart to UOS. Clean shutdown not confirmed.",
+      "uos_verified": ["Roota", "wlan0 up", "factory files", "seven entries and attachments", "Jammy media digest"],
+      "uos_sample": {"d_count":7,"pulseaudio_cpu_percent":0.2,"sound_cards":2,"alsa_modules":2,"suspended_sink_hz":48000}
+    }
+  }
+}

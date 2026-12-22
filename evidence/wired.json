@@ -1,1 +1,81 @@
-{"image_sha256": "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1", "size": 122359323}
+{
+  "cloud_archive": "ubuntu-24.04-minimal-cloudimg-arm64-root.tar.xz",
+  "signer": "D2EB44626FDDC30B513D5BB71A5D6C4C7DB87C81",
+  "archive_sha256": "5a13bd709bf2e17de4fc81da0c43f639b0fa9827a40aa8708f4f8e16c07c1c4e",
+  "image_sha256": "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1",
+  "size": 122359323,
+  "simulations": [
+    {
+      "kernel": "6.8.0-155-generic",
+      "serial_console": true,
+      "python_as_uid": 1000,
+      "isolated_dhcp_and_route": true,
+      "returncode": 0,
+      "log_sha256": "10ac066f9a10caa4dbf43e8a3b988ca6da4ea19cd6edf4a1a65a8f84e6019950"
+    },
+    {
+      "kernel": "7.0.0-1021-aws",
+      "serial_console": true,
+      "python_as_uid": 1000,
+      "isolated_dhcp_and_route": true,
+      "returncode": 0,
+      "log_sha256": "1282b485a8c4616a0d2efaa6b391ff1a7c989858ec5e8c55d39477fedc2192b7"
+    }
+  ],
+  "timeout_check": {
+    "kernel": "6.8.0-155-generic",
+    "no_input_reboot": true,
+    "no_adapter_local_fallback": true,
+    "log_sha256": "919e48fbaff49268ee7bb208fa77f1f52e729deb4a85525ecc2f30c6b06c633a"
+  },
+  "target": {
+    "model": "L420D",
+    "kernel": "5.4.96-arm64-desktop",
+    "stock_baseline": "evidence/boot.json",
+    "stock_files_verified": 7,
+    "custom_menu": {
+      "size": 2736,
+      "sha256": "7c6017d35b4185ed82e8f0a4b31190a25eadcf21061d7e192ec3c20efcaf21ef"
+    },
+    "operations": [
+      {
+        "mode": "install",
+        "utc": "20261216T062454.405927Z"
+      },
+      {
+        "mode": "verify",
+        "utc": "20261216T062526.971808Z"
+      }
+    ],
+    "normal_reboot_requested_utc": "20261216T062528.912284Z",
+    "offline_entry_preserved": true,
+    "user_reported_ethernet_trial": {
+      "command": "curl -I https://ubuntu.com",
+      "http_response_observed": true,
+      "exact_http_status": null,
+      "evidence": "operator reported an HTTP status at the local Ubuntu Ethernet terminal, no raw HTTP response collected",
+      "bandwidth_tested": false,
+      "archive_access_tested": false,
+      "ssh_enabled": false
+    }
+  },
+  "uos_usb_ethernet": {
+    "controller": "0bda:8153",
+    "driver": "r8152",
+    "kernel_config": "CONFIG_USB_RTL8152=y",
+    "ethernet_mbps": 1000,
+    "negotiated_usb_mbps": 480,
+    "duplex": "full",
+    "carrier": true,
+    "ipv4": true,
+    "default_route": true,
+    "router_ping_bound_to_adapter": true,
+    "remote_control_in_ubuntu": false,
+    "power": "battery discharging, 100% before boot",
+    "observations": [
+      "20261216T061526.112863Z-wired",
+      "20261216T061610.646488Z-link",
+      "20261216T062314.212359Z-wired"
+    ]
+  }
+}

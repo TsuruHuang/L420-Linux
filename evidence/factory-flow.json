@@ -1,0 +1,80 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "tests": 330,
+  "target": "22.04 Independent",
+  "real_machine_writes": false,
+  "driver_supplement": {
+    "source": "UOS on existing eight-partition development machine, read only",
+    "matched": 30,
+    "archive_bytes": 10295212,
+    "archive_sha256": "3a13fa9b7d13cf9191cc6770fdfd30a66b0e8252e66c2a0d1e659db4a9527447",
+    "real_checks": [
+      "drivers --save-pack exported 30 allowlisted original files to Windows and verified the ZIP by reading it back",
+      "drivers without export independently matched 30 of 30 after correcting four trailing LF differences",
+      "No live staging, reboot, partition operation or public upload"
+    ],
+    "host_checks": [
+      "Same exported bytes encoded as UOS response versus automatic ZIP selection, sealed reference boot files and identical synthetic disk and pairing inputs",
+      "Seven package digests matched the prior release, three boot archives and custom.cfg byte-identical across both builds",
+      "Distinct source bindings, encrypted Windows readback, ARM64 wireless dependency loader in a diskless guest"
+    ]
+  },
+  "host": [
+    "Generated menu from sealed stock sample with normalized filesystem identifiers",
+    "Reassembled from cached verified vendor bytes, synthetic GPT and new fixture identities",
+    "All seven package digests matched evidence/kirin-packages.json",
+    "Windows encrypted round trip for stock files, GPT and enrollment with stable worker and staging digests",
+    "UOS receiver syntax checked for Python 3.7, temporary fixture tested with truncated, extra and corrupt transfers"
+  ],
+  "vm": {
+    "arch": "aarch64",
+    "network": false,
+    "synthetic_disk_bytes": 510740398080,
+    "logical_sector_bytes": 4096,
+    "data_mib": [
+      398203,
+      349051
+    ],
+    "independent_mib": 49152,
+    "passed": [
+      "Fresh ext4 fixture, shrink, GPT append and protected partition entry comparison",
+      "Desktop extraction, seven packages, kssh syntax and readiness marker",
+      "File system checks and original sample retained after source disk removal",
+      "Independent early root guards, randomized guest-only password and unchanged account on next boot",
+      "Separate no-disk loader check of vendor Wi-Fi dependencies in the rebuilt RAM image"
+    ],
+    "substitutions": [
+      "Synthetic media and Data fixture",
+      "Mock write scopes in VM instead of hardware-specific guards",
+      "Wireless omitted on storage boots",
+      "Local keyboard replaced with guest-generated random input",
+      "Stopped before graphical login",
+      "Guest-only clock initialized before fixture creation"
+    ]
+  },
+  "pending": [
+    "Full staging transfer on a stock seven-partition UOS installation",
+    "Uncached Windows build",
+    "Physical RAM desktop and backup",
+    "Full-size recovery after interruption",
+    "Physical install, local keyboard, GDM, peripherals, reboot and shutdown"
+  ],
+  "sha256_lf": {
+    "scripts/factory_install.py": "680752a55cee23d56d883f1176231161e9c6451df3304562c7695932d02618db",
+    "scripts/factory_prepare.py": "f659032ca0674d5a7101222b3e43417e5e1641d355ee7788b186c6fa2cb4cb14",
+    "scripts/factory_kit.py": "75a9b52b12ff5742eabea0003ae0d4469ec7bdb15d33f8297f78880a879485d9",
+    "scripts/partition_backup.py": "04d55a4879ed9d40f1323234f716be40b13600cbea77e0f99fb0efb55237384b",
+    "trial/factory_boot.py": "588f06f6365c766130d54cd7fbd59a273fe2e40278c57711f3b7c6ce85506bfe",
+    "trial/factory_storage.py": "b22992feade9097be4f416c0a23ba15ccd10f94227ea57371ec91a38c04d6f9e",
+    "trial/factory_session.py": "e61837d4d1209f039434f0a26a995d9ea35111731caee8f2de85cfda154bff70",
+    "trial/factory_uos.py": "f738ebdcbcaf45a38acb99afc4fb161d031a603a616e046f9e3d910590469a20",
+    "trial/independent/factory_profile.py": "4775459de80775846e76a1f07273636c8c2b87de611b5a1f04a25b32e33a645d",
+    "trial/jammy_ram_build.py": "0ac32cc1f46ad6d108df991954aa321a2273c96e6671449ddae9e3d86b61bce6",
+    "lab/factory_flow.py": "81a64e69161dbbee21874e91297b4b3aacdada5da827638aa4af58c166268daa",
+    "lab/oem_compat.py": "ac85a713b5c17b407e050f806e17d1e2509a4060ca2a655991e05dee9aaa141f",
+    "lab/kirin_profile.py": "1131d6c270211e407634cd784ecaa45de0cb0bfcd25a5b81edc9c69dad2dca5a",
+    "lab/kirin_packages.py": "95791f5adea1bdca44bf8ea2418e17731e169b7ad0876fa0116e7d7ec48b19b4",
+    "tests/test_factory_flow.py": "5349e4ff38fddf6abd0e1c4d32dc8cce556ee43a1c97b57ed755cb39ea445c79"
+  }
+}

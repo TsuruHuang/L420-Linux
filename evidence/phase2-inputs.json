@@ -1,0 +1,113 @@
+{
+  "qemu": "QEMU emulator version 11.1.94 (v11.2.0-rc4-12141-g2c859dc401)",
+  "qemu_installer_sha512": "ab1bfb3038718415ca20fe1243ed5af6cd5aabd9a20884af003a2398361ce57a238e05377b80a1b0e077886bb26d8dbd162f40b9bd582b0c3b0f2b8cbca73bee",
+  "7zip_sha256": "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+  "base": {
+    "ubuntu-base-24.04.5-base-arm64.tar.gz": "a91d5a93010193712d346d761372b7c9db6dfcf093893161c64ca107f05914f2"
+  },
+  "packages": {
+    "systemd": {
+      "Version": "255.4-1ubuntu8.19",
+      "SHA256": "b4ef745720b1612e20d9f9a80548605bca248383f33dc5a86a8a9326f4e33fdd",
+      "Filename": "pool/main/s/systemd/systemd_255.4-1ubuntu8.19_arm64.deb"
+    },
+    "systemd-sysv": {
+      "Version": "255.4-1ubuntu8.19",
+      "SHA256": "7b0d3aa177273c482aa1f3fa7b04c46cd37e825265feb0b62df8eb130b9947b5",
+      "Filename": "pool/main/s/systemd/systemd-sysv_255.4-1ubuntu8.19_arm64.deb"
+    },
+    "libsystemd-shared": {
+      "Version": "255.4-1ubuntu8.19",
+      "SHA256": "92cd24909f28d7351b43a6dc82cdb79f4aafa100f9f18a70dc6ec1a1cf242b3f",
+      "Filename": "pool/main/s/systemd/libsystemd-shared_255.4-1ubuntu8.19_arm64.deb"
+    },
+    "libsystemd0": {
+      "Version": "255.4-1ubuntu8.19",
+      "SHA256": "e31335e465b7663df4f50c1b639bfff01a704ab2a030a25169be9ba2f05f4780",
+      "Filename": "pool/main/s/systemd/libsystemd0_255.4-1ubuntu8.19_arm64.deb"
+    },
+    "libudev1": {
+      "Version": "255.4-1ubuntu8.19",
+      "SHA256": "538a9a233ac8b6355d9c4fa103e4dc5d00da08a96c61a5705f16e8ca4ac02410",
+      "Filename": "pool/main/s/systemd/libudev1_255.4-1ubuntu8.19_arm64.deb"
+    },
+    "libapparmor1": {
+      "Version": "4.0.1really4.0.1-0ubuntu0.24.04.9",
+      "SHA256": "4af41833a547112a434bf5f9f83ca9607f8b1cd981197e5b2b14e5bf4c58b820",
+      "Filename": "pool/main/a/apparmor/libapparmor1_4.0.1really4.0.1-0ubuntu0.24.04.9_arm64.deb"
+    },
+    "libkmod2": {
+      "Version": "31+20240202-2ubuntu7.1",
+      "SHA256": "c5f3b8b34bec374d2eeaac8386e9c90626b9b884f3d4a828c4349610d060d4a1",
+      "Filename": "pool/main/k/kmod/libkmod2_31+20240202-2ubuntu7.1_arm64.deb"
+    },
+    "libcryptsetup12": {
+      "Version": "2:2.7.0-1ubuntu4.2",
+      "SHA256": "b54d9a76910dbe14699ec2b351e676437b9632fb801e11eea52ee8089b90fac2",
+      "Filename": "pool/main/c/cryptsetup/libcryptsetup12_2.7.0-1ubuntu4.2_arm64.deb"
+    },
+    "libfdisk1": {
+      "Version": "2.39.3-9ubuntu6.7",
+      "SHA256": "1a1c6a1e9d63b7c6190e6627ec21b7f23091c68367a958033d001eaf109f32bd",
+      "Filename": "pool/main/u/util-linux/libfdisk1_2.39.3-9ubuntu6.7_arm64.deb"
+    },
+    "libjson-c5": {
+      "Version": "0.17-1build1",
+      "SHA256": "959fbcbc05817cdf9191b73d8d78ac0b8919559c4c3b4e9d0bbf157b39716652",
+      "Filename": "pool/main/j/json-c/libjson-c5_0.17-1build1_arm64.deb"
+    },
+    "libargon2-1": {
+      "Version": "0~20190702+dfsg-4build1",
+      "SHA256": "3914bb94008149aae3874d14185f9a2e0e3a87cdb284702a85818fd6c33b8685",
+      "Filename": "pool/main/a/argon2/libargon2-1_0~20190702+dfsg-4build1_arm64.deb"
+    },
+    "libdevmapper1.02.1": {
+      "Version": "2:1.02.185-3ubuntu3.2",
+      "SHA256": "fb2c1c7f78fac39eb3191cfd30093d57a8ce2ae6b0942972f117706877f17d92",
+      "Filename": "pool/main/l/lvm2/libdevmapper1.02.1_1.02.185-3ubuntu3.2_arm64.deb"
+    },
+    "busybox-static": {
+      "Version": "1:1.36.1-6ubuntu3.1",
+      "SHA256": "d96535e0402c011e0ee43449799df2f4504d44b842e4f2b3a6cbc845508eaafc",
+      "Filename": "pool/main/b/busybox/busybox-static_1.36.1-6ubuntu3.1_arm64.deb"
+    },
+    "linux-image-6.8.0-155-generic": {
+      "Version": "6.8.0-155.155",
+      "SHA256": "0f9404069dc2cf485093e1a976b1efe627a67569f6dafaed72cc81dad6d6c8ee",
+      "Filename": "pool/main/l/linux-signed/linux-image-6.8.0-155-generic_6.8.0-155.155_arm64.deb"
+    },
+    "linux-modules-6.8.0-155-generic": {
+      "Version": "6.8.0-155.155",
+      "SHA256": "55ef059894d12e08c128676ec099011913e1dc15a68cf70e7a06bb0c242e51cd",
+      "Filename": "pool/main/l/linux/linux-modules-6.8.0-155-generic_6.8.0-155.155_arm64.deb"
+    },
+    "linux-image-7.0.0-1021-aws": {
+      "Version": "7.0.0-1021.22~24.04.1",
+      "SHA256": "dce33c18e82c664b60eac3e49706d795e6766b7062745fe24d1488bf3bd40f42",
+      "Filename": "pool/main/l/linux-signed-aws-7.0/linux-image-7.0.0-1021-aws_7.0.0-1021.22~24.04.1_arm64.deb"
+    },
+    "linux-modules-7.0.0-1021-aws": {
+      "Version": "7.0.0-1021.22~24.04.1",
+      "SHA256": "de1dfc9670e62739ec24b0d71b48c71a4d6b477aaa6f00bc8be0dea630d9d064",
+      "Filename": "pool/main/l/linux-aws-7.0/linux-modules-7.0.0-1021-aws_7.0.0-1021.22~24.04.1_arm64.deb"
+    }
+  },
+  "kernels": {
+    "generic": {
+      "HIBERNATION": "not set",
+      "SWAP": "y",
+      "BLK_DEV_LOOP": "y",
+      "EXT4_FS": "y",
+      "VIRTIO_BLK": "y",
+      "OVERLAY_FS": "m"
+    },
+    "aws": {
+      "HIBERNATION": "y",
+      "SWAP": "y",
+      "BLK_DEV_LOOP": "y",
+      "EXT4_FS": "y",
+      "VIRTIO_BLK": "y",
+      "OVERLAY_FS": "m"
+    }
+  }
+}

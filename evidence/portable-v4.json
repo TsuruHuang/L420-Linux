@@ -1,0 +1,84 @@
+{
+  "date_utc": "2026-12-21",
+  "base_commit": "816a14c",
+  "local_only": true,
+  "kit": {
+    "folder": "portable-v4",
+    "zip_sha256": "5a12d95d77254921d7e5388d1b2cf3fe1950c1911cb5435c494db3dd2c2151a9",
+    "zip_bytes": 1516618291,
+    "extracted_exe_selfcheck": true,
+    "zip_members_crc_checked": 9,
+    "supplement_checked_in_source": true,
+    "wifi": "1.1-1",
+    "wifi_sha256": "854a02cf9060fbf156221579ba6f0ccb1cc3eb72f35d39d2077a72dbf75ae239"
+  },
+  "unit_tests": 360,
+  "plan_only_disk_sizes_mib": [
+    244140,
+    487080,
+    976562
+  ],
+  "arm64_install": {
+    "synthetic_disk_mib": 244140,
+    "root_gib": 48,
+    "internet_config": "dhcp",
+    "verified": [
+      "Data shrink and retained sentinel",
+      "GPT and protected partition boundaries",
+      "seven modules and offline profile verification",
+      "no-source readback and read-only filesystem checks",
+      "first password and second boot account persistence"
+    ],
+    "limitations": "Virtual devices and simulated power guards. No physical pairing, actual desktop login or hardware recovery."
+  },
+  "isolated_network": {
+    "repeated_passes": 3,
+    "real": [
+      "DHCP exchange on two emulated interfaces without uplink",
+      "gateway and separate DNS lease parameters",
+      "IPv4 route install, idempotence and disconnect"
+    ],
+    "simulated": [
+      "resolvectl service responses",
+      "device boot checks substituted in disposable chroot"
+    ],
+    "not_exercised": [
+      "real WLAN, external DNS and HTTPS",
+      "systemd triggers and time sync on new release"
+    ]
+  },
+  "backup": {
+    "local_inputs_checked": true,
+    "synthetic_four_volume_stream_verified": true,
+    "simulated_restore": "slot 8 only",
+    "real_capture": false,
+    "real_restore": false
+  },
+  "physical_operations": false,
+  "sha256_lf": {
+    "probes/factory_readiness.py": "5202eafeafd4792c085a03009be83531dbb3edb8a33d9c299ce1406cdaa34cb9",
+    "scripts/factory_wizard.py": "fcbf922684abd9c170410685f7a8acecccd8bd6357ac15ffb3daf70d1ab87e06",
+    "scripts/factory_client.py": "cc4dd6361e9bdef7089c271e1f724bb85a33c11fe0a2aabaf84c24011457be44",
+    "scripts/factory_install.py": "e186a77ce0cc494c96906da764b9eb1aaaa490ad0041ba809d5bca3e3ec161fc",
+    "scripts/factory_kit.py": "acfe26e0320a99553fba8ee04967e366e0b31a0f4553ea980e2aab15b5d457d6",
+    "scripts/factory_prepare.py": "7cf860a8717a5b37630eebe74e3ecbf532298afadd2a31bb743978dd07cc5b8b",
+    "scripts/partition_backup.py": "fdc11e56615b252ddd37e85f2810f60a639d1495cf753c43a2e36888406979b8",
+    "scripts/kirin_packages.py": "7ab314ef9b1c91bd034aed24ef5525479a27d9d33b37a76aac8c61d7ec1535eb",
+    "trial/factory_boot.py": "7d9715cf27d029031b8af99587e78b2eb1e09cbab31f5bf1caa84ec5bf178671",
+    "trial/factory_session.py": "2c81d15d2c1310d8f5df23b62477bf0cfbf1d5d2215af7eeb17e4424759e99b5",
+    "trial/factory_uos.py": "2cdc7eaed5457c40913e74665729b91be470ab2abd6619004a3d9bcaf4cd6fef",
+    "trial/independent/factory_profile.py": "e29c48150a86df28db174811783e928b5893a851331156bfdc1344ceb87ceb22",
+    "trial/jammy_lease.py": "2fa9dbfa986b6a1a04b06a1b28fa816f90d273d907be402dbc1625758a3949c4",
+    "trial/independent/online.py": "2fb23fd626ac554e4b5c5e733f372a49bd19a2f286c36d2524c7f103d5163b60",
+    "lab/factory_flow.py": "cfd8a2230acc2d0259b075457f416c42aecb09898f483d7675c9fdf9f3057ed0",
+    "lab/factory_network.py": "eaa09646fe47d9e2f56096653e797e6a2ef926f62c4f20afc77080485526ccaf",
+    "lab/oem_compat.py": "5940b8f4b345e4ae620f84af043136bdf3cc8f448a5b08ca1dd3086ee96c1258",
+    "scripts/independent_backup.py": "94356b9ce3cfd6fb2bc3a271d186fe01ee169bcb3f6519239ec3168df405ef42",
+    "scripts/gnome_client.py": "463570be27ede02599b6f03649b4ae875a037fe8e79dba7d98766cc50ba3b7b5",
+    "tests/test_independent_backup.py": "4c2849ba4f2987fd41d6227cc15dbf93de1a2b6647b5f541be1ce583f5c9aec1",
+    "tests/test_factory_readiness.py": "1a5c7bb05297b425c10409ad199eab82700c5a0bffa58f428bcf3b3ce1757dba",
+    "tests/test_factory_portable.py": "5c914d5384098c2b12de684fcb3a806d4138efc20276e0191f3a28eb368af291",
+    "tests/test_factory_flow.py": "22915a6e15c3a38529f5fec214b86a22beb76b50750d810ec8ee530ba2ea758a",
+    "tests/test_independent_online.py": "1a051c06b1937e4720e0d3b4f70293889a21a45be11dbc6bed1e2693d012a2d4"
+  }
+}

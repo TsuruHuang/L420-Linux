@@ -1,0 +1,250 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "working_tree_sha256": {
+    "scripts/gnome_client.py": "f89b3f72e41c9c5b8b9cb7f8e73cacc11842467bad47aa2051535c4e25db9556",
+    "scripts/independent_backup.py": "f46d0ee4663ef9495992bb53081af4f942462fdb0e2203dbfa13555d86602db3",
+    "scripts/partition_backup.py": "bd7a03c4beaff34aa9cb2d4f03f55bcd1626e6b2e05abf1bc1a3e92160c4281b",
+    "scripts/migration_backup.py": "8e581fd23710d62b3ce149aa55c46b2991278d42cac1813f7bcbfd4b7d43fad1",
+    "scripts/migration_plan.py": "032e31a950f1f39db2fe478f261f0655f389cdb5548030349aa0ff86ad493083",
+    "scripts/migration_control.py": "2d9ce7c5e1707f6432e2723cc07a89b55143b149375f560d97a68b90dedebc94",
+    "scripts/migration_status.py": "401dd4bb784c841d13869fd1bbc80d43f979296622013cad9add79ae3c2ec40a",
+    "probes/independent_backup.py": "d82d7107d736b01a28a6e3673c5b94776ac6d088c61a5429ff7f668302db66c0",
+    "probes/migration_preflight.py": "05f115d5709d004d8ec69dda97f1741abd9ab20aa2278aae8143ea7201dd4b0d",
+    "trial/migration_apply.py": "1a4a82782720f0c96ab530e4889002971117c9ac5dcff84306be0bc04d087b59",
+    "trial/migration_copy.py": "eb40d601beb2503ac8527b4256c4caa788c95b052e98b23ecd8712665580168b",
+    "lab/migration.py": "82220427a47ee9c70c804fbf105beeacfca7f705c3b8a3f20b7aeb5d6571335d",
+    "lab/migration_worker.py": "bcbe527d68aae7b613bb1692047a34c0bf81e67d9b9ce2745106f4fc8199b792",
+    "lab/independent_backup.py": "18eee615cd5de35b27d9b2a4469b391013005ab6bbc02c26e52694625159f0a6",
+    "tests/test_migration.py": "dec537f9a9b8c370bdd80d7e3c8df3a3fe474c32036f4bfeece6623c8f932ddc",
+    "tests/test_independent_backup_probe.py": "6f758e31080de945ccd52f72abaf16dcb8654ae9d58d2263f784ed7cc5b0d7c4"
+  },
+  "lab": {
+    "unit_tests": 277,
+    "isolated_arm64": [
+      "migration",
+      "migration_worker",
+      "independent_backup"
+    ],
+    "synthetic_disk_mib": 408,
+    "rollback_verified_in_lab": true
+  },
+  "backup": {
+    "environment": "Ubuntu 22.04 Maintenance RAM",
+    "same_boot_and_host_verified": true,
+    "filesystems": [
+      {
+        "slot": 8,
+        "decoded_bytes": 103079215104,
+        "compressed_bytes": 2066455992
+      },
+      {
+        "slot": 2,
+        "decoded_bytes": 1610612736,
+        "compressed_bytes": 783294041
+      },
+      {
+        "slot": 1,
+        "decoded_bytes": 314572800,
+        "compressed_bytes": 28492228
+      },
+      {
+        "slot": 4,
+        "decoded_bytes": 26843545600,
+        "compressed_bytes": 935381
+      },
+      {
+        "slot": 6,
+        "decoded_bytes": 20401094656,
+        "compressed_bytes": 4340159995
+      },
+      {
+        "slot": 3,
+        "decoded_bytes": 26843545600,
+        "compressed_bytes": 3173477828
+      },
+      {
+        "slot": 5,
+        "decoded_bytes": 314466893824,
+        "compressed_bytes": 8107148755
+      }
+    ],
+    "full_decode_verified": true,
+    "windows_user_encryption": true,
+    "gpt_both_copies": true,
+    "inactive_swap_header_bytes": 4096,
+    "hardware_restore_performed": false
+  },
+  "migration": {
+    "finished_utc_minute": "16:40",
+    "sealed_controller_matches_worktree": true,
+    "layout": "compact-r1",
+    "slot_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "old_size_mib": [
+      300,
+      1536,
+      25600,
+      25600,
+      299899,
+      19456,
+      16383,
+      98304
+    ],
+    "new_start_mib": [
+      1,
+      301,
+      1837,
+      27437,
+      39725,
+      466599,
+      478887,
+      417447
+    ],
+    "new_size_mib": [
+      300,
+      1536,
+      25600,
+      12288,
+      377722,
+      12288,
+      8192,
+      49152
+    ],
+    "reserved_4k_blocks": {
+      "4": 157286,
+      "5": 966968,
+      "6": 157286,
+      "8": 629145
+    },
+    "ordered_mib_copied_and_compared": [
+      [
+        6,
+        12288
+      ],
+      [
+        8,
+        49152
+      ],
+      [
+        5,
+        299899
+      ]
+    ],
+    "comparison_batch_mib": 256,
+    "before_mib": {
+      "data_used": 54241,
+      "data_available": 224916,
+      "ubuntu_used": 4809,
+      "ubuntu_available": 91532
+    },
+    "after_mib": {
+      "data_used": 54244,
+      "data_available": 312731,
+      "ubuntu_used": 4861,
+      "ubuntu_available": 41301
+    },
+    "ext4_checked_slots": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "gpt_reread_and_verified": true,
+    "swap_identity_retained": true,
+    "factory_md5_match_before_after_shrink_and_after_move": [
+      "system.dim",
+      "boot.dim"
+    ],
+    "checked_after_move": [
+      "stock_boot_and_efi",
+      "custom_menu",
+      "four_new_boot_layers",
+      "original_boot_layers",
+      "shared_inode_and_enrollment",
+      "daily_sources",
+      "noble_system_and_home_fsck",
+      "independent_marker"
+    ],
+    "end_of_maintenance": {
+      "all_eight_offline_read_only": true,
+      "swap_active": false,
+      "resume_selected": false,
+      "on_mains": true
+    }
+  },
+  "post_migration": {
+    "independent_boot": "Ubuntu 22.04 Independent",
+    "new_host_key_confirmed": true,
+    "root_and_home_slot": 8,
+    "kernel_geometry_all_eight_match": true,
+    "shared_auto_mount": true,
+    "shared_service_active_since_us": 30172169,
+    "user_sessions_service_active_since_us": 30182756,
+    "shared_service_restarts": 0,
+    "shared_bind_only": true,
+    "shared_user_link_and_five_folders": true,
+    "shared_user_write_readback_bytes": 1048576,
+    "shared_test_file_removed": true,
+    "shared_mount_flags": ["rw", "nodev", "nosuid", "noexec", "noatime"],
+    "read_only_slots": [1, 2, 3, 4, 6, 7],
+    "available_bytes_at_test": {"5": 327923187712, "8": 43304972288},
+    "additional_kernel_reserved_clusters": {"5": 4096, "8": 4096},
+    "free_minus_available_matches_both_reserves": true,
+    "ext4_errors": {"5": 0, "8": 0},
+    "swap_active": false,
+    "resume_selected": false,
+    "failed_system_units": 0,
+    "uos_desktop": {
+      "boot": "user confirmed UOS desktop, SSH checked factory OS on slot 3",
+      "known_host_matched": true,
+      "ordinary_user": true,
+      "kernel_geometry_all_eight_match": true,
+      "shared_home_link": true,
+      "same_shared_directory_and_test_inode": true,
+      "ubuntu_to_uos_sha256_verified_bytes": 1048576,
+      "uos_write_fsync_readback_bytes": 1048576,
+      "temporary_files_removed": true,
+      "available_bytes_at_test": {"2": 665436160, "3": 18091892736, "5": 327899103232, "6": 2826432512},
+      "rootb_mounted": false,
+      "factory_recovery_mounted": true,
+      "disk_swap_active_kib": 8388604,
+      "disk_swap_priority": -2,
+      "zram_active_kib": 2047996,
+      "zram_priority": 3,
+      "resume_points_to_slot_7": true,
+      "ext4_errors": {"3": 0, "5": 0, "6": 0, "8": 0},
+      "ubuntu_root_found_mounted_rw_under_media": true,
+      "uos_user_can_write_ubuntu_home_by_access_check": true,
+      "uos_user_home_on_data": true,
+      "slot8_in_evaluated_fstab": false,
+      "udisks_hint_auto": false,
+      "mount_trigger": "not established",
+      "uos_copy_to_independent_home": {
+        "ordinary_user_matches_ubuntu_home_owner_uid": true,
+        "copy_from_shared_bytes": 1048576,
+        "overwrite_offset_bytes": 524288,
+        "overwrite_bytes": 4096,
+        "fsync_reopen_full_file_verified": true,
+        "source_unchanged": true,
+        "copy_back_verified_bytes": 1048576,
+        "temporary_files_removed": 3,
+        "ext4_errors_after": {"5": 0, "8": 0},
+        "mount_settings_changed": false
+      }
+    },
+    "uos_upgrade_or_rollback": "untested",
+    "factory_restore": "untested",
+    "hardware_hibernation": "untested"
+  }
+}

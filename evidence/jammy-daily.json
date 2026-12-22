@@ -1,0 +1,289 @@
+{
+  "base_commit": "816a14c",
+  "unit_tests": 157,
+  "signature": "be663740f68c53dd53e97f48ab819c096128c1deeabe03ba4d484146d1290958",
+  "menu": {
+    "size": 2947,
+    "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+  },
+  "image": {
+    "size": 197425299,
+    "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+  },
+  "lab": [
+    "password",
+    "save",
+    "codex",
+    "reboot",
+    "password",
+    "auto",
+    "document",
+    "codex",
+    "poweroff"
+  ],
+  "lab_scope": "QEMU synthetic disk, initial credential injected, keyboard password login to GNOME X11 twice. Vendor no-driver backend, restricted DHCP. Codex 0.178.0 version, help and offline sandbox. Protected ranges outside Data compared.",
+  "lab_exit": {
+    "reboot": {
+      "ram_loop_busy": true,
+      "failed_units_zero": true
+    },
+    "poweroff": {
+      "ram_loop_busy": true,
+      "failed_units_zero": true
+    }
+  },
+  "home_closed_twice": true,
+  "protected_unchanged": true,
+  "uos_before": {
+    "utc": "20261218T095413Z",
+    "factory_root": true,
+    "wireless": true,
+    "outer_errors": 0,
+    "station_system": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "station_home": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "station_files": true,
+    "station_codex_present": true,
+    "entry13": [
+      1,
+      1,
+      0,
+      1,
+      4
+    ],
+    "entry13_log_scope": 0,
+    "entry13_repaired": false,
+    "originals_retained": true
+  },
+  "backup": {
+    "former_menu": "bf2af56a0819eaded850c1554399c99aef635cf63ef1840853cf2687fdd2dbb0",
+    "manifest": "e560d781f254498dbd6a0a2d3e450a9e4cffa54762d6c836e42b411c7276ffe3",
+    "windows_encrypted": true,
+    "retired_bytes": 161651772,
+    "accepted_encrypted_readback": {
+      "daily-menu": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a",
+      "kirin-daily.gz": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528",
+      "kirin-ubuntu-net.gz": "c2c1a249ecf13b3706fd524972bc077b593e0c4f73b631078fb45f3560f8952e",
+      "kirin-station.gz": "f1edab29a91536df59653c2252f6a8f41892d7fb7b180fb6a48520fbedc2bc83",
+      "kirin-reserve.gz": "646ed01cee6ef7a91b32b003e5fe1a26d3420233226194985e842df8f593f530"
+    }
+  },
+  "hardware": {
+    "boot": "User entered the 22.04 desktop. The separate UOS SSH connection before a remote reboot failed at authentication. No remote reboot command was sent.",
+    "login": "User confirmed reaching the 22.04 desktop after Daily deployment.",
+    "wifi": "User confirmed automatic Wi-Fi on the second Daily session with no manual action or password entry. LAN tested, no external route tested.",
+    "home": "User reported ext4 for the home directory.",
+    "lan_after_login": {
+      "small_icmp": [
+        5,
+        5
+      ],
+      "df_1400_icmp": [
+        10,
+        10
+      ],
+      "ssh_port_open": false,
+      "external_network_tested": false
+    },
+    "codex": "User reported codex --version did not return. Ctrl+C returned to the prompt and desktop remained responsive. No process stack collected.",
+    "reboot": "User confirmed Restart from the Ubuntu desktop returned to UOS normally. Factory UOS and SSH verified.",
+    "poweroff": "User confirmed power off followed by return to UOS. Exact screen markers not observed.",
+    "operations": [
+      {
+        "utc": "20261218T100514.980107Z",
+        "mode": "compact",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "menu": {
+          "size": 2942,
+          "sha256": "ac87abe721ecc9114e29299de0f5b007a0ff238b5d5265856d16afa467ee212b"
+        },
+        "retired": [
+          "kirin-audio-wifi.gz",
+          "kirin-close.gz",
+          "kirin-disk.gz",
+          "kirin-early-wifi.gz",
+          "kirin-jammy-ram.gz",
+          "kirin-jammy.gz",
+          "kirin-lease.gz",
+          "kirin-response.gz",
+          "kirin-watch.gz"
+        ]
+      },
+      {
+        "utc": "20261218T100518.632507Z",
+        "mode": "fallback",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "menu": {
+          "size": 2942,
+          "sha256": "ac87abe721ecc9114e29299de0f5b007a0ff238b5d5265856d16afa467ee212b"
+        },
+        "retired": [
+          "kirin-audio-wifi.gz",
+          "kirin-close.gz",
+          "kirin-disk.gz",
+          "kirin-early-wifi.gz",
+          "kirin-jammy-ram.gz",
+          "kirin-jammy.gz",
+          "kirin-lease.gz",
+          "kirin-response.gz",
+          "kirin-watch.gz"
+        ]
+      },
+      {
+        "utc": "20261218T100913.841203Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      },
+      {
+        "utc": "20261218T100917.495849Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      },
+      {
+        "utc": "20261218T101625.189860Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      },
+      {
+        "utc": "20261218T101859.719987Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      },
+      {
+        "utc": "20261218T102143.200286Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      },
+      {
+        "utc": "20261218T102823.051412Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "jammy-daily",
+        "image": {
+          "size": 197425299,
+          "sha256": "3442d295f6169c29ab923d2448d811404dbd06eea7e4186a115120c1e0b00528"
+        },
+        "menu": {
+          "size": 2947,
+          "sha256": "95788a63cda0e76e52332f0cd823dab86a2d2e57bba7ed3e8ebcadb36b21fe3a"
+        }
+      }
+    ],
+    "after_poweroff": {
+      "uos_roota_verified": true,
+      "wireless": true,
+      "data_error_count": 0,
+      "profile_metadata": true,
+      "bin_existed": false,
+      "codex_home_existed": false,
+      "utc": "20261218T101619Z"
+    },
+    "local_tools": {
+      "bundle": "Codex CLI 0.178.0, identical digest to the old toolkit",
+      "destination": "~/bin",
+      "checked_files": 46,
+      "second_readback": true,
+      "exec_result": "User reported CLI TIMEOUT S access_verify at 25 seconds. The CLI stage did not complete. The probe did not capture the executable path. Sandbox not attempted.",
+      "direct_version": "User ran the official binary directly with timeout 60 and -V. Prompt returned after about one minute without a version. Exit code and wait location of this second run not captured."
+    },
+    "second_boot": {
+      "uos_restart_accepted_once": true,
+      "request_utc": "20261218T102147.142227Z",
+      "observed_offline_then_online": true,
+      "seconds_from_start_of_lan_watch": 56,
+      "ssh_port_open": false,
+      "small_icmp": [
+        5,
+        5
+      ],
+      "df_1400_icmp": [
+        10,
+        10
+      ],
+      "login": "Normal second login and automatic wireless connection confirmed by user. The test tool placed in the persistent home was readable and executable."
+    },
+    "after_restart": {
+      "utc": "20261218T102817Z",
+      "uos_roota_verified": true,
+      "wlan_up": true,
+      "profile_metadata": true,
+      "data_error_count": 0,
+      "codex_home_present": true,
+      "user_tool_files_reverified": 46,
+      "windows_lan_watch_offline_then_online": true
+    }
+  },
+  "source": {
+    "trial/jammy_daily.py": "f7775483595fc30ca3d8353b7d6e425fc842a3f95cd0e47a7f8461e6cc1a25cd",
+    "trial/jammy_daily_build.py": "101bdd3f8e59d69c7de85f9c44e0ade68408b015aabed2e7b7fe36e5534796ab",
+    "trial/jammy_daily_menu.py": "01d033ac0f3087108d8f2833b3753e952b37bd0d41616a1b2023cc53d3906f82",
+    "scripts/jammy_daily_host.py": "e1e87222fff00002e5d38b3b6f8435cf1715eb53da7f6381dff094a18160feed",
+    "scripts/jammy_daily_archive.py": "26136082287373ae69eec3b8aef53791dd3b56ecd07ec7d0eae4e569954ef234",
+    "scripts/trial_host.py": "5a0ece9fb87c4b96c2135b78b6ffc965e7e4e8c95485903efeab899e42c79388",
+    "scripts/desktop_status.py": "e3cd326f1e8d45a05b2925761f90c02c40e24e59c96000be9a29387a31886bbb",
+    "lab/jammy_daily.py": "c1939bddb3f6d06039199b632f3c6b5717b4526a7d8a96525d730c9e0f419bf4",
+    "tests/test_jammy_daily.py": "ee416a6e2ecfda4f75eff4a21c2dcb9784e1f51825bdc5df7dad45d076905e2a",
+    "trial/daily_codex": "3117b81b4c39634a3294d7f98fd93cc79f600505e2d796e29352eaeff20ec20b",
+    "trial/daily_kcheck.py": "d669851349fac703a77a9f9f537210094a216f99af365fc368ec7876b8745b9f",
+    "scripts/jammy_daily_tools.py": "753f38ea32eb6ce7a526b0a33d6452b5158f52209ede569cd5c55990148d6647",
+    "tests/test_daily_tools.py": "a5a824a6e61f83454d76df1dcb09dbb437a5bcc132e03ddc25569db23eb7a596"
+  }
+}

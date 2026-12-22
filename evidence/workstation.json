@@ -1,0 +1,266 @@
+{
+  "source": "f42e208",
+  "package_lock": "dc89f4aaafeeea6a95e05b3835f56c4533b88f8866e7192b62d97ccb2c980af7",
+  "base_packages": 380,
+  "optional_including_dependencies": 23,
+  "simulation": {
+    "packages": "645e1dd6d79f5de0a048df8a0477e36e25ef4a525dc1aa36985cfebb22a03208",
+    "disk": "synthetic",
+    "network": false,
+    "write": "d103878f864513239c040744c766300604bbd4f9fb40ae6da1b43aeabf638df0",
+    "read": "6cf258a2a633652ca6beabcf1edcb3940bf09fb99dd0d7fc9e409ea830c38ed7",
+    "field_template": "5364999f6c4f2292566751531eae11323f9d2fe8c92aa76af72229a3c564f932"
+  },
+  "operations": [
+    {
+      "utc": "20261217T033753.676882Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "gnome-debug",
+      "image": {
+        "size": 90796,
+        "sha256": "9c1bf4002d8696384c5bc42e116a614be9e71e4b52d4765e14cb313600bdc725"
+      },
+      "menu": {
+        "size": 2965,
+        "sha256": "30a49c1e1b833fc0a019295d3bbc5a88c84a05bd8e6fba7771079d5e5cd49c72"
+      }
+    },
+    {
+      "utc": "20261217T033803.074995Z",
+      "mode": "install",
+      "stock_verified": true,
+      "profile": "station",
+      "image": {
+        "size": 240517060,
+        "sha256": "f1edab29a91536df59653c2252f6a8f41892d7fb7b180fb6a48520fbedc2bc83"
+      },
+      "menu": {
+        "size": 4391,
+        "sha256": "f97c9f5bf84c4ec338f4e6e2dbdc5df20bebc787eb5b9857d0280b0632972db9"
+      }
+    },
+    {
+      "utc": "20261217T033806.487985Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "station",
+      "image": {
+        "size": 240517060,
+        "sha256": "f1edab29a91536df59653c2252f6a8f41892d7fb7b180fb6a48520fbedc2bc83"
+      },
+      "menu": {
+        "size": 4391,
+        "sha256": "f97c9f5bf84c4ec338f4e6e2dbdc5df20bebc787eb5b9857d0280b0632972db9"
+      }
+    }
+  ],
+  "first_boot": {
+    "reported": [
+      "GNOME Desktop",
+      "Wi-Fi and debug enabled",
+      "dock placeholders"
+    ],
+    "verified": {
+      "shell": "46.0",
+      "mode": "2160x1440@60.00",
+      "root": "ext4",
+      "home": "ext4",
+      "station_saved": true,
+      "dpkg_audit_lines": 0,
+      "installed": [
+        "gnome-clocks",
+        "eog",
+        "librsvg2-common"
+      ],
+      "clock_window": true,
+      "svg_icons_loaded": 4,
+      "note_sha256": "4af98734d9ee4736de4434651e3fa0f304e7daa6b48c61c9dda20f0d8ae31aff"
+    },
+    "graphics": {
+      "source": "ad7d8bd",
+      "render_node_user_access": true,
+      "opencl": {
+        "test": "compute",
+        "loaded": true,
+        "mali": true,
+        "buffer": true
+      },
+      "egl_default": {
+        "test": "egl",
+        "loaded": true,
+        "error": "initialize 0x3001"
+      },
+      "gbm": {
+        "test": "gbm",
+        "loaded": true,
+        "gbm": true,
+        "egl": [
+          1,
+          4
+        ],
+        "mali": true,
+        "pixels": true
+      },
+      "vulkan": {
+        "mali_g78": true,
+        "graphics_queue": true
+      },
+      "desktop": "software"
+    }
+  },
+  "reservation": {
+    "source": "9a88fac",
+    "user_photo": "KIRIN STOP: ValueError image shape",
+    "before": {
+      "home_bytes": 17179869184,
+      "allocated_bytes": 17179279360,
+      "home": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "system": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "repair": {
+      "bytes_short": 589824,
+      "remote_checksum_required": true,
+      "remote_exit": 0,
+      "windows_exact_stdout_match": false,
+      "write_repeated": false
+    },
+    "after": {
+      "home_bytes": 17179869184,
+      "allocated_bytes": 17179873280,
+      "home": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "system": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "markers": [
+        "note",
+        "gnome-clocks",
+        "eog",
+        "librsvg2-common"
+      ]
+    },
+    "simulation": {
+      "injected_gap": 589824,
+      "restored": true,
+      "second_boot": true,
+      "overlay_sha256": "646ed01cee6ef7a91b32b003e5fe1a26d3420233226194985e842df8f593f530"
+    }
+  },
+  "reserve_operations": [
+    {
+      "utc": "20261217T035758.045536Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "station",
+      "image": {
+        "size": 240517060,
+        "sha256": "f1edab29a91536df59653c2252f6a8f41892d7fb7b180fb6a48520fbedc2bc83"
+      },
+      "menu": {
+        "size": 4391,
+        "sha256": "f97c9f5bf84c4ec338f4e6e2dbdc5df20bebc787eb5b9857d0280b0632972db9"
+      }
+    },
+    {
+      "utc": "20261217T035805.189603Z",
+      "mode": "install",
+      "stock_verified": true,
+      "profile": "reserve",
+      "image": {
+        "size": 3799,
+        "sha256": "646ed01cee6ef7a91b32b003e5fe1a26d3420233226194985e842df8f593f530"
+      },
+      "menu": {
+        "size": 4409,
+        "sha256": "76987f4bca36c40ed17b79b8b5db714e5269e3b3a0a36168f789122d5ed7057e"
+      }
+    },
+    {
+      "utc": "20261217T035808.796092Z",
+      "mode": "verify",
+      "stock_verified": true,
+      "profile": "reserve",
+      "image": {
+        "size": 3799,
+        "sha256": "646ed01cee6ef7a91b32b003e5fe1a26d3420233226194985e842df8f593f530"
+      },
+      "menu": {
+        "size": 4409,
+        "sha256": "76987f4bca36c40ed17b79b8b5db714e5269e3b3a0a36168f789122d5ed7057e"
+      }
+    }
+  ],
+  "next_successful_boot": {
+    "reported": [
+      "automatic Wi-Fi",
+      "dock icons normal",
+      "debug open"
+    ],
+    "verified": {
+      "reserve_init": true,
+      "ext4_system_and_home": true,
+      "station_saved": true,
+      "auto_request_consumed": true,
+      "lan": true,
+      "document_hash_matches": true,
+      "installed": [
+        "gnome-clocks",
+        "eog",
+        "librsvg2-common"
+      ],
+      "audit_empty": true,
+      "gbm": {
+        "test": "gbm",
+        "loaded": true,
+        "gbm": true,
+        "egl": [
+          1,
+          4
+        ],
+        "mali": true,
+        "pixels": true
+      },
+      "graphics_window": {
+        "source": "370afd3",
+        "dri3": false,
+        "dri2": true,
+        "present": true,
+        "vulkan_gtk_confirmed": false,
+        "default_software_unchanged": true
+      }
+    },
+    "pending": "First physical shutdown with reserve-init and subsequent readback"
+  },
+  "offline_app": {
+    "source": "66268e7",
+    "installed_in_user_home": true,
+    "visible_to_gio": true,
+    "window_mapped": true,
+    "items": 8,
+    "button_test": "tree",
+    "version": "2.1.1",
+    "audit_empty": true
+  }
+}

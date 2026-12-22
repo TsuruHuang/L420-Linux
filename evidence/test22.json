@@ -1,0 +1,170 @@
+{
+  "date_utc": "2026-12-19",
+  "base_commit": "816a14c",
+  "tests": 349,
+  "release": "evidence/kirin-packages.json",
+  "packages_matched": 7,
+  "vm": {
+    "arch": "aarch64",
+    "network": false,
+    "partitions": 8,
+    "corrected_runs": 2,
+    "boots_per_run": 2,
+    "first_failure": "Read-only verification inherited noexec and could not run Python. Stopped in the synthetic guest. Read-only verification now permits execution.",
+    "passed": [
+      "clean desktop copy, seven modules, locked account and profile verification",
+      "random lab password only, saved file and unchanged account on second boot",
+      "pivot to installed tree and systemd minimal poweroff on both boots",
+      "read-only e2fsck after each poweroff, original sentinel preserved",
+      "final run removed only timestamp warnings from extraction"
+    ],
+    "final_checked_blocks": [
+      1891959,
+      1891959
+    ],
+    "limitations": [
+      "Minimal shutdown unit reported autofs4 module and missing bus messages. Both poweroffs completed. No desktop session or physical peripherals."
+    ]
+  },
+  "physical": {
+    "system_at_stage": "UOS",
+    "boot_entry": "Ubuntu 22.04 Test",
+    "new_layer_bytes": 2668849,
+    "passed": [
+      "enrolled eight-partition GPT and existing boot files checked",
+      "local encrypted original menu readback",
+      "UOS grub-script-check before and after menu contents",
+      "separate SSH verify after stage"
+    ],
+    "writes": [
+      "new test boot layer",
+      "appended entry in custom.cfg"
+    ],
+    "original_default_preserved": true,
+    "partitions_changed": false,
+    "reboot_requested_by_tool": false,
+    "desktop_deployed_at_stage": false
+  },
+  "later_user_feedback": {
+    "system": "Ubuntu 22.04 Test",
+    "reported_working": ["Bluetooth", "USB flash drive", "HDMI"],
+    "scope": "User report only. No specific pairing, storage or display mode inferred."
+  },
+  "pending": [
+    "Observe retry under an actual late sound device on future logins",
+    "Factory seven-to-eight wizard and recovery on hardware"
+  ],
+  "sha256_lf": {
+    "scripts/test22.py": "c7d80fd82a48000d16bf3868837d0fb41bf786be105bbd4d1d3a1b4a8636f7ac",
+    "trial/test22_root.py": "762fb1d9f07b0183af9b0ff33e8bfb0ff453a8e99f071dbf682b0805888de7c0",
+    "trial/test22_build.py": "e65093d27773b8b9720034206d38e55c83b5ba522daa7e82c188fc3b129b2ca3",
+    "trial/test22_uos.py": "597446608bf786e1db17fe86d29f3de8ff8caf60196d936be1f178b0c1c8e51c",
+    "lab/test22.py": "428728e47c8e683ab54198d352e64086525ed6aa46e8dbab41d0a7daed2645ca",
+    "probes/developer_check.py": "809b8831e4f1685e3dca2815131cfa5cbd755ffb15af857681473fe106bbad40",
+    "tests/test_developer_boot.py": "b791f516c1bbe14de979168767a4bf2d34cf827ef8eb5e2ccdfdbf902a66f8c4",
+    "trial/factory_boot.py": "75983f6a295cba60fbbc6441eca59b7dd690e6ce8f69b5558e41c45698907748",
+    "trial/factory_storage.py": "b22992feade9097be4f416c0a23ba15ccd10f94227ea57371ec91a38c04d6f9e",
+    "trial/independent/factory_profile.py": "4775459de80775846e76a1f07273636c8c2b87de611b5a1f04a25b32e33a645d"
+  },
+  "post_login": {
+    "date_utc": "2026-12-19",
+    "tests": 351,
+    "reported": [
+      "Test desktop reached",
+      "Wi-Fi connected"
+    ],
+    "ssh_initial": "No listener. Local trace showed a decimal device ID compared with a question mark.",
+    "reproduction": "Offline ARM64 Jammy coreutils 8.32 stat %r returned ?. findmnt --nofsroot returned the backing device and FSROOT returned the bind path.",
+    "scope": "Developer-only kssh helper. Original deployed boot archive unchanged. Production Independent uses a separate check.",
+    "sha256_lf": {
+      "scripts/test22.py": "a3df7325266246b37f7e4eedbfde24860cf0542aa826cda008c37e39f81dcef4",
+      "trial/test22_build.py": "8cdc5219b4ed6d2c26307c3ffdfa013f4f9daed0d67d90655b6e473016b48b7f",
+      "probes/developer_check.py": "ae1ffe87d0afeb7fc4127cb583db6bb2858719ab89d7c80f2c69200df7f2c8a4",
+      "lab/test22.py": "6307431b370440acf7ed5d31ed88a8ad0df478e93890245e2fc3f5780ed43636",
+      "tests/test_developer_boot.py": "3721d0257ef2bfac5d446fedd37dcd0e7d15a38558ddb0ec9d554f995b343c7a"
+    },
+    "simulation": "New ARM64 simulation executed the kssh root checks from the installed file, substituting the virtual disk name. KSSH-ROOT-OK at both boots. No SSH listener in lab. Both poweroffs and e2fsck passed.",
+    "local_trace": "Test boot flags, ext4 subtree and /dev/sdd5 observed on screen. After editing the script, port 2222 provided a temporary host key.",
+    "confirmed": [
+      "Test boot flags, expected private ext4 subtree on Data, /home same filesystem. No full Data mount. Seven other partitions read-only. No swap. First-login marker cleared.",
+      "Foreground SSH over pinned session. Local script manually corrected. SHA-256 matched corrected developer source. System SSH remains masked.",
+      "7/7 dpkg versions and 71/71 installed assets matched the offline release. Ordinary user 70 readable, one policy file protected. Privileged readback checked all SHA-256, ownership and modes. dpkg -V for USB clean. dpkg audit empty.",
+      "GNOME Shell, GDM, Xorg, Wi-Fi extension and vendor radio active. One saved Wi-Fi profile reported by metadata only.",
+      "Speaker initialization active, playback returned success and user heard all three tones. Bluetooth powered and controller present.",
+      "Desktop policy allowed removable mount, eject and power off and denied system mounts and disk modification. No USB storage present.",
+      "Test-only active WLAN scoped opt-in persisted. Gateway and DNS active. Direct HTTPS HEAD to www.baidu.com and ubuntu.com both returned 200 with certificate verification.",
+      "Clock service applied -28799.60 seconds, system time consistent with Windows. RTC mode UTC, no explicit RTC write.",
+      "No failed system units, zero OOM kills and zero Data ext4 errors at sampling. Power connected. No reboot issued by tooling."
+    ],
+    "first_start": {
+      "kernel_and_ram_setup_s": 62.465,
+      "userspace_s": 7.523,
+      "graphical_target_userspace_s": 7.411
+    },
+    "observations": [
+      "Kernel log had two early gic_irq_domain_translate call traces and five hidepid messages. No panic or observed service failure. Cause not investigated.",
+      "Initial Internet and clock sync required explicit Test profile opt-in. Not a default for new installations.",
+      "A 37-byte marker in Test home prepared for later comparison."
+    ],
+    "pending": [
+      "Physical reboot into Test, automatic reconnection, time, home, clean shutdown and cold boot",
+      "Bluetooth pairing, USB media and HDMI on Test"
+    ]
+  },
+  "first_restart": {
+    "boot_s": 24.874,
+    "setup_repeated": false,
+    "marker_matched": true,
+    "reported_wifi_reconnected": true,
+    "dns_and_route": true,
+    "https": [
+      200,
+      200
+    ],
+    "clock_check_offset_s": -0.36,
+    "oom_kills": 0,
+    "ext4_errors": 0,
+    "sound": "Original sound 1.0-1 lost internal output. PulseAudio reported failed module-alsa-card initialization. Reloading only that module restored the sink. The amplifier still needed starting. User confirmed tones and application playback after amp started.",
+    "sound_update": "On Test only. Old package retained. Dry run and real dpkg upgrade to 1.0-2. 71/71 assets including modes and ownership checked before and after. Active amp, zero failed units. User audio already restored before installing update."
+  },
+  "sound_release": {
+    "tests": 353,
+    "version": "1.0-2",
+    "package_sha256": "1ea9e746e39b8a93ea3c531c03749e56677d59f8a138bd7174855e965b4ee80d",
+    "portable": "portable-v3",
+    "standalone_check": true,
+    "zip_bytes": 1516612905,
+    "zip_sha256": "e5ffbddf1aa813f482e39c74b917cb2cad9fbeb96b9ad5f949283cdbcf9f5ead",
+    "sha256_lf": {
+      "trial/independent/amp.py": "6c28361d86b221d43b818904e41bef88646c5fbe305db374bec26c1db146d8db",
+      "scripts/kirin_packages.py": "7a63c749d6ea19ae731f255acd840e8edeb5e341b51e82a4d39f9ff1f80c8384",
+      "tests/test_independent_devices.py": "aabca0df7288ab56eec095599a06ced50bb5e25861796da3859596c3a699eae0"
+    },
+    "fresh_simulation": "New 1.0-2 install with the other six packages, second boot, both kssh guard checks and both offline e2fsck runs passed. Same minimal VM warnings as before. No real audio hardware simulated."
+  },
+  "cold_start": {
+    "user_confirmed_poweroff_then_poweron": true,
+    "user_confirmed_sound": true,
+    "boot_s": 20.571,
+    "boot_uptime_at_check_s": 83,
+    "amp": "active",
+    "internal_sink": true,
+    "initial_card_load_error_count": 0,
+    "retry_exercised_on_hardware": false,
+    "failed_units": 0,
+    "oom_kills": 0,
+    "data_ext4_errors": 0,
+    "network_profile_active": true,
+    "https": [
+      200,
+      200
+    ],
+    "clock_check_offset_s": 0.16,
+    "marker_match": true,
+    "marker_removed": true,
+    "bluetooth_powered": true,
+    "package_versions_matched": 7,
+    "unprivileged_assets_matched": 70,
+    "restricted_usb_policy_file": 1
+  }
+}

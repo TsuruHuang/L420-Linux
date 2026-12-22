@@ -17,6 +17,12 @@
 !.gitignore
 !.gitattributes
 !LICENSE
+!*.desktop
+!*.jwmrc
+!daily_codex
+!desk_shell
+!desk_terminal
+!/打开 Ubuntu.cmd
 /references/
 **/L420-Data/
 **/media/
@@ -31,3 +37,22 @@
 **/client*.json
 **/venv/
 **/.venv/
+
+# Only reviewed source and documentation belong in a development checkout.
+**/local-checks/
+**/build/
+**/dist/
+**/wheelhouse/
+**/wheels/
+**/.env*
+**/device.json
+**/local.json
+**/session.json
+**/known_hosts
+**/id_*
+**/*-private.json
+**/*-secrets.json
+**/*-credentials.json
+**/verified-session.txt
+**/client.json
+**/.pytest_cache/

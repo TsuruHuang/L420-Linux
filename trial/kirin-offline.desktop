@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=离线软件
+GenericName=Ubuntu Offline Software
+Keywords=应用;安装;软件;offline;apps;install;
+Exec=/usr/bin/python3 -ISB /home/ubuntu/.local/lib/kirin-offline/apps.py
+Icon=system-software-install-symbolic
+Terminal=false
+Categories=System;PackageManager;
+StartupWMClass=local.kirin.Offline

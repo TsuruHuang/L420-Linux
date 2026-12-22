@@ -1,0 +1,56 @@
+{
+  "lab": {
+    "git": {
+      "suite": "noble-updates",
+      "Architecture": "arm64",
+      "Version": "1:2.43.0-1ubuntu7.5",
+      "SHA256": "10e1c3b8ae696529518a1b7e01b80caa1ee833d30845b684a1ef1b959bcd3a6c",
+      "Size": "3786098",
+      "Filename": "pool/main/g/git/git_2.43.0-1ubuntu7.5_arm64.deb"
+    },
+    "codex": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
+    "codex_sha256": "bff839b7a3e92e73b3258f3edf5c518ce2c14d25541430f1e74f8bbb2fcaeb5c",
+    "sha256": "7995df91875a45939191213659e68eadfbac04de08532f7bac0c31b3bcad25fe",
+    "size": 201420800,
+    "install": "7.0.0-1021-aws",
+    "recheck": "6.8.0-155-generic",
+    "installer_sha256": "c31c63f2357231f2412d544ea252447f388e0e05d0f9a563f378fcddf4192632",
+    "smoke_sha256": "4edc08e21d4aa4e03a7abc1656dc1314d873f1a2568b636778cee6b4be098975"
+  },
+  "hardware": {
+    "date": "2026-12-16",
+    "profile": "Workspace",
+    "kernel": "5.4.96-arm64-desktop",
+    "user_id": 1000,
+    "ssh_interface": "wlan0",
+    "return_interface": "wlan0",
+    "eth0_present": false,
+    "swap_active": false,
+    "private_holder_inaccessible": true,
+    "prior_home_marker_verified": true,
+    "roundtrip_bytes": 1884160,
+    "installed_under": "/home/ubuntu/kirin-tools-v1",
+    "verified_bundle_sha256": "7995df91875a45939191213659e68eadfbac04de08532f7bac0c31b3bcad25fe",
+    "versions": {
+      "codex-cli": "0.178.0",
+      "git": "2.43.0",
+      "ripgrep": "16.0.0"
+    },
+    "tests": [
+      "host key confirmed against local console",
+      "pinned reconnect using previous address",
+      "Windows launcher runs tools",
+      "git local commit, show and fsck",
+      "codex --help and exec --help",
+      "codex sandbox -- python3 demo.py returned 42",
+      "original home marker still present"
+    ],
+    "not_tested": [
+      "toolkit after hardware reboot",
+      "authentication",
+      "model requests",
+      "desktop",
+      "network Git operations"
+    ]
+  }
+}

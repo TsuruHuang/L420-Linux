@@ -1,0 +1,63 @@
+{
+  "date_utc": "2026-12-21",
+  "base_commit": "816a14c",
+  "kind": "physical-maintenance-ram-current-four-volume",
+  "sources_sha256_lf": {
+    "scripts/independent_backup.py": "94356b9ce3cfd6fb2bc3a271d186fe01ee169bcb3f6519239ec3168df405ef42",
+    "scripts/gnome_client.py": "463570be27ede02599b6f03649b4ae875a037fe8e79dba7d98766cc50ba3b7b5",
+    "probes/independent_backup.py": "cd7d15b6f97c4974a6524f450938a4150e24aa0102e268aaee7cf597f1c85dfd",
+    "scripts/partition_backup.py": "fdc11e56615b252ddd37e85f2810f60a639d1495cf753c43a2e36888406979b8"
+  },
+  "checks": [
+    "confirmed session fingerprint",
+    "check-current",
+    "backup-current",
+    "verify via separate process",
+    "encrypted GPT and manifest match current enrollment",
+    "archive file count"
+  ],
+  "read_only": true,
+  "verified_on_windows": true,
+  "volumes": [
+    {
+      "partition": 8,
+      "decoded_bytes": 51539607552,
+      "compressed_bytes": 2065929796,
+      "chunks": 247,
+      "encrypted_bytes": 2065996482
+    },
+    {
+      "partition": 5,
+      "decoded_bytes": 396070223872,
+      "compressed_bytes": 5629443840,
+      "chunks": 672,
+      "encrypted_bytes": 5629625280
+    },
+    {
+      "partition": 2,
+      "decoded_bytes": 1610612736,
+      "compressed_bytes": 780002473,
+      "chunks": 93,
+      "encrypted_bytes": 780027574
+    },
+    {
+      "partition": 1,
+      "decoded_bytes": 314572800,
+      "compressed_bytes": 28492338,
+      "chunks": 4,
+      "encrypted_bytes": 28493416
+    }
+  ],
+  "decoded_total_bytes": 449535016960,
+  "archive_bytes": 8504190796,
+  "archive_file_count": 1018,
+  "excluded_partitions": [
+    3,
+    4,
+    6,
+    7
+  ],
+  "restore_tested": false,
+  "independent_rescue_tested": false,
+  "limitations": "Ext4 data images cover allocated content. Windows user decryption context required. Not a full disk backup."
+}

@@ -1,0 +1,470 @@
+{
+  "7z.dll": [
+    1897984,
+    "500db9eb17f3c21b729ba41dd02ecfe1823da05028c7e4ba129084cc74cc364e"
+  ],
+  "7z.exe": [
+    574464,
+    "dc0493429fe28136fcb177a0e77c9875cbb3b0bff5f2f8eeba4df302e98cef76"
+  ],
+  "qemu/SDL2.dll": [
+    455680,
+    "65ae38aadf03486c022ad1f0f82aeaa76b9cb91112d023426036a663a7fd02d3"
+  ],
+  "qemu/SDL2_image.dll": [
+    152576,
+    "f570b6c9a29ffc158d41133dc055859fdb175f82928cda72fa30117ff82f94dd"
+  ],
+  "qemu/SDL3.dll": [
+    3474944,
+    "bd7f512cef31c1420d95539a84502b021c2e0a43221c5eb7d50c39da04d7da08"
+  ],
+  "qemu/brlapi-0.8.dll": [
+    114176,
+    "f53f70ba1873c400d0e11ce9185988ca16e65495339331321cba2792b86aee2b"
+  ],
+  "qemu/libEGL.dll": [
+    236032,
+    "50b3b0f7de9b795b296b37580e524e93ef01c4e873add9604cf54895d82b922b"
+  ],
+  "qemu/libEGL_vulkan_secondaries.dll": [
+    236032,
+    "e59831f737a2e063a20b63225b7e8b763a3baa1a3e3a604b3526d244d67a6fbb"
+  ],
+  "qemu/libGLESv1_CM.dll": [
+    24576,
+    "4e78a4aafe6dc0f367daab7dc908f8dbb605198348ab2fc2fb16357320f4dceb"
+  ],
+  "qemu/libGLESv2.dll": [
+    11057664,
+    "70048b9d0341960a9cd6bde260925032a132c9d9eaf2b37c7c5cbca35c39ab36"
+  ],
+  "qemu/libGLESv2_vulkan_secondaries.dll": [
+    11048448,
+    "636f08b2a72c68c143db6c16e578d9767cb2727ad829cfbbac1a1c2f3dc9cb81"
+  ],
+  "qemu/libGLESv2_with_capture.dll": [
+    13560320,
+    "412bdf25d6460254a575c187d60dd9d1a89c4ed1b1d63fc739d12b156881d63f"
+  ],
+  "qemu/libLerc.dll": [
+    701952,
+    "e6a28cef222ee7f37bdf3b4476a55f28b39e3ed100d48c9315258dbf53e8ad68"
+  ],
+  "qemu/libSvtAv1Enc-4.dll": [
+    8340992,
+    "6d3b1709864be98d2c0bab488a37050980cec7b8ac203bbe6447f3c6a66f8342"
+  ],
+  "qemu/libVkICD_mock_icd.dll": [
+    242176,
+    "a86770db28430c3309b3f93f1e708be570b015d751e0b791706e193e55f33a2e"
+  ],
+  "qemu/libaom.dll": [
+    9736704,
+    "46507dc30c1c293746da1ecf51d8c5d6b868084229b30232fa66bca9a25832e7"
+  ],
+  "qemu/libatk-1.0-0.dll": [
+    174592,
+    "daca4346381da0adcbf988ecf7863b3f363d8a118cecf9c35ecbf4e53d85537c"
+  ],
+  "qemu/libavif-16.dll": [
+    303104,
+    "bbc096d3bde07501f8e330bdef5bb66b79f2d14c55c3399fdcac97dfa7ba860c"
+  ],
+  "qemu/libbrotlicommon.dll": [
+    140800,
+    "43c599e593d47bb645db4704bd01a39aa94c70dbd5119ee93b3d58084b15ccf8"
+  ],
+  "qemu/libbrotlidec.dll": [
+    57344,
+    "9bcc73149b2f4a1cf8ee60aec7a3e5a655c3b7d2cd5e730e47721599f128a107"
+  ],
+  "qemu/libbrotlienc.dll": [
+    775168,
+    "dfbaf421f314479a96fcb04860ad795484d13f9322bccb519f32daa2f4b4a55a"
+  ],
+  "qemu/libbz2-1.dll": [
+    119296,
+    "9423d22ac6e6ea4cedec5f63c194fe9809acbb8e56669e48982551313c69e3ff"
+  ],
+  "qemu/libc++.dll": [
+    1582080,
+    "592ad5fad80b0b5d51f134b5ba0e4eaedb3eff1df19ec83f736ff548a32bafec"
+  ],
+  "qemu/libcacard-0.dll": [
+    109056,
+    "f6d99b1bfdec2144c3eed0aa2071b16d80d03e59c72fe2dbb99e0cdd352473c8"
+  ],
+  "qemu/libcairo-2.dll": [
+    1282560,
+    "4940a13b5095abb457ed67c597d1470b26c56519d678ee827279838c00a3ed00"
+  ],
+  "qemu/libcairo-gobject-2.dll": [
+    33280,
+    "b3c0a791f0a9d72a28e69ba63445b89fdb562447dfce690df5dc8d49935c0b68"
+  ],
+  "qemu/libcapstone.dll": [
+    7674880,
+    "fabb0fa1e437f1507d43a5eb56aae585b1554315b34d7be288e035ab72201284"
+  ],
+  "qemu/libcrypto-4-x64.dll": [
+    5847552,
+    "d7daf15d3280a8a1179245797500dfdf4de737caefc27c252f9845e0a4cc3556"
+  ],
+  "qemu/libcurl-4.dll": [
+    1306112,
+    "8775d156f76e95d854949cd607bdf1930088b10c21aea87a76318295d845d4f6"
+  ],
+  "qemu/libdatrie-1.dll": [
+    41472,
+    "f2f133c99ce5eedfd7785e66d45d7ced2e01481d49678f7d1ecd27927b4cd561"
+  ],
+  "qemu/libdav1d-7.dll": [
+    2128384,
+    "e62a9258f849969151f8ce837bb10bdeb1f7db27c9cd87c0b4b6997ac1b2a576"
+  ],
+  "qemu/libdb-6.2.dll": [
+    1412096,
+    "a7353e74388b5fd4b96272eec84a13321b488b1e2ab11bc1c6ac1cf113ac71ed"
+  ],
+  "qemu/libdeflate.dll": [
+    113664,
+    "48a934dd0603df38599408a17a840208f5eb9caf1f34ab332a21d332b92b424e"
+  ],
+  "qemu/libepoxy-0.dll": [
+    1726464,
+    "56a8449d74bef219112e3329404092b8ada90035e5af9e63c3348bd12981c254"
+  ],
+  "qemu/libexpat-1.dll": [
+    227328,
+    "20efd5815cad8a36d84c69a83dc7618abe6f569d53076c10ef7453bc52502dfc"
+  ],
+  "qemu/libfdt-1.dll": [
+    213504,
+    "964095b4d3cdfb457394da652092c8e0a3a7bedfb05df3035343b722538678ce"
+  ],
+  "qemu/libfeature_support.dll": [
+    280064,
+    "c160de69cbc7f44e8197318d8d4329f1f245e5a55a56248dd8dd57c68ca0d18f"
+  ],
+  "qemu/libffi-8.dll": [
+    34816,
+    "0d2a863ca11914336432a091cfab572b72f651b359ea5084ca06431198eea480"
+  ],
+  "qemu/libfontconfig-1.dll": [
+    520704,
+    "fa7e84b2d94b92213239ab9016424042c42073837e11761d2a3f1e6e41ca87f7"
+  ],
+  "qemu/libfreetype-6.dll": [
+    871424,
+    "c890a2b7cb1465b1b221124276e2e62f3930352ff6103e8f165fc184d68b989f"
+  ],
+  "qemu/libfribidi-0.dll": [
+    152576,
+    "736b33828a56a7ac29e382c7849ee8feb9bab23c92c45f8e18b2d59855bd8ee8"
+  ],
+  "qemu/libgdk-3-0.dll": [
+    1531904,
+    "f8fe343413d7aac30f0fca8707abdefd8502de46090bd171052c58d5477e8bfa"
+  ],
+  "qemu/libgdk_pixbuf-2.0-0.dll": [
+    363008,
+    "292f1d4b51df6111e848b47e7b5828ace707813f16a49f322e05babf0cfb512e"
+  ],
+  "qemu/libgio-2.0-0.dll": [
+    2220032,
+    "83d4c5fabb8632bc344bc758dd3d7721a349611e29261f7c86032a53113bfcb8"
+  ],
+  "qemu/libglib-2.0-0.dll": [
+    1726464,
+    "ce2cb02ce17e238594d19ba9151279c184b51d4b95d531b955d0520af75c3e5f"
+  ],
+  "qemu/libgmodule-2.0-0.dll": [
+    24064,
+    "28a2585b2cb1460a1411b00b8a1afea94c00cbbb51cdb031489fc5cb6e6e6cca"
+  ],
+  "qemu/libgmp-10.dll": [
+    720384,
+    "6568f2d76f401e9baa2c30a7f0f20d41beb9748436335be2724a0a85be825eae"
+  ],
+  "qemu/libgnutls-30.dll": [
+    2349056,
+    "99ee1f1b7983c2abe5aaaf8122b4eac23a38103299ebd7d1401641b69ceb4a8b"
+  ],
+  "qemu/libgobject-2.0-0.dll": [
+    364032,
+    "bb273d24360a44b57fce8fc5b10d924e768606ade2fd04f9b7a33f4aaa695a92"
+  ],
+  "qemu/libgraphite2.dll": [
+    151552,
+    "40401e99734dc7f7887dbf7859d499d72c6bf1ff2a9ee4a94cc7d535e42ecf91"
+  ],
+  "qemu/libgstapp-1.0-0.dll": [
+    99840,
+    "4c912a4277264da1ba5a0ef6b1d86ec2d41ed561cb07cd3f31800b8ed50744d3"
+  ],
+  "qemu/libgstbase-1.0-0.dll": [
+    528384,
+    "34df5586e921968981b34c0f1ef09dbcaeff428dfc8019319ea4b30dd9ee5541"
+  ],
+  "qemu/libgstreamer-1.0-0.dll": [
+    1495040,
+    "32ce500d3ae262250ace795eab68a3ad03f76d81386332693bded5b9b25d36a5"
+  ],
+  "qemu/libgtk-3-0.dll": [
+    7555072,
+    "7bff271c41930f0f6e64bd2467b8db481d37f2b2ab6acb1fee1f6ebc7df3472b"
+  ],
+  "qemu/libharfbuzz-0.dll": [
+    1871360,
+    "a8a049a7b770df315fb92358a03ffbab956d9b215a10374c1c3415923cb22e69"
+  ],
+  "qemu/libhogweed-7.dll": [
+    282112,
+    "da7c406d5fa63ab93a0ce130749667b88c7ff009ef1e0c2c0ceca8a931f97338"
+  ],
+  "qemu/libhwy.dll": [
+    80896,
+    "1ae360cd9fba6bc011ef9417171a5d76c5cd015fc7892d63d22a22def44ec023"
+  ],
+  "qemu/libiconv-2.dll": [
+    1120768,
+    "de91a00fc21d31a7a672ab04f44cd86db05d8711e07c873a8d5c57cd4a093d7a"
+  ],
+  "qemu/libidn2-0.dll": [
+    240128,
+    "8e92dfa1a0cc08cc509f5c2136c9d379da5d29207827233ab3e28d5d1bdbab74"
+  ],
+  "qemu/libintl-8.dll": [
+    302592,
+    "b648dfd190711371bedd58f36cf7bf80cc60be0ff78e574e57f3bd81135eeff5"
+  ],
+  "qemu/libjack64.dll": [
+    368128,
+    "a440709ad2cda7ce059aa899bcb8cd60d7c1636e04ff44ffe71c678584d8b192"
+  ],
+  "qemu/libjbig-0.dll": [
+    66048,
+    "de38af0b0885a727ded17d08b073ccc85433bc260016831da7bf95a2f0bfbb0f"
+  ],
+  "qemu/libjpeg-8.dll": [
+    902656,
+    "50f2066123f52a9d49c95d278ad8f5de7200aee2a04f27f48be98ccef90621d1"
+  ],
+  "qemu/libjsoncpp-27.dll": [
+    283136,
+    "bfda1c6b0580cda4f31d4c1d212a8ed421a2c33cad70cab84b97ffdbf21a8527"
+  ],
+  "qemu/libjxl.dll": [
+    6032384,
+    "894ca150f7d7a365b75e98b3ab1a381985c657e65172c4648c18fb28defe85e2"
+  ],
+  "qemu/libjxl_cms.dll": [
+    153600,
+    "5ea9a2aa2adebb89404f7c1204a7734c431e5bdb089ca22f02cdf9c3253c2a62"
+  ],
+  "qemu/liblcms2-2.dll": [
+    479744,
+    "6d667aac0038ad1fc735a60423e5a960ea5cf4be3600dedac72a21bfc92cbcee"
+  ],
+  "qemu/liblz4.dll": [
+    196608,
+    "496f7c6aec7b70791318d415cf9782cc61a5cbdf05895ae3188330714c548ac6"
+  ],
+  "qemu/liblzma-5.dll": [
+    198656,
+    "36e22b60759fd5e4882b97ce7af2786a1708a9ddb308d31500720b00c9852600"
+  ],
+  "qemu/liblzo2-2.dll": [
+    186368,
+    "fb8365a3b106f90fcbddaf5fe4b3d692d8fde33ad5cad72444acc4b2afd8164e"
+  ],
+  "qemu/libncursesw6.dll": [
+    486912,
+    "d457053a0ae9379c27a83be85467a7aaba34cac43bf6ff1926a3e5675e83e6df"
+  ],
+  "qemu/libnettle-9.dll": [
+    363520,
+    "454c31b734c2ed3d50e5b1e6c147ed8e015c0bbe35d199a41647ab9ada1da5ef"
+  ],
+  "qemu/libnfs-16.dll": [
+    377344,
+    "be95b8c3cc867f14bde06e753104cf7ecd4f8f9a71750b6646bab004270f43fd"
+  ],
+  "qemu/libnspr4.dll": [
+    345088,
+    "5930df7ceddabed6ee6d0a3c086c3ecb1b05878aaa25e4b6c48ced3f59a6bc50"
+  ],
+  "qemu/libopus-0.dll": [
+    571904,
+    "11832d54d183e80b68a7edda7e5000dd1065abf72ed8049ece562e425129f998"
+  ],
+  "qemu/liborc-0.4-0.dll": [
+    661504,
+    "66418d1529a93243afd7c365fe3ea9c8bc1830eaf381e393e0ac4f5ae874c1ae"
+  ],
+  "qemu/libp11-kit-0.dll": [
+    1552896,
+    "88fd9891ae62ea2113613b77f9c9f87113961c26673881f3b2b1b04dcac67b4a"
+  ],
+  "qemu/libpango-1.0-0.dll": [
+    462336,
+    "8cdfa416a394127c4f5fcc0ccbca06ac2f3f952318717c0fad01039d83dabf4c"
+  ],
+  "qemu/libpangocairo-1.0-0.dll": [
+    81408,
+    "9359b8d6ed1a579ce283b35adbdfc58ff8172bab31a95838331405bb9f5081e7"
+  ],
+  "qemu/libpangoft2-1.0-0.dll": [
+    114176,
+    "4099a9a9431c53f8f2bcc5f4ed1d3d9d60d03eb3939f2c6ff75f9b6ebb24ff48"
+  ],
+  "qemu/libpangowin32-1.0-0.dll": [
+    128000,
+    "f47b548b0781080e877eb81bfd41f1949f98a02f3a298afe0694990974647910"
+  ],
+  "qemu/libpcre2-8-0.dll": [
+    776704,
+    "a58e4a67cf8b0669b26134a2bbc9af84c3d7b0faaed2592d5555d0e753df468a"
+  ],
+  "qemu/libpixman-1-0.dll": [
+    876544,
+    "4c5428a02507d443f0f60e6220021f36b4dd0e4288014864891cb5c30526a9a5"
+  ],
+  "qemu/libplc4.dll": [
+    23040,
+    "ddf403af585b18b82a141f840a37e0918390d510f63a8748b3c6408f4c7df28b"
+  ],
+  "qemu/libplds4.dll": [
+    20480,
+    "8806e458b58c1f958a8f01b86e1f391b5228a6eaad4fc23069f1dfac7143f198"
+  ],
+  "qemu/libpng16-16.dll": [
+    265216,
+    "b748cb5b162b2b1f2108ab5a0503caeefadb4f22fbee37b151e1b0a91f1fc52c"
+  ],
+  "qemu/libpsl-5.dll": [
+    105984,
+    "ba71af8275bb177f14d7a35700a9462ca2e625a3d6e6aefc73ff41a8797dd986"
+  ],
+  "qemu/librav1e.dll": [
+    3266048,
+    "0e33d18809a20ab305cdf88936f5e539e16528e2970920c6db25c8bbed9627ef"
+  ],
+  "qemu/libsasl2-3.dll": [
+    181760,
+    "e551cbe46d263e30777715f27c764e9b5dfb57e70532330069f883e07cd24e4e"
+  ],
+  "qemu/libsharpyuv-0.dll": [
+    43008,
+    "1b4ec7243d2e06faa9b1deed557a6f482a216d9825da2417ae550fb6b557b523"
+  ],
+  "qemu/libslirp-0.dll": [
+    207872,
+    "df95a2a7a0d754e97bd2086d294ff108ceb1ecb967e49003c4c0fd0d8726796c"
+  ],
+  "qemu/libsnappy.dll": [
+    54784,
+    "979193a842d22d2ff75c666b5b1bc242a71ccf257188c9c248271d1a780b0fb2"
+  ],
+  "qemu/libspice-server-1.dll": [
+    1534464,
+    "6339d17d8f236527d8fd64439a211cf4c13ed604fe70303f24ca61a5f108f8c9"
+  ],
+  "qemu/libssh.dll": [
+    595968,
+    "3ce70d93230aef5031b37613e59f989e1ab085d2c7e59fa90c0ba4782f167813"
+  ],
+  "qemu/libssh2-1.dll": [
+    270848,
+    "6d93582afac88cab94e395ea9628b05bbbd28da3a6bad61bbf36f0be81ca1653"
+  ],
+  "qemu/libssl-4-x64.dll": [
+    1168896,
+    "bdf8f9ec564d681a3fe18f60456244adc2a15a36cfdef33e402bc494323735df"
+  ],
+  "qemu/libsystre-0.dll": [
+    13312,
+    "9c855e742f44535ce4c87c7fe23edaecd0fb1854148ef556b1981a803271677f"
+  ],
+  "qemu/libtasn1-6.dll": [
+    109056,
+    "ff248dbd93ffd0f4f80e2d2f603e120d5463106223a2a7686e686f99680257bf"
+  ],
+  "qemu/libthai-0.dll": [
+    71680,
+    "b5477a13983dbc2bd867ca63b48ff64d5b2eb5ac39c462340ac6a687d05a16ce"
+  ],
+  "qemu/libtiff-6.dll": [
+    617984,
+    "8162517575e7d78535ef844cdc0c85c3613a7f089550fa837dd28f4940c68c64"
+  ],
+  "qemu/libtre-5.dll": [
+    97792,
+    "3e60b7265bd36e17be11015efb61a25f88d55aef57b3045af03d3a735d5bc8a9"
+  ],
+  "qemu/libu2f-emu-0.dll": [
+    98304,
+    "81feca54c7eda57d5bd50e3996d45cc815026dc50b66b64bfb7d0e35604de714"
+  ],
+  "qemu/libunistring-5.dll": [
+    2346496,
+    "2b6310e0635b3b8b6f00994420d609bf7bea08ad31caf15741e2ba8d0cdf6a93"
+  ],
+  "qemu/libusb-1.0.dll": [
+    236032,
+    "38ab456e757339f840f62b6bb5dcb2b796ddd386a6a4df788b556d821c1af087"
+  ],
+  "qemu/libusbredirparser-1.dll": [
+    64512,
+    "3c2f56b499fec60b6e668bc196b02d9a00c0f0f9a576dceefda9d970bdbd50d1"
+  ],
+  "qemu/libvirglrenderer-1.dll": [
+    953344,
+    "ad53942c3ca9d7a5595d396972f0677e7cdca14b901f251e0e41460245234c92"
+  ],
+  "qemu/libvk_swiftshader.dll": [
+    7954944,
+    "45c027f6328d58689af0439a024e6b4b53c004379c0ea4545fdb052730f6bf74"
+  ],
+  "qemu/libwebp-7.dll": [
+    673792,
+    "0fe2e6099115132512997de8132ef133844d11787ab0577b035e26246c1b29bf"
+  ],
+  "qemu/libwebpdemux-2.dll": [
+    26624,
+    "d9ddc8a85926f2b0086f39dcf53cd79a0ba5b286200a49dcfb394fc3d41f46fd"
+  ],
+  "qemu/libwinpthread-1.dll": [
+    78336,
+    "49bba1a8198c8efe4bbb647edfaa71cb32d67c1570f72bd9a0411a41e6cec171"
+  ],
+  "qemu/libyuv.dll": [
+    737792,
+    "7e1d82d5802b2c3983114e5c35f588c9053e936b3f67bcb6a39255de75da5e61"
+  ],
+  "qemu/libz-1.dll": [
+    133120,
+    "c648f09bc7ed68cd92ffb300a43ab2be0c63bcb93cc8be9791ccb86c2c482ea6"
+  ],
+  "qemu/libzstd.dll": [
+    814080,
+    "5270c7497d3f91b4508bd66e4a30b983252dc7f78b9d6e22261782050b0bab66"
+  ],
+  "qemu/nss3.dll": [
+    1353216,
+    "3244e411fce467778b62cead49b0a12b97b7041f5fa24aeb8360b0073b37a709"
+  ],
+  "qemu/nssutil3.dll": [
+    179200,
+    "29798d42f1bf3a5b151032f334051d1159660ed82723b1ff12d01371b599ddd5"
+  ],
+  "qemu/qemu-system-aarch64.exe": [
+    31627160,
+    "399ac9b06da6f18c88759b8bd7cb92e25af2f10f65cea6be2e9856f361726de4"
+  ],
+  "qemu/zlib1.dll": [
+    174080,
+    "a75bf60bb041f9f2eddac798d6ec9efa1780b32d57a5c465221b8e260eb8d35a"
+  ]
+}

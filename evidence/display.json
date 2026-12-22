@@ -1,0 +1,227 @@
+{
+  "source": "probes/system-display.sh via paired ordinary user, Ubuntu linked",
+  "panel": {
+    "connected": true,
+    "first_mode": "2160x1440"
+  },
+  "framebuffer": {
+    "name": "hisidrmfb",
+    "virtual_size": "2160,12960",
+    "bits_per_pixel": 32
+  },
+  "permissions": {
+    "root_0600": [
+      "card0",
+      "renderD128",
+      "fb0",
+      "tty1",
+      "tty2",
+      "input/event*"
+    ],
+    "mali0": "0666"
+  },
+  "installed": [
+    "dbus-run-session",
+    "udevadm"
+  ],
+  "absent_from_path": [
+    "Xorg",
+    "Xwayland",
+    "openbox",
+    "weston"
+  ],
+  "opened_devices": false,
+  "tested_graphical_output": true,
+  "simulation": {
+    "base": "0fba9e5a7d710eb257e023a35b3c037446ebdc8dbd9470c41cb4db12806570f1",
+    "test_layer": "564a896c80cae07e27d310a21c71a27ba3fcf988318f32adbe908050a50974b9",
+    "packages": 58,
+    "kernel": "generic",
+    "nic": false,
+    "disk": false,
+    "driver": "dummy",
+    "client_uid": 1000,
+    "window_pixels": true,
+    "screen": [
+      2160,
+      1440
+    ],
+    "checked_shared_libraries": [
+      "fbdev",
+      "libinput"
+    ],
+    "server_closed": true,
+    "manifest_sha256": "84b167fff7a27f79e21ef1ad9a1957a93759e4686424135708d03c69d7d81a0e"
+  },
+  "panel_trial": {
+    "source_commit": "59be6531d663f314051eabcb33a63fd731ba86ba",
+    "lab": {
+      "base": "6c49ffa5067c1f9b9f8e84ba267225f227cbf8e7d32cc5eaaf3b12ddecf5ef7f",
+      "addon": "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7",
+      "fixture": "ac2e4eb81ecc5877860881d5374b75d3f116fc55a523cbd865fc6359a63bc90e",
+      "packages": 57,
+      "kernel": "generic",
+      "driver": "fbdev",
+      "disk": false,
+      "nic": false,
+      "libinput": [
+        "space",
+        "move",
+        "click"
+      ],
+      "closed": [
+        "ESC",
+        "TIMEOUT",
+        "FAIL"
+      ],
+      "framebuffer_pixels": true,
+      "tty1_uid": 1000
+    },
+    "operations": [
+      {
+        "utc": "20261216T114725.789121Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "linked",
+        "image": {
+          "size": 160169,
+          "sha256": "4092cccbc785dcd1448b9708228deac8c899ca74df565ff2fb7ac2ceadb316e4"
+        },
+        "menu": {
+          "size": 5557,
+          "sha256": "5234fc0d864ecaa23c9f877899662b7c219611032186a0f8696a5253578bb8db"
+        }
+      },
+      {
+        "utc": "20261216T114737.204274Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "panel",
+        "image": {
+          "size": 7561801,
+          "sha256": "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7"
+        },
+        "menu": {
+          "size": 6920,
+          "sha256": "8b0f8b5c05a8880aa0494d1ebf59d22f65fc285850aeb04d2889d39b84a35eef"
+        }
+      },
+      {
+        "utc": "20261216T114747.507403Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "panel",
+        "image": {
+          "size": 7561801,
+          "sha256": "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7"
+        },
+        "menu": {
+          "size": 6920,
+          "sha256": "8b0f8b5c05a8880aa0494d1ebf59d22f65fc285850aeb04d2889d39b84a35eef"
+        }
+      }
+    ],
+    "hardware": {
+      "source": "user screen photo and confirmation of return to UOS",
+      "manual_boot": true,
+      "detected": {
+        "keyboards": 1,
+        "touchpads": 1
+      },
+      "xorg_started": false,
+      "fbdev_error": "mmap fbmem: Bad address",
+      "window_visible": false,
+      "graphical_input_tested": false,
+      "ram_console_restored": true,
+      "returned_to_uos": true
+    }
+  },
+  "kms_trial": {
+    "source_commit": "f29d54fabba51cf31a2c9ac409c88c79cb00f741",
+    "lab": {
+      "base": "6c49ffa5067c1f9b9f8e84ba267225f227cbf8e7d32cc5eaaf3b12ddecf5ef7f",
+      "addon": "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7",
+      "fixture": "0180bec2c1f243fcd2f42e60bd3dab28ac323c018dfb32ef29f96b6309b9f840",
+      "packages": 57,
+      "kernel": "generic",
+      "driver": "modesetting",
+      "disk": false,
+      "nic": false,
+      "libinput": [
+        "space",
+        "move",
+        "click"
+      ],
+      "closed": [
+        "ESC",
+        "TIMEOUT",
+        "FAIL"
+      ],
+      "framebuffer_pixels": true,
+      "tty1_uid": 1000,
+      "kms": "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072"
+    },
+    "operations": [
+      {
+        "utc": "20261216T115414.081042Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "panel",
+        "image": {
+          "size": 7561801,
+          "sha256": "edc788d64c2e7076391859052f21731ef591a5421dd442149d3aefb286133ab7"
+        },
+        "menu": {
+          "size": 6920,
+          "sha256": "8b0f8b5c05a8880aa0494d1ebf59d22f65fc285850aeb04d2889d39b84a35eef"
+        }
+      },
+      {
+        "utc": "20261216T115425.040084Z",
+        "mode": "install",
+        "stock_verified": true,
+        "profile": "kms",
+        "image": {
+          "size": 3996,
+          "sha256": "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072"
+        },
+        "menu": {
+          "size": 6939,
+          "sha256": "0578652bd8eb0a8d50160a00640773cfad49f6b0aa9dedd436060a7c59b73ebc"
+        }
+      },
+      {
+        "utc": "20261216T115435.736729Z",
+        "mode": "verify",
+        "stock_verified": true,
+        "profile": "kms",
+        "image": {
+          "size": 3996,
+          "sha256": "7618f9b0306549cb448e29ea7fbf85146cc57889e3ac90bb9683f0a664dc8072"
+        },
+        "menu": {
+          "size": 6939,
+          "sha256": "0578652bd8eb0a8d50160a00640773cfad49f6b0aa9dedd436060a7c59b73ebc"
+        }
+      }
+    ],
+    "hardware": {
+      "source": "user observation, internal display, standalone RAM trial",
+      "window_visible": true,
+      "background": "dark blue",
+      "space": true,
+      "touchpad_motion": true,
+      "touchpad_click": true,
+      "all_three_green": true,
+      "exit": "countdown",
+      "escape_tested": false,
+      "ram_console_restored": true,
+      "persistent_volumes_used": false,
+      "hardware_acceleration_tested": false,
+      "desktop_tested": false,
+      "returned_to_uos": true,
+      "uos_ssh_user_reported": true,
+      "post_return_ssh_rechecked": false
+    }
+  }
+}
