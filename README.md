@@ -2,7 +2,7 @@
 
 在华为擎云 L420D 上保留原厂 UOS，并安装独立的 Ubuntu 22.04 ARM64 桌面。社区项目，预发布测试。适用于愿意备份、能自行恢复系统的测试者。
 
-> **本次仅提供源码和 [UOS 检查工具](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)。完整 Windows 离线安装包暂未上传。**
+> **[下载 Windows 离线安装包和 UOS 检查工具](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)**。建议先在 UOS 检查兼容性。已有第八分区的机器请勿运行安装向导。
 
 ## 先选对下载项
 
@@ -12,7 +12,7 @@
 | --- | --- |
 | L420-Check-…zip | 在 UOS 本机先做兼容性初筛，纯文本脚本，不联网、不改盘 |
 | L420-Setup-…win-x64.zip | 在 Windows 完整解压后运行 L420-Setup.exe。含桌面和维护介质 |
-| SHA256SUMS.txt | 核对下载是否完整 |
+| SHA256SUMS-full.txt | 核对完整包和检查包，SHA256SUMS.txt 仅列出检查包 |
 
 GitHub 自动生成的 Source code 只含代码。若版本页仅提供检查工具，就暂时只做初筛。用 PowerShell 运行 `Get-FileHash .\L420-Setup-*.zip -Algorithm SHA256`，逐字核对对应版本的摘要。程序尚未签名，请勿关闭系统保护。
 
