@@ -2,6 +2,8 @@
 
 在华为擎云 L420D 上保留原厂 UOS，并安装独立的 Ubuntu 22.04 ARM64 桌面。社区项目，预发布测试。适用于愿意备份、能自行恢复系统的测试者。
 
+> **本次仅提供源码和 [UOS 检查工具](https://github.com/TsuruHuang/L420-Linux/releases/tag/v4.6.1-rc.1)。完整 Windows 离线安装包暂未上传。**
+
 ## 先选对下载项
 
 从本仓库的 **Releases** 进入版本页，展开 **Assets**。
